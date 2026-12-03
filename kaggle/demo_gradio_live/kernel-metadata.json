@@ -9,8 +9,13 @@
   "enable_tpu": false,
   "enable_internet": true,
   "keywords": [],
-  "dataset_sources": [],
-  "kernel_sources": ["mdevian/unggah-ungguh-final-3lv-v2", "mdevian/unggah-ungguh-reverse-jv-id-v1"],
+  "dataset_sources": [
+    "mdevian/unggah-ungguh-web-ui"
+  ],
+  "kernel_sources": [
+    "mdevian/unggah-ungguh-final-3lv-v2",
+    "mdevian/unggah-ungguh-reverse-jv-id-v1"
+  ],
   "competition_sources": [],
   "model_sources": []
 }

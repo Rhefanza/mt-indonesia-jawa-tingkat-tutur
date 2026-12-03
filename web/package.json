@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build:kaggle": "node -e \"process.env.STATIC_EXPORT=1;require('child_process').execSync('next build',{stdio:'inherit',env:process.env})\""
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.5.0",

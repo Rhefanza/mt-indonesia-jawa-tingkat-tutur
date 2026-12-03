@@ -105,6 +105,9 @@ Detail di `demo/README.md` (bagian "Menjalankan demo di cloud"). Ringkas: push k
   interaktif bertahap. Tab Indonesia → Jawa (model demo v2 + rerank) dan Jawa → Indonesia (`model_semua` dari
   `reverse-jv-id-v1`, beam 5, tanpa tag; pilihan user meski memuat NgokoKrama, hanya output yang terekspos). `NTFY_TOPIC` di repo
   kosong; saat push, isi di salinan scratchpad dari `kaggle/demo/ntfy_topic.txt`. Push versi baru **tidak** menghentikan versi lama.
+- **UI web Next.js + shadcn (2026-12-03):** folder `web/`. Build statis (`npm run build:kaggle`, basePath `/web`) diunggah sebagai dataset
+  privat `mdevian/unggah-ungguh-web-ui`; kernel `demo_gradio_live` me-mount-nya di `/web/` sesudah `launch`, jadi link publiknya
+  `https://xxxx.gradio.live/web/` (ntfy mengirim link ini). Setiap ubah `web/`, build ulang lalu `kaggle datasets version`. Detail: `web/README.md`.
 - **Weights model tidak ada di repo** (hanya config/tokenizer). Weights ada di output kernel Kaggle
   `mdevian/unggah-ungguh-final-3lv-v2`; `app.py` memuat dari `MODEL_DIR` (default `./model`).
 - Hugging Face Spaces cpu-basic butuh PRO, makanya demo di Kaggle (CPU, maksimal ~11,5 jam per run).

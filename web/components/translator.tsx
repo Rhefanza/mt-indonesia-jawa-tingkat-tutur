@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { TranslationWidget } from "@/components/ui/translation-widget";
+import { translate } from "@/lib/gradio";
 import { LEVEL_NOTE, LOCALES, MAX_CHARS, isJavanese } from "@/lib/levels";
 
 // Model berjalan di CPU (beberapa detik per kalimat), jadi tunggu pengguna berhenti mengetik.
@@ -38,16 +39,10 @@ export function Translator() {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/translate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text, from: src, to: tgt }),
-      });
-      const json = (await res.json()) as { text?: string; info?: string; error?: string };
+      const [out, meta] = await translate(text.trim(), src, tgt);
       if (id !== request.current) return; // sudah ada permintaan yang lebih baru
-      if (!res.ok || json.error) throw new Error(json.error ?? "Terjemahan gagal.");
-      setTarget(json.text ?? "");
-      setInfo(json.info ?? "");
+      setTarget(out ?? "");
+      setInfo(meta ?? "");
     } catch (e) {
       if (id !== request.current) return;
       setTarget("");
