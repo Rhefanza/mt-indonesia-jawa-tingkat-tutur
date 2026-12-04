@@ -113,6 +113,10 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
 - `kaggle/demo/`: kernel demo Kaggle (`demo_kaggle.ipynb` = isi `demo/app.py` + launcher `share=True` + notifikasi ntfy).
 - `demo/`: `app.py` (Gradio), `requirements.txt`, `README.md` (juga Space card HF, berisi hasil lengkap).
 - `analisis/`: EDA dataset. `scripts/`: utilitas data.
+- `notebook/semua_eksperimen.ipynb` (2026-12-04, permintaan user "notebook jadi 1 file"): gabungan 36 notebook eksperimen
+  `kaggle/*/` + `scripts/build_lexicon_augment.ipynb`, urut `paper/script/data/inventaris.csv`. Dibuat ulang dengan
+  `py -3.12 scripts/gabung_notebook.py` (jangan edit langsung). Tiap sel kode diawali `%%bagian <folder>`; hanya bagian di
+  `JALANKAN` yang dieksekusi. Sengaja di luar `kaggle/` supaya `check_inventaris` di `checks.py` tidak terganggu.
 
 ## Cara menjalankan demo
 Detail di `demo/README.md` (bagian "Menjalankan demo di cloud"). Ringkas: push kernel dengan
