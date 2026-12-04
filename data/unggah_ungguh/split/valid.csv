@@ -24,7 +24,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 232,90,0,ngoko,ngoko,biasa,"Seandainya dinaiki mesti enak, sebab mobil saya itu baru.","Ditunggangana mesthi kepenak, amarga mobilku kuwi anyar.","If I were to drive it, it would surely be nice, because my car is new."
 233,90,1,ngoko_alus,ngoko,alus,"Seandainya dinaiki mesti enak, sebab mobil saya itu baru.","Dititihana mesthi kepenak, amarga mobil adalem kuwi anyar.","If I were to drive it, it would surely be nice, because my car is new."
 234,90,2,krama,krama,biasa,"Seandainya dinaiki mesti enak, sebab mobil saya itu baru.","Dipuntumpakanan mesthi sakeca, amargi mobil kula menika enggal.","If I were to drive it, it would surely be nice, because my car is new."
-235,90,3,krama_alus,krama,alus,"Seandainya dinaiki mesti enak, sebab mobil saya itu baru.","Dipuntitihana mesti sakeca, amargi mobil adalem menika enggal.","If I were to drive it, it would surely be nice, because my car is new."
+235,90,3,krama_alus,krama,alus,"Seandainya dinaiki mesti enak, sebab mobil saya itu baru.","Dipuntitihana mesthi sakeca, amargi mobil adalem menika enggal.","If I were to drive it, it would surely be nice, because my car is new."
 262,98,0,ngoko,ngoko,biasa,"Silakan, cepat mandi sebentar lagi malam!",Ayo ndang adus selak wengi!,"Please, take a quick shower, it's almost evening!"
 263,98,2,krama,krama,biasa,"Silakan, cepat mandi sebentar lagi malam!","Mangga, ndang (enggal) adus, selak dalu!","Please, take a quick shower, it's almost evening!"
 270,101,0,ngoko,ngoko,biasa,Tinah menuai padi di sawah.,Tinah ani-ani ana ing sawah.,Tinah is harvesting rice in the field.
@@ -56,7 +56,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 464,167,0,ngoko,ngoko,biasa,"Dalam adegan ini, ceritanya engkau dibelenggu akan dibunuh.","Ana ing adegan iki, critane kowe dibanda arep dipateni.","In this scene, the story is that you are bound and about to be killed."
 465,167,1,ngoko_alus,ngoko,alus,"Dalam adegan ini, ceritanya engkau dibelenggu akan dibunuh.","Ana ing adegan iki, critane panjenengan dibesta arep disedani.","In this scene, the story is that you are bound and about to be killed."
 466,167,2,krama,krama,biasa,"Dalam adegan ini, ceritanya engkau dibelenggu akan dibunuh.","Wonten ing adegan menika, cariyosipun sampeyan dipunbanda badhe dipunpejahi.","In this scene, the story is that you are bound and about to be killed."
-467,167,3,krama_alus,krama,alus,"Dalam adegan ini, ceritanya engkau dibelenggu akan dibunuh.","Wonten ing adegan mennika, cariyosipun panjenengan dipunbesta badhe dipunsedani.","In this scene, the story is that you are bound and about to be killed."
+467,167,3,krama_alus,krama,alus,"Dalam adegan ini, ceritanya engkau dibelenggu akan dibunuh.","Wonten ing adegan menika, cariyosipun panjenengan dipunbesta badhe dipunsedani.","In this scene, the story is that you are bound and about to be killed."
 486,173,0,ngoko,ngoko,biasa,Bicaralah sendiri kepada ayah saya!,Kandhaa dhewe marang bapakku!,Speak to my father yourself!
 487,173,1,ngoko_alus,ngoko,alus,Bicaralah sendiri kepada ayah saya!,Panjenengan ngandika dhewe marang bapak adalem!,Speak to my father yourself!
 488,173,2,krama,krama,biasa,Bicaralah sendiri kepada ayah saya!,Sampeyan criyos piyambak dhateng bapak kula!,Speak to my father yourself!
@@ -66,7 +66,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 492,174,2,krama,krama,biasa,Ayahmu tadi berjalan-jalan dengan ayah saya.,Bapak sampeyan wau mlampah-mlampah kaliyan bapak kula.,Your father was taking a walk with my father earlier.
 493,174,3,krama_alus,krama,alus,Ayahmu tadi berjalan-jalan dengan ayah saya.,Rama panjenengan (ingkang rama) wau tindak-tindak kaliyan bapak adalem.,Your father was taking a walk with my father earlier.
 518,185,0,ngoko,ngoko,biasa,"Jika engkau akan tinggal di sini, boleh-boleh saja!","Yen kowe arep manggon ing kene, bisa-bisa wae!","If you want to stay here, that's perfectly fine!"
-519,185,2,krama,krama,biasa,"Jika engkau akan tinggal di sini, boleh-boleh saja!","Yen sampeyan badhe manggen ing ngriki, saged-saged kemawonl","If you want to stay here, that's perfectly fine!"
+519,185,2,krama,krama,biasa,"Jika engkau akan tinggal di sini, boleh-boleh saja!","Yen sampeyan badhe manggen ing ngriki, saged-saged kemawon!","If you want to stay here, that's perfectly fine!"
 538,192,0,ngoko,ngoko,biasa,Ibumu itu akan pergi ke mana?,Mbokmu (Bokmu) kae arep lunga menyang ngendi?,Where is your mother going?
 539,192,1,ngoko_alus,ngoko,alus,Ibumu itu akan pergi ke mana?,Ibu panjenengan (ingkang ibu) kae arep tindak menyang ngendi?,Where is your mother going?
 540,192,2,krama,krama,biasa,Ibumu itu akan pergi ke mana?,Mbok (Bok) sampeyan menika badhe kesah dhateng pundi?,Where is your mother going?
@@ -112,7 +112,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 958,358,0,ngoko,ngoko,biasa,"Sudah Jeng Tanti jangan menangis, saya usap air matanya ya?!","Uwis Jeng Tanti aja nangis, dak-elap eluhe ya?!","Please don't cry, Jeng Tanti, let me wipe your tears, okay?!"
 959,358,1,ngoko_alus,ngoko,alus,"Sudah Jeng Tanti jangan menangis, saya usap air matanya ya?!","Uwis Jeng Tanti aja muwun, adalem elap waspane ya?!","Please don't cry, Jeng Tanti, let me wipe your tears, okay?!"
 960,358,2,krama,krama,biasa,"Sudah Jeng Tanti jangan menangis, saya usap air matanya ya?!","Sampun Jeng Tanti sampun nangis, kula lap eluhipun inggih?!","Please don't cry, Jeng Tanti, let me wipe your tears, okay?!"
-961,358,3,krama_alus,krama,alus,"Sudah Jeng Tanti jangan menangis, saya usap air matanya ya?!","Sampan Jeng Tanti sampun muwun, adalem lap waspanipun inggih?!","Please don't cry, Jeng Tanti, let me wipe your tears, okay?!"
+961,358,3,krama_alus,krama,alus,"Sudah Jeng Tanti jangan menangis, saya usap air matanya ya?!","Sampun Jeng Tanti sampun muwun, adalem lap waspanipun inggih?!","Please don't cry, Jeng Tanti, let me wipe your tears, okay?!"
 962,359,0,ngoko,ngoko,biasa,Pendaman ari-ari itu kalau malam kauberi lampu!,Pendheman embing-embing kuwi yen bengi wenehana diyan!,"The burial site of the placenta, make sure to light it up at night!"
 963,359,1,ngoko_alus,ngoko,alus,Pendaman ari-ari itu kalau malam kauberi lampu!,Pendheman tuntunan kuwi yen bengi panjenengan paringi diyan!,"The burial site of the placenta, make sure to light it up at night!"
 964,359,2,krama,krama,biasa,Pendaman ari-ari itu kalau malam kauberi lampu!,Pendheman embing-embing menika yen dalu sampeyan sukani dilah!,"The burial site of the placenta, make sure to light it up at night!"
