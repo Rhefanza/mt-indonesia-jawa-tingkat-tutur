@@ -82,6 +82,13 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
   `scripts/build_lexicon_augment.ipynb`. Tabel lengkap di `demo/README.md`.
 
 ## Dataset
+- **Perbaikan typo (2026-12-04):** PR #1 (`ishaq-lutfi`, cek penutur Jawa) di-merge. 52 kalimat **Jawa** diperbaiki
+  (train 47, valid 4, test 1); kolom Indonesia, label, split, dan jumlah baris tetap. Angka lama (demo 58,62 dst.) dihitung
+  dengan referensi **sebelum** perbaikan. Dataset Kaggle lama `mdevian/unggah-ungguh-id-jv-split` sengaja tidak diubah;
+  data baru ada di `mdevian/unggah-ungguh-id-jv-split-v2`. Training ulang resep demo v2 (seed 42) di `kaggle/final_3lv_v2_typo/`
+  (kernel private `mdevian/unggah-ungguh-final-3lv-v2-typo`, di-push 2026-12-04, **hasil belum diambil**). Pembanding adil di valid
+  adalah rerun seed 42 kode yang sama di `kaggle/multiseed_demo_v2/` (62,17), bukan demo asli (62,66), karena juri kernel bervariasi.
+  Demo belum diganti.
 - **Unggah-Ungguh** (HF: `JavaneseHonorifics/Unggah-Ungguh`, CC BY-NC 4.0) di `data/unggah_ungguh/`
   (`translation.csv`, `conversation.csv`, `split/`). Untuk 3 tingkat: train 1.395 / valid 175 / test 176.
 - Split dibuat oleh `scripts/split_data.py`. 176 kalimat test yang sama dipakai di semua perbandingan.
