@@ -55,7 +55,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 67,23,3,krama_alus,krama,alus,Rakyat minta agar Raden Wijaya menjadi raja di Majapahit.,Para kawula nyuwun supados Raden Wijaya jumeneng ratu ing Majapait.,The people asked for Raden Wijaya to become the king of Majapahit.
 68,24,0,ngoko,ngoko,biasa,"Setelah Raden Wijaya bersedia, rakyat menobatkannya menjadi Raja Majapahit.","Sawise Raden Wijaya gelem, para kawula ngadegake dadi ratu ing Majapait.","After Raden Wijaya agreed, the people crowned him as the King of Majapahit."
 69,24,1,ngoko_alus,ngoko,alus,"Setelah Raden Wijaya bersedia, rakyat menobatkannya menjadi Raja Majapahit.","Sawise Raden Wijaya kersa, para kawula njumenengake dadi ratu ing Majapait.","After Raden Wijaya agreed, the people crowned him as the King of Majapahit."
-70,24,2,krama,krama,biasa,"Setelah Raden Wijaya bersedia, rakyat menobatkannya menjadi Raja Majapahit.","Sasampuninpun Raden Wijaya purun, para kawula ngadegaken dados ratu ing Majapait.","After Raden Wijaya agreed, the people crowned him as the King of Majapahit."
+70,24,2,krama,krama,biasa,"Setelah Raden Wijaya bersedia, rakyat menobatkannya menjadi Raja Majapahit.","Sasampunipun Raden Wijaya purun, para kawula ngadegaken dados ratu ing Majapait.","After Raden Wijaya agreed, the people crowned him as the King of Majapahit."
 71,24,3,krama_alus,krama,alus,"Setelah Raden Wijaya bersedia, rakyat menobatkannya menjadi Raja Majapahit.","Sasampunipun Raden Wijaya kresa, para kawula njumenengaken dados ratu ing Majapait.","After Raden Wijaya agreed, the people crowned him as the King of Majapahit."
 72,25,0,ngoko,ngoko,biasa,"Pandai-pandai bergaul, supaya tidak dijauhi teman!","Sing pinter srawung, supaya ora kaadohan dening kanca!","Be sociable, so you won't be avoided by friends!"
 73,25,2,krama,krama,biasa,"Pandai-pandai bergaul, supaya tidak dijauhi teman!","Ingkang pinter srawung, supados boten katebihen dening kanca!","Be sociable, so you won't be avoided by friends!"
@@ -104,7 +104,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 142,54,2,krama,krama,biasa,Tana menyuruh Pak Parman supaya duduk sebentar.,Tana aken Pak Parman supados lenggah sakedhap.,Tana asked Mr. Parman to sit down for a moment.
 143,54,3,krama_alus,krama,alus,Tana menyuruh Pak Parman supaya duduk sebentar.,Tana ngaturi Pak Parman supados pinarak sakedhap.,Tana asked Mr. Parman to sit down for a moment.
 144,55,0,ngoko,ngoko,biasa,Pak Parman menyuruh Tana supaya menemani anaknya.,Pak Parman akon Tana supaya ngancani anake.,Mr. Parman instructed Tana to accompany his child.
-145,55,1,ngoko_alus,ngoko,alus,Pak Parman menyuruh Tana supaya menemani anaknya.,Pak Parman dhdwuh Tana supaya ngancani putrane.,Mr. Parman instructed Tana to accompany his child.
+145,55,1,ngoko_alus,ngoko,alus,Pak Parman menyuruh Tana supaya menemani anaknya.,Pak Parman dhawuh Tana supaya ngancani putrane.,Mr. Parman instructed Tana to accompany his child.
 146,55,2,krama,krama,biasa,Pak Parman menyuruh Tana supaya menemani anaknya.,Pak Parman aken Tana supados ngancani anakipun.,Mr. Parman instructed Tana to accompany his child.
 147,55,3,krama_alus,krama,alus,Pak Parman menyuruh Tana supaya menemani anaknya.,Pak Parman dhawuh Tana supados ngancani putranipun.,Mr. Parman instructed Tana to accompany his child.
 148,56,0,ngoko,ngoko,biasa,"Jeng Tini, tadi aku bertemu suamimu.","Jeng Tini, mau aku ketemu bojomu.","Aunt Tini, I met your husband earlier."
@@ -181,9 +181,9 @@ index,group,label,level,base,honor,indonesian,javanese,english
 231,89,3,krama_alus,krama,alus,Mobil saya naikilah saja!,Mobil adalem panjenengan titihi kemawon!,Just get in my car!
 236,91,0,ngoko,ngoko,biasa,Sekarang Bu Endah sudah mempunyai dua orang anak.,Saiki Bu Endah wis duwe anak loro.,Now Mrs. Endah has two children.
 237,91,1,ngoko_alus,ngoko,alus,Sekarang Bu Endah sudah mempunyai dua orang anak.,Saiki Bu Endah wis kagungan putra loro,Now Mrs. Endah has two children.
-238,91,2,krama,krama,biasa,Sekarang Bu Endah sudah mempunyai dua orang anak.,Sameniko Bu Endah sampun gadhah anak kalih.,Now Mrs. Endah has two children.
+238,91,2,krama,krama,biasa,Sekarang Bu Endah sudah mempunyai dua orang anak.,Samenika Bu Endah sampun gadhah anak kalih.,Now Mrs. Endah has two children.
 239,91,3,krama_alus,krama,alus,Sekarang Bu Endah sudah mempunyai dua orang anak.,Samenika Bu Endah sampun kagungan putra kalih.,Now Mrs. Endah has two children.
-240,92,0,ngoko,ngoko,biasa,"Seyogianya meminjam di bank saja, bunganya sedikit!","Prayogane utang ana ing bank wae, anakane sathitik!","It would be better to borrow from the bank, the interest is low!"
+240,92,0,ngoko,ngoko,biasa,"Seyogianya meminjam di bank saja, bunganya sedikit!","Prayogane utang ana ing bank wae, anakane sathithik!","It would be better to borrow from the bank, the interest is low!"
 241,92,2,krama,krama,biasa,"Seyogianya meminjam di bank saja, bunganya sedikit!","Prayoginipun nyambut wonten ing bank kemawon, saremanipun sakedhik!","It would be better to borrow from the bank, the interest is low!"
 242,93,0,ngoko,ngoko,biasa,Dia itu sangat mencintai anaknya.,Dheweke iku gemati banget marang anake.,He really loves his child.
 243,93,1,ngoko_alus,ngoko,alus,Dia itu sangat mencintai anaknya.,Panjenengane iku gemati banget marang putrane.,He really loves his child.
@@ -191,7 +191,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 245,93,3,krama_alus,krama,alus,Dia itu sangat mencintai anaknya.,Panjenenganipun menika gematos sanget dhateng putranipun.,He really loves his child.
 246,94,0,ngoko,ngoko,biasa,Kamu belum melihat anakku kan?,Kowe rak durung weruh anakku ta?,"You haven't seen my child, have you?"
 247,94,1,ngoko_alus,ngoko,alus,Kamu belum melihat anakku kan?,Panjenengan rak durung priksa anak adalem ta?,"You haven't seen my child, have you?"
-248,94,2,krama,krama,biasa,Kamu belum melihat anakku kan?,Sampeyan rak dereng semerep anak kula ta?,"You haven't seen my child, have you?"
+248,94,2,krama,krama,biasa,Kamu belum melihat anakku kan?,Sampeyan rak dereng sumerep anak kula ta?,"You haven't seen my child, have you?"
 249,94,3,krama_alus,krama,alus,Kamu belum melihat anakku kan?,Panjenengan rak dereng priksa anak adalem ta?,"You haven't seen my child, have you?"
 250,95,0,ngoko,ngoko,biasa,Ia senang hatinya terlaksana mempunyai anak laki-laki.,Dheweke seneng atine kelakon nduwe anak lanang.,He is happy that his wish to have a son has come true.
 251,95,1,ngoko_alus,ngoko,alus,Ia senang hatinya terlaksana mempunyai anak laki-laki.,Panjenengane rena panggalihe kelakon kagungan putra kakung.,He is happy that his wish to have a son has come true.
@@ -210,7 +210,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 268,100,0,ngoko,ngoko,biasa,Kuda-kudaannya dibuat dari pelepah pisang.,Jaran-jaranane digawe saka papah dedhang.,His toy horse is made from banana stems.
 269,100,2,krama,krama,biasa,Kuda-kudaannya dibuat dari pelepah pisang.,Kapal-kapalanipun dipundamel saking papah pisang.,His toy horse is made from banana stems.
 272,102,0,ngoko,ngoko,biasa,Tinah membawa ani-ani untuk menuai padi.,Tinah nggawa ani-ani kanggo ani-ani.,Tinah brought a small knife for harvesting rice.
-273,102,2,krama,krama,biasa,Tinah membawa ani-ani untuk menuai padi.,Tinak mbekta pugut kangge mugut.,Tinah brought a small knife for harvesting rice.
+273,102,2,krama,krama,biasa,Tinah membawa ani-ani untuk menuai padi.,Tinah mbekta pugut kangge mugut.,Tinah brought a small knife for harvesting rice.
 274,103,0,ngoko,ngoko,biasa,"Keris ini persediaan dipakai sendiri, tidak saya pinjamkan kepada siapa pun.","Keris iki anggon, ora daksilihake marang sapa wae.","This keris is for personal use, I do not lend it to anyone."
 275,103,2,krama,krama,biasa,"Keris ini persediaan dipakai sendiri, tidak saya pinjamkan kepada siapa pun.","Dhuwung menika anggen, boten kula sambutaken dhateng sinten kemawon.","This keris is for personal use, I do not lend it to anyone."
 284,106,0,ngoko,ngoko,biasa,Ia tidak mau memakai sesuatu yang modenya aneh-aneh.,Dheweke iku ora gelem nganggo-anggo sing modhel-modhel.,He doesn't want to wear something with a strange style.
@@ -223,10 +223,10 @@ index,group,label,level,base,honor,indonesian,javanese,english
 291,108,1,ngoko_alus,ngoko,alus,Apakah engkau tidur berselimutkan kain panjang?,Anggon panjenengan sare apa singeban nyamping?,Are you sleeping covered with a long cloth?
 292,108,2,krama,krama,biasa,Apakah engkau tidur berselimutkan kain panjang?,Anggen sampeyan tilem menapa kemulan sinjang?,Are you sleeping covered with a long cloth?
 293,108,3,krama_alus,krama,alus,Apakah engkau tidur berselimutkan kain panjang?,Anggen panjenengan sare menapa singeban nyamping?,Are you sleeping covered with a long cloth?
-294,109,0,ngoko,ngoko,biasa,Saya meminjam(-nya) piring semua ada dua dosin.,Anggonku nyilih piring kabeh ana rong Iosin.,"I borrowed all the plates, there are two dozen."
-295,109,1,ngoko_alus,ngoko,alus,Saya meminjam(-nya) piring semua ada dua dosin.,Anggon adalem nyuwun ngampil ambengan kabeh ana rong Iosin.,"I borrowed all the plates, there are two dozen."
-296,109,2,krama,krama,biasa,Saya meminjam(-nya) piring semua ada dua dosin.,Anggen kula nyambut lancaran sadaya wonten kalih Iosin.,"I borrowed all the plates, there are two dozen."
-297,109,3,krama_alus,krama,alus,Saya meminjam(-nya) piring semua ada dua dosin.,Anggen adalem nyuwun ngampil ambengan sadaya wonten kalih Iosin.,"I borrowed all the plates, there are two dozen."
+294,109,0,ngoko,ngoko,biasa,Saya meminjam(-nya) piring semua ada dua dosin.,Anggonku nyilih piring kabeh ana rong losin.,"I borrowed all the plates, there are two dozen."
+295,109,1,ngoko_alus,ngoko,alus,Saya meminjam(-nya) piring semua ada dua dosin.,Anggon adalem nyuwun ngampil ambengan kabeh ana rong losin.,"I borrowed all the plates, there are two dozen."
+296,109,2,krama,krama,biasa,Saya meminjam(-nya) piring semua ada dua dosin.,Anggen kula nyambut lancaran sadaya wonten kalih losin.,"I borrowed all the plates, there are two dozen."
+297,109,3,krama_alus,krama,alus,Saya meminjam(-nya) piring semua ada dua dosin.,Anggen adalem nyuwun ngampil ambengan sadaya wonten kalih losin.,"I borrowed all the plates, there are two dozen."
 298,110,0,ngoko,ngoko,biasa,Apa ada pohon pisang berbuah nangkia?,Apa ana wit gedhang awoh gori?,Is there a banana tree bearing jackfruit?
 299,110,2,krama,krama,biasa,Apa ada pohon pisang berbuah nangkia?,Menapa wonten wit pisang awoh gori?,Is there a banana tree bearing jackfruit?
 302,112,0,ngoko,ngoko,biasa,"Murid-murid kelas lima, dan juga gurunya berbondong-bondong melihat permainan sulap.","Murid-murid klas lima, apa dene gurune gumrudug padha ndeleng sulapan.","The fifth-grade students, along with their teacher, flocked to watch the magic show."
@@ -272,7 +272,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 374,136,0,ngoko,ngoko,biasa,"Anakmu sudah menguap saja, silakan diajak tidur!","Anakmu wis angob wae, ayo diajak turu!","Your child is already yawning, please put them to bed!"
 375,136,1,ngoko_alus,ngoko,alus,"Anakmu sudah menguap saja, silakan diajak tidur!","Ingkang putra wis nggraita wae, sumangga diajak sare!","Your child is already yawning, please put them to bed!"
 376,136,2,krama,krama,biasa,"Anakmu sudah menguap saja, silakan diajak tidur!","Anak sampeyan sampun angob kemawon, mangga dipunajak tilem!","Your child is already yawning, please put them to bed!"
-377,136,3,krama_alus,krama,alus,"Anakmu sudah menguap saja, silakan diajak tidur!","Inkang utra sampun nggraita kemawon, sumangga dipunajak sare!","Your child is already yawning, please put them to bed!"
+377,136,3,krama_alus,krama,alus,"Anakmu sudah menguap saja, silakan diajak tidur!","Ingkang putra sampun nggraita kemawon, sumangga dipunajak sare!","Your child is already yawning, please put them to bed!"
 378,137,0,ngoko,ngoko,biasa,Yu Minah jika di pasar terlalu lama menawar sesuatu.,Yu Minah yen ana ing pasar kesuwen anggone anyang-anyang.,Yu Minah tends to bargain for too long when at the market.
 379,137,2,krama,krama,biasa,Yu Minah jika di pasar terlalu lama menawar sesuatu.,Yu Minah yen wonten peken kedangon anggenipun ngawis-ngawis.,Yu Minah tends to bargain for too long when at the market.
 380,138,0,ngoko,ngoko,biasa,"Apa saja disulap, kertas menjadi bunga, sapu tangan menjadi burung, tali menjadi boneka.","Apa wae disulap, kertas dadi kembang, kacu dadi manuk, tali dadi bonekah.","Everything is transformed: paper becomes flowers, handkerchiefs become birds, strings become dolls."
@@ -291,7 +291,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 395,144,2,krama,krama,biasa,"Sekarang pagar dari bambu itu sudah langka, ya tinggal di sinin ini.","Samenika pager saking deling menika sampun awis, inggih namung ngriki menika.","Now bamboo fences are rare, only found here."
 396,145,0,ngoko,ngoko,biasa,"Jika disuruh makan maulah, jangan sampai ia kecewa!","Yen dikon mangan arepa, mundhak dheweke gela!","If you're offered food, accept it, don't let them be disappointed!"
 397,145,1,ngoko_alus,ngoko,alus,"Jika disuruh makan maulah, jangan sampai ia kecewa!","Yen diaturi dhahar panjenengan kersa, mundhak dheweke gela!","If you're offered food, accept it, don't let them be disappointed!"
-398,145,2,krama,krama,biasa,"Jika disuruh makan maulah, jangan sampai ia kecewa!","Yen dipun-ken nedha sampeyan ajeng, mindhak piyambakipun gela!","If you're offered food, accept it, don't let them be disappointed!"
+398,145,2,krama,krama,biasa,"Jika disuruh makan maulah, jangan sampai ia kecewa!","Yen dipunken nedha sampeyan ajeng, mindhak piyambakipun gela!","If you're offered food, accept it, don't let them be disappointed!"
 399,145,3,krama_alus,krama,alus,"Jika disuruh makan maulah, jangan sampai ia kecewa!","Yen dipunaturi dhahar panjenengan kersa, mindhak piyambakipun gela!","If you're offered food, accept it, don't let them be disappointed!"
 400,146,0,ngoko,ngoko,biasa,"Biarpun sudah kenyang, makanlah sedikit untuk menemani.","Arepa wes wareg, mangana sathithik kanggo ngguyubi.","Even if you're already full, eat a little to keep me company."
 401,146,2,krama,krama,biasa,"Biarpun sudah kenyang, makanlah sedikit untuk menemani.","Badhea sampun tuwuk, sampeyan nedha sakedhik kangge ngguyubi.","Even if you're already full, eat a little to keep me company."
@@ -302,7 +302,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 406,148,2,krama,krama,biasa,Saya akan berkata di depanmu semua.,Kula badhe matur wonten ingn ngajeng sampeyan sadaya.,I will speak in front of all of you.
 407,148,3,krama_alus,krama,alus,Saya akan berkata di depanmu semua.,Adalem badhe munjuk wonten ing ngarsa panjenengan sadaya.,I will speak in front of all of you.
 408,149,0,ngoko,ngoko,biasa,Tamu yang ada di depan itu siapa?,Dhayoh sing ana ing ngarepan kae sapa?,Who is the guest at the front?
-409,149,2,krama,krama,biasa,Tamu yang ada di depan itu siapa?,tamu ingkang woonten ing ngajengan menika sinten?,Who is the guest at the front?
+409,149,2,krama,krama,biasa,Tamu yang ada di depan itu siapa?,tamu ingkang wonten ing ngajengan menika sinten?,Who is the guest at the front?
 410,150,0,ngoko,ngoko,biasa,"Wah, anakmu itu pandai, tampan, dan tabiatnya baik.","Wah, anakmu kae pinter, bagus, gek aten-atene becik.","Wow, your child is smart, handsome, and has a good character."
 411,150,1,ngoko_alus,ngoko,alus,"Wah, anakmu itu pandai, tampan, dan tabiatnya baik.","Wah, ingkang putra kae pinter, bagus , gek panggalihe becik.","Wow, your child is smart, handsome, and has a good character."
 412,150,2,krama,krama,biasa,"Wah, anakmu itu pandai, tampan, dan tabiatnya baik.","Wah, anak sampeyan menika pinter, bagus, gek memanahanipun sae.","Wow, your child is smart, handsome, and has a good character."
@@ -313,7 +313,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 417,152,2,krama,krama,biasa,"Hati-hati! Jangan sampai tergelincir, jalannya licin sekali.","Ngatos-atos! Sampun ngats keplesed, marginipun lunyu sanget.","Be careful! Don't slip, the path is very slippery."
 418,153,0,ngoko,ngoko,biasa,"Berhati-hatilah menyeberang, melihat kanan kiri, banyak mobil!","Ngati-atia anggone nyebrang, ndeleng kiwa tengen, akeh mobil!","Be careful crossing, look left and right, there are many cars!"
 419,153,1,ngoko_alus,ngoko,alus,"Berhati-hatilah menyeberang, melihat kanan kiri, banyak mobil!","Panjenengan ngati-ati anggone nyebrang, mriksani kiwa tengen, akeh mobil!","Be careful crossing, look left and right, there are many cars!"
-420,153,2,krama,krama,biasa,"Berhati-hatilah menyeberang, melihat kanan kiri, banyak mobil!","Sampeyan ngatos-atos anggenipun nyebrang, ningali kiwa tengen, kathah mpbil!","Be careful crossing, look left and right, there are many cars!"
+420,153,2,krama,krama,biasa,"Berhati-hatilah menyeberang, melihat kanan kiri, banyak mobil!","Sampeyan ngatos-atos anggenipun nyebrang, ningali kiwa tengen, kathah mobil!","Be careful crossing, look left and right, there are many cars!"
 421,153,3,krama_alus,krama,alus,"Berhati-hatilah menyeberang, melihat kanan kiri, banyak mobil!","Panjenengan ngatos-atos anggenipun nyebrang, ningali kiwa tengen, kathah mobil!","Be careful crossing, look left and right, there are many cars!"
 422,154,0,ngoko,ngoko,biasa,"Andaikata kemarin berhati-hati dalam mengelola uang, biarpun habis tetapi bermanfaat.","Wingi ngati-atia anggone ngecakake dhuwit, sanajan entek nanging temanja.","If you had been careful in managing money yesterday, even if it was spent, it would have been beneficial."
 423,154,2,krama,krama,biasa,"Andaikata kemarin berhati-hati dalam mengelola uang, biarpun habis tetapi bermanfaat.","Wingi ngatos-atosa anggenipun ngecakaken arta, sanajan telas nanging temanja.","If you had been careful in managing money yesterday, even if it was spent, it would have been beneficial."
@@ -323,7 +323,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 427,155,3,krama_alus,krama,alus,"Sejak tadi Bu Nata tersendawa saja, katanya perutnya kembung.","Wiwit mau Bu Nata segu kemawon, ngandikanipun padharanipun kembung.","Since earlier, Mrs. Nata has been burping, she said her stomach is bloated."
 428,156,0,ngoko,ngoko,biasa,Pemikiranmu itu seyogianya disampaiakn kepada Bapak Bupati saja!,Pamikiranmu iku prayoga katur bapak bupati wae.,Your thoughts should be conveyed to the Regent instead!
 429,156,1,ngoko_alus,ngoko,alus,Pemikiranmu itu seyogianya disampaiakn kepada Bapak Bupati saja!,Panggalihan panjenengan iku prayoga konjuk bapak bupati wae!,Your thoughts should be conveyed to the Regent instead!
-430,156,2,krama,krama,biasa,Pemikiranmu itu seyogianya disampaiakn kepada Bapak Bupati saja!,Pamanahan sampeynan menika prayogi katur bapak bupati kemawon!,Your thoughts should be conveyed to the Regent instead!
+430,156,2,krama,krama,biasa,Pemikiranmu itu seyogianya disampaiakn kepada Bapak Bupati saja!,Pamanahan sampeyan menika prayogi katur bapak bupati kemawon!,Your thoughts should be conveyed to the Regent instead!
 431,156,3,krama_alus,krama,alus,Pemikiranmu itu seyogianya disampaiakn kepada Bapak Bupati saja!,Panggalihan panjenengan prayogi konjuk bapak bupati kemawon!,Your thoughts should be conveyed to the Regent instead!
 432,157,0,ngoko,ngoko,biasa,Memberikannya undangan kepada para kawan saya kerjakannya sendiri!,Enggone menehi uleman marang para kanca dak awakane dhewe!,Giving out the invitations to my friends is his own task!
 433,157,1,ngoko_alus,ngoko,alus,Memberikannya undangan kepada para kawan saya kerjakannya sendiri!,Enggone nyaosi uleman marang para kanca adalem awakane dhewe!,Giving out the invitations to my friends is his own task!
@@ -334,9 +334,9 @@ index,group,label,level,base,honor,indonesian,javanese,english
 438,158,2,krama,krama,biasa,Ibu Kepala Sekolah berkenan (mau) mengerjakan sendiri memelihara taman.,Ibu Kepala Sekolah purun ngawaki piyambak ngupakara petamanan.,The Principal is willing to take care of the garden herself.
 439,158,3,krama_alus,krama,alus,Ibu Kepala Sekolah berkenan (mau) mengerjakan sendiri memelihara taman.,Ibu Kepala Sekolah kersa nyalirani piyambak ngupakara petamanan.,The Principal is willing to take care of the garden herself.
 440,159,0,ngoko,ngoko,biasa,"Jika pergi ke pasar sianglah saja, kira-kira pukul sepuluh!","Yen lunga menyang pasar awanana wae, kira-kira jam sapuluh!","If you go to the market, go around noon, around ten o'clock!"
-441,159,1,ngoko_alus,ngoko,alus,"Jika pergi ke pasar sianglah saja, kira-kira pukul sepuluh!","Yen tindhak menyang pasar panjenenngan awani wae, kira-kira jam sapuluh!","If you go to the market, go around noon, around ten o'clock!"
+441,159,1,ngoko_alus,ngoko,alus,"Jika pergi ke pasar sianglah saja, kira-kira pukul sepuluh!","Yen tindak menyang pasar panjenengan awani wae, kira-kira jam sapuluh!","If you go to the market, go around noon, around ten o'clock!"
 442,159,2,krama,krama,biasa,"Jika pergi ke pasar sianglah saja, kira-kira pukul sepuluh!","Yen kesah dhateng peken sampeyan siyangi kemawon, kinten-kinten pukul sadasa!","If you go to the market, go around noon, around ten o'clock!"
-443,159,3,krama_alus,krama,alus,"Jika pergi ke pasar sianglah saja, kira-kira pukul sepuluh!","Yen tindhak dhateng peken panjenengnan siyangi kemawon, kinten-kinten pukul sadasa!","If you go to the market, go around noon, around ten o'clock!"
+443,159,3,krama_alus,krama,alus,"Jika pergi ke pasar sianglah saja, kira-kira pukul sepuluh!","Yen tindak dhateng peken panjenengan siyangi kemawon, kinten-kinten pukul sadasa!","If you go to the market, go around noon, around ten o'clock!"
 444,160,0,ngoko,ngoko,biasa,Selama akan ujian ini dia siang malam belajar saja.,Sajrone arep ujian iki dheweke awan bengi sinau wae.,"During this exam period, he studied day and night."
 445,160,2,krama,krama,biasa,Selama akan ujian ini dia siang malam belajar saja.,Salebetipun badhe ujian menika piyambakipun siyang dalu sinau kemawon.,"During this exam period, he studied day and night."
 454,163,0,ngoko,ngoko,biasa,"Wah, tanaman pisang ini akan hidup.","Wah, tanduran gedhang iki bakal urip.","Wow, this banana plant will live."
@@ -348,7 +348,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 460,166,0,ngoko,ngoko,biasa,"Untuk menjaga kuatnya tulang, minumlah pil kalsium!","Kanggo njaga kuwating balung, ngombea pil kalsium!","To maintain strong bones, take calcium pills!"
 461,166,1,ngoko_alus,ngoko,alus,"Untuk menjaga kuatnya tulang, minumlah pil kalsium!","Kagem njaga kuwating tosan, panjenengan ngunjuk pil kalsium.","To maintain strong bones, take calcium pills!"
 462,166,2,krama,krama,biasa,"Untuk menjaga kuatnya tulang, minumlah pil kalsium!","Kangge njagi kiyating balung, sampeyan ngombe pil kalsium!","To maintain strong bones, take calcium pills!"
-463,166,3,krama_alus,krama,alus,"Untuk menjaga kuatnya tulang, minumlah pil kalsium!","Kagem njagi kiyating tosan, panjenengann ngunjuk pil kalsium!","To maintain strong bones, take calcium pills!"
+463,166,3,krama_alus,krama,alus,"Untuk menjaga kuatnya tulang, minumlah pil kalsium!","Kagem njagi kiyating tosan, panjenengan ngunjuk pil kalsium!","To maintain strong bones, take calcium pills!"
 468,168,0,ngoko,ngoko,biasa,Dik Rini mengembalikan buku bacaan milik Pak Hasan.,Dhik Rini mbalekake buku wacan duweke Pak Hasan.,Rini returned Mr. Hasan's reading book.
 469,168,1,ngoko_alus,ngoko,alus,Dik Rini mengembalikan buku bacaan milik Pak Hasan.,Dhik Rini nyaosake bali buku wacan kagungane Pak Hasan.,Rini returned Mr. Hasan's reading book.
 470,168,2,krama,krama,biasa,Dik Rini mengembalikan buku bacaan milik Pak Hasan.,Dhik Rini mangsulaken buku waosan gadhahanipun Pak Hasan.,Rini returned Mr. Hasan's reading book.
@@ -496,19 +496,19 @@ index,group,label,level,base,honor,indonesian,javanese,english
 650,232,0,ngoko,ngoko,biasa,"Dagangan ditawarkan kesana-kemari tidak laku, hanya menyebabkan mondar-mandir.","Tawa dagangan mrana-mrene ora payu, mung dadi laku.","The goods were offered here and there but didn't sell, only causing back-and-forth movement."
 651,232,2,krama,krama,biasa,"Dagangan ditawarkan kesana-kemari tidak laku, hanya menyebabkan mondar-mandir.","Tawi dagangan mrika-mriki boten pajeng, namun dados lampah.","The goods were offered here and there but didn't sell, only causing back-and-forth movement."
 652,233,0,ngoko,ngoko,biasa,"Menagih hutang tidak diberi, malah jadi pertengkaran.","Nagih utang ora diwenehi, malah dadi padu.","Demanding repayment of a debt was not met, and it instead led to an argument."
-653,233,2,krama,krama,biasa,"Menagih hutang tidak diberi, malah jadi pertengkaran.","Nagih sambutan boten dipun-sukani, malah dados paben.","Demanding repayment of a debt was not met, and it instead led to an argument."
+653,233,2,krama,krama,biasa,"Menagih hutang tidak diberi, malah jadi pertengkaran.","Nagih sambutan boten dipunsukani, malah dados paben.","Demanding repayment of a debt was not met, and it instead led to an argument."
 654,234,0,ngoko,ngoko,biasa,"Hanya melihat jatilan saja naik sepeda motor, setelah hilang dimarahi banyak orang.","Mung ndeleng jathilan wae nunggang pitmotor, bareng ilang dadi paran tutuhan.","Just watching the jatilan while riding a motorcycle, then got scolded by many people after disappearing."
-655,234,2,krama,krama,biasa,"Hanya melihat jatilan saja naik sepeda motor, setelah hilang dimarahi banyak orang.","Namun nningali jathilan kemawon numpak pitmotor, sareng ical dados paran tetahan.","Just watching the jatilan while riding a motorcycle, then got scolded by many people after disappearing."
+655,234,2,krama,krama,biasa,"Hanya melihat jatilan saja naik sepeda motor, setelah hilang dimarahi banyak orang.","Namun ningali jathilan kemawon numpak pitmotor, sareng ical dados paran tetahan.","Just watching the jatilan while riding a motorcycle, then got scolded by many people after disappearing."
 656,235,0,ngoko,ngoko,biasa,Pulanglah saja supaya tidak selalu dipikirkan oleh saudara-saudaramu.,Muliha wae supaya ora dadi pikirane sadulur!,Just go home so that your siblings don't always worry about you.
 657,235,1,ngoko_alus,ngoko,alus,Pulanglah saja supaya tidak selalu dipikirkan oleh saudara-saudaramu.,Panjenengan kondur wae supaya ora dadi panggalihe para sadulur!,Just go home so that your siblings don't always worry about you.
-658,235,2,krama,krama,biasa,Pulanglah saja supaya tidak selalu dipikirkan oleh saudara-saudaramu.,Sampeyan manthuk kemawon supados boten dados manahipun para sadherek!,Just go home so that your siblings don't always worry about you.
+658,235,2,krama,krama,biasa,Pulanglah saja supaya tidak selalu dipikirkan oleh saudara-saudaramu.,Sampeyan mantuk kemawon supados boten dados manahipun para sadherek!,Just go home so that your siblings don't always worry about you.
 659,235,3,krama_alus,krama,alus,Pulanglah saja supaya tidak selalu dipikirkan oleh saudara-saudaramu.,Panjenengan kondur kemawon supados boten dado panggalihipun para sadherek!,Just go home so that your siblings don't always worry about you.
 660,236,0,ngoko,ngoko,biasa,"Di desa, kamu bertempat tinggal bersama dengan saya!",Ana ing desa manggona dadi siji karo aku!,"In the village, you live together with me!"
 661,236,2,krama,krama,biasa,"Di desa, kamu bertempat tinggal bersama dengan saya!",Wonten ing dhusun sampeyan manggen dados satunggal kaliyan kula!,"In the village, you live together with me!"
 662,237,0,ngoko,ngoko,biasa,"Ikhlaskan saja uangnya, daripada berulang kali menagih hanya dimintai ditangguhkan, kan tidak lagi berkali-kali datang ke rumahnya!","Dhuwite eklasna wae, tinimbang bola bali nagih mung disemayani, tiwas dadi sikil!","Just let go of the money, rather than repeatedly asking for it and only being asked to postpone, right? You won't have to keep going to their house anymore!"
 663,237,2,krama,krama,biasa,"Ikhlaskan saja uangnya, daripada berulang kali menagih hanya dimintai ditangguhkan, kan tidak lagi berkali-kali datang ke rumahnya!","Artaniupun sampeyan eklasaken kemawon, tinimbang wongsal-wangsul nagih namung dipunsemadosi, tiwas dados suku!","Just let go of the money, rather than repeatedly asking for it and only being asked to postpone, right? You won't have to keep going to their house anymore!"
 664,238,0,ngoko,ngoko,biasa,"Ia sanggup prihatin, akhirnya sekarang dapat hidup bahagia.","Dheweke gelem prihatin, kadadeane saiki bisa urip mulya.","He was able to endure hardships, and now he can finally live happily."
-665,238,2,krama,krama,biasa,"Ia sanggup prihatin, akhirnya sekarang dapat hidup bahagia.","Piyambakipun purun prihatos, kadadosanipun sameniko saged desang mulya.","He was able to endure hardships, and now he can finally live happily."
+665,238,2,krama,krama,biasa,"Ia sanggup prihatin, akhirnya sekarang dapat hidup bahagia.","Piyambakipun purun prihatos, kadadosanipun samenika saged gesang mulya.","He was able to endure hardships, and now he can finally live happily."
 666,239,0,ngoko,ngoko,biasa,"Peristiwa kebakaran kemarin, sebabnya dari kompor meledak.","Kadadean kobongan dhek wingi, jalarane saka kompor jeblug.",Yesterday's fire incident was caused by an exploding stove.
 667,239,2,krama,krama,biasa,"Peristiwa kebakaran kemarin, sebabnya dari kompor meledak.","Kadadosan kebesmen kala wingi, jalaranipun saking kompor njeblug.",Yesterday's fire incident was caused by an exploding stove.
 668,240,0,ngoko,ngoko,biasa,Setelah Dewata Cengkar terjun ke laut kemudian tidak sengaja berubah wujud menjadi buaya putih.,Sawise dewata cengkar nyemplung sagara banjur salah kadaden awujud bajul putih.,"After Dewata Cengkar plunged into the sea, he accidentally transformed into a white crocodile."
@@ -775,10 +775,10 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1017,379,1,ngoko_alus,ngoko,alus,"Jangan makan isi nangka bakar, nanti kentutmu banyak!","Aja dhahar bakaran beton, mengko sarib panjenengan akeh!","Don't eat the roasted jackfruit seeds, or you'll fart a lot!"
 1018,379,2,krama,krama,biasa,"Jangan makan isi nangka bakar, nanti kentutmu banyak!","Sampun nedha bakaran beton, mangke entut sampeyan kathah!","Don't eat the roasted jackfruit seeds, or you'll fart a lot!"
 1019,379,3,krama_alus,krama,alus,"Jangan makan isi nangka bakar, nanti kentutmu banyak!","Sampun dhahar bakaran beton, mangke sarib panjenengan kathah!","Don't eat the roasted jackfruit seeds, or you'll fart a lot!"
-1020,380,0,ngoko,ngoko,biasa,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggonku nyilih piring, kabeh ana rong Iosin.","I lent out plates, there are two dozen in total."
-1021,380,1,ngoko_alus,ngoko,alus,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggon adalem nyuwun ngampil ambengan, kabeh ana rong Iosin.","I lent out plates, there are two dozen in total."
-1022,380,2,krama,krama,biasa,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggen kula nyambut lancaran, sadaya wonten kalih Iosin.","I lent out plates, there are two dozen in total."
-1023,380,3,krama_alus,krama,alus,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggen adalem nyuwun ngampil ambengan, sadaya wonten kalih Iosin.","I lent out plates, there are two dozen in total."
+1020,380,0,ngoko,ngoko,biasa,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggonku nyilih piring, kabeh ana rong losin.","I lent out plates, there are two dozen in total."
+1021,380,1,ngoko_alus,ngoko,alus,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggon adalem nyuwun ngampil ambengan, kabeh ana rong losin.","I lent out plates, there are two dozen in total."
+1022,380,2,krama,krama,biasa,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggen kula nyambut lancaran, sadaya wonten kalih losin.","I lent out plates, there are two dozen in total."
+1023,380,3,krama_alus,krama,alus,"Saya meminjamkan piring, semuanya ada dua dosin.","Enggen adalem nyuwun ngampil ambengan, sadaya wonten kalih losin.","I lent out plates, there are two dozen in total."
 1024,381,0,ngoko,ngoko,biasa,Ayam-ayammu itu kalau tidur tidak menetap tempat-tempatnya.,Pitik-pitikmu iku yen mapan ora ajeg enggon-enggonane.,Your chickens do not stay in one place when they sleep.
 1025,381,2,krama,krama,biasa,Ayam-ayammu itu kalau tidur tidak menetap tempat-tempatnya.,Ayam-ayam sampeyan menika yen mapan boten ajeg enggen-enggenanipun.,Your chickens do not stay in one place when they sleep.
 1026,382,0,ngoko,ngoko,biasa,Jika membuang sampah jangan di sembarang tempat!,Manawa mbuwang uwuh aja saenggon-enggon!,Do not litter!
@@ -810,9 +810,9 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1054,392,2,krama,krama,biasa,Katanya kemarin istrimu melahirkan?,Criyosipun kala wingi semah sampeyan nglairaken?,They said your wife gave birth yesterday?
 1055,392,3,krama_alus,krama,alus,Katanya kemarin istrimu melahirkan?,Ngandikanipun kala wingi ingkang garwa babaran?,They said your wife gave birth yesterday?
 1056,393,0,ngoko,ngoko,biasa,Sekarang kamu mempunyai anak berapa?,Saiki kowe nduwe anak pira?,How many children do you have now?
-1057,393,1,ngoko_alus,ngoko,alus,Sekarang kamu mempunyai anak berapa?,Saiki panjenengan kagugan putra pira?,How many children do you have now?
+1057,393,1,ngoko_alus,ngoko,alus,Sekarang kamu mempunyai anak berapa?,Saiki panjenengan kagungan putra pira?,How many children do you have now?
 1058,393,2,krama,krama,biasa,Sekarang kamu mempunyai anak berapa?,Samenika sampeyan gadhah anak pinten?,How many children do you have now?
-1059,393,3,krama_alus,krama,alus,Sekarang kamu mempunyai anak berapa?,Samenika panjenengan kagungan purtra pinten?,How many children do you have now?
+1059,393,3,krama_alus,krama,alus,Sekarang kamu mempunyai anak berapa?,Samenika panjenengan kagungan putra pinten?,How many children do you have now?
 1060,394,0,ngoko,ngoko,biasa,Saya mempunyai hal yang akan disampaikan kepada Pak Camat tentang Karang Taruna.,Aku duwe atur marang Pak Camat bab Karang Taruna.,I have something to convey to the Sub-district Head about the Youth Organization.
 1061,394,1,ngoko_alus,ngoko,alus,Saya mempunyai hal yang akan disampaikan kepada Pak Camat tentang Karang Taruna.,Aku duwe unjuk marang Pak Camat bab Karang Taruna.,I have something to convey to the Sub-district Head about the Youth Organization.
 1062,394,2,krama,krama,biasa,Saya mempunyai hal yang akan disampaikan kepada Pak Camat tentang Karang Taruna.,Kula gadhah atur dhateng Pak Camat bab Karang Taruna.,I have something to convey to the Sub-district Head about the Youth Organization.
@@ -821,7 +821,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1065,395,1,ngoko_alus,ngoko,alus,Pak Brata akan mempunyai hajat mengkhitankan anaknya.,Pak Brata arep kagungan kersa nyupitake putrane.,Mr. Brata is planning to have a circumcision ceremony for his son.
 1066,395,2,krama,krama,biasa,Pak Brata akan mempunyai hajat mengkhitankan anaknya.,Pak Brata badhe gadhah damel netakaken anakipun.,Mr. Brata is planning to have a circumcision ceremony for his son.
 1067,395,3,krama_alus,krama,alus,Pak Brata akan mempunyai hajat mengkhitankan anaknya.,Pak Brata badhe kagungan kersa nyupitaken putranipun.,Mr. Brata is planning to have a circumcision ceremony for his son.
-1076,398,0,ngoko,ngoko,biasa,"Anak itu nakal, saya mempunyai kelereng diaku miliknya.","Bocak kae urik, aku duwe neker didhaku.","The child is naughty, I have marbles that he claims are his."
+1076,398,0,ngoko,ngoko,biasa,"Anak itu nakal, saya mempunyai kelereng diaku miliknya.","Bocah kae urik, aku duwe neker didhaku.","The child is naughty, I have marbles that he claims are his."
 1077,398,2,krama,krama,biasa,"Anak itu nakal, saya mempunyai kelereng diaku miliknya.","Lare menika urik, kula gadhah neker dipundhaken.","The child is naughty, I have marbles that he claims are his."
 1080,400,0,ngoko,ngoko,biasa,Robot-robotan Totok dapat berjalan sendiri.,Robot-robotane Totok bisa mlaku dhewe.,Totok's toy robot can walk on its own.
 1081,400,2,krama,krama,biasa,Robot-robotan Totok dapat berjalan sendiri.,Robot-robotane Totok saged mlampah piyambak,Totok's toy robot can walk on its own.
@@ -846,7 +846,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1108,413,0,ngoko,ngoko,biasa,"Giman sakit panasnya empat puluh derajat, tetapi sekarang sudah turun. (merendah)","Giman lara panase patang puluh grad, nanging saiki wis mudhun.","How was the fever at forty degrees, but now it has gone down. (lowering)"
 1109,413,2,krama,krama,biasa,"Giman sakit panasnya empat puluh derajat, tetapi sekarang sudah turun. (merendah)","Giman sakit benteripun kawan dasa grad, nanging samenika sampun mandhap.","How was the fever at forty degrees, but now it has gone down. (lowering)"
 1110,414,0,ngoko,ngoko,biasa,Yang berdatangan kemari itu para atasan saya.,Sing padha teka mrene kae para dhedhuwuranku.,Those who are coming here are my superiors.
-1111,414,2,krama,krama,biasa,Yang berdatangan kemari itu para atasan saya.,Ingkang sami rawuh meiki menika para nginggilan adalem.,Those who are coming here are my superiors.
+1111,414,2,krama,krama,biasa,Yang berdatangan kemari itu para atasan saya.,Ingkang sami rawuh mriki menika para nginggilan adalem.,Those who are coming here are my superiors.
 1112,415,0,ngoko,ngoko,biasa,Buyung itu mulutnya menghadap ke atas.,Klenthing iku cangkeme marep mandhuwur.,The boy's mouth is facing upwards.
 1113,415,2,krama,krama,biasa,Buyung itu mulutnya menghadap ke atas.,Klenthing menika cangkemipun majeng manginggil.,The boy's mouth is facing upwards.
 1114,416,0,ngoko,ngoko,biasa,Bukunya berada di atas almari.,Bukune ana ing dhuwur lemari.,The book is on top of the cupboard.
@@ -864,7 +864,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1134,423,0,ngoko,ngoko,biasa,Anak yang pingsan tadi sekarang sudah siuman.,Murid sing semaput mau saiki wis eling.,The child who fainted earlier is now conscious.
 1135,423,2,krama,krama,biasa,Anak yang pingsan tadi sekarang sudah siuman.,Murid ingkang semaput wau samenika sampun enget.,The child who fainted earlier is now conscious.
 1136,424,0,ngoko,ngoko,biasa,"Adik saya sekarang sudah ingat (sadar), tidak berjudi lagi.","Adhiku saiki wis eling, ora main maneh.",My younger sibling is now aware and no longer gambles.
-1137,424,2,krama,krama,biasa,"Adik saya sekarang sudah ingat (sadar), tidak berjudi lagi.","Adhi kula samenika sampn enget, boten main malih.",My younger sibling is now aware and no longer gambles.
+1137,424,2,krama,krama,biasa,"Adik saya sekarang sudah ingat (sadar), tidak berjudi lagi.","Adhi kula samenika sampun enget, boten main malih.",My younger sibling is now aware and no longer gambles.
 1138,425,0,ngoko,ngoko,biasa,"Ingat-ingatkanlah, lahirnya kemenakan saya itu tanggal berapa!","Eling-elingna, laire keponakanku kae tanggal pira!","Please remind me, what date was my nephew born?"
 1139,425,1,ngoko_alus,ngoko,alus,"Ingat-ingatkanlah, lahirnya kemenakan saya itu tanggal berapa!","Panjenengan eling-elingake, laire keponakan adalem kae tanggal pira!","Please remind me, what date was my nephew born?"
 1140,425,2,krama,krama,biasa,"Ingat-ingatkanlah, lahirnya kemenakan saya itu tanggal berapa!","Sampeyan enget-engetaken, lairipun kepenakan kula menika tanggal pinten!","Please remind me, what date was my nephew born?"
@@ -955,12 +955,12 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1239,467,3,krama_alus,krama,alus,"Entah, suami/istri-mu tadi pergi ke mana!","Duka dalem, ingkang garwa wau tindak dhateng pundi!",I don't know where your husband/wife went earlier!
 1240,468,0,ngoko,ngoko,biasa,"Tapal itu ditempelkan di perut, jika pupuk di ubun-ubun.","Tapel iku ditempelake ing weteng, yen pupuk ana ing embun-embun.","The poultice is applied to the stomach, while the fertilizer is placed on the crown of the head."
 1241,468,1,ngoko_alus,ngoko,alus,"Tapal itu ditempelkan di perut, jika pupuk di ubun-ubun.","Raketan iku ditempelake ing padharan, yen pupuk ana ing pasundhulan.","The poultice is applied to the stomach, while the fertilizer is placed on the crown of the head."
-1242,468,2,krama,krama,biasa,"Tapal itu ditempelkan di perut, jika pupuk di ubun-ubun.","Tapel menika dipuntempelaken ing wereng, yen pupuk wonten ing embun-embun.","The poultice is applied to the stomach, while the fertilizer is placed on the crown of the head."
+1242,468,2,krama,krama,biasa,"Tapal itu ditempelkan di perut, jika pupuk di ubun-ubun.","Tapel menika dipuntempelaken ing weteng, yen pupuk wonten ing embun-embun.","The poultice is applied to the stomach, while the fertilizer is placed on the crown of the head."
 1243,468,3,krama_alus,krama,alus,"Tapal itu ditempelkan di perut, jika pupuk di ubun-ubun.","Raketan menika dipuntempelaken ing padharan, yen pupuk wonten ing pasundhulan.","The poultice is applied to the stomach, while the fertilizer is placed on the crown of the head."
 1244,469,0,ngoko,ngoko,biasa,"Bu Ayu: Nak Bagus, kemarilah makan dahulu! Bagus: Tidak Bu, (Terima kasih Bu), saya masih kenyang.","Bu Ayu : Nak Bagus, mrenea mangan dhisik! Bagus :Emoh Bu, aku isih wareg.","Mrs. Ayu: Bagus, come here and eat first! Bagus: No, Ma'am, (Thank you, Ma'am), I'm still full."
-1245,469,1,ngoko_alus,ngoko,alus,"Bu Ayu: Nak Bagus, kemarilah makan dahulu! Bagus: Tidak Bu, (Terima kasih Bu), saya masih kenyang.","Bu Ayu : Nak Bagus, panjenengan tindhak mrene dhahar dhisik! Bagus :Maturnuwun Bu, adalem isih wareg.","Mrs. Ayu: Bagus, come here and eat first! Bagus: No, Ma'am, (Thank you, Ma'am), I'm still full."
+1245,469,1,ngoko_alus,ngoko,alus,"Bu Ayu: Nak Bagus, kemarilah makan dahulu! Bagus: Tidak Bu, (Terima kasih Bu), saya masih kenyang.","Bu Ayu : Nak Bagus, panjenengan tindak mrene dhahar dhisik! Bagus :Maturnuwun Bu, adalem isih wareg.","Mrs. Ayu: Bagus, come here and eat first! Bagus: No, Ma'am, (Thank you, Ma'am), I'm still full."
 1246,469,2,krama,krama,biasa,"Bu Ayu: Nak Bagus, kemarilah makan dahulu! Bagus: Tidak Bu, (Terima kasih Bu), saya masih kenyang.","Bu Ayu : Nak Bagus, sampeyan mriki nedha rumiyin! Bagus :Mboten Bu, kula taksih tuwuk.","Mrs. Ayu: Bagus, come here and eat first! Bagus: No, Ma'am, (Thank you, Ma'am), I'm still full."
-1247,469,3,krama_alus,krama,alus,"Bu Ayu: Nak Bagus, kemarilah makan dahulu! Bagus: Tidak Bu, (Terima kasih Bu), saya masih kenyang.","Bu Ayu : Nak Bagus, panjenengan tindhak mriki dhahar rumiyin! Bagus :Maturnuwun Bu, adalem taksih tuwuk.","Mrs. Ayu: Bagus, come here and eat first! Bagus: No, Ma'am, (Thank you, Ma'am), I'm still full."
+1247,469,3,krama_alus,krama,alus,"Bu Ayu: Nak Bagus, kemarilah makan dahulu! Bagus: Tidak Bu, (Terima kasih Bu), saya masih kenyang.","Bu Ayu : Nak Bagus, panjenengan tindak mriki dhahar rumiyin! Bagus :Maturnuwun Bu, adalem taksih tuwuk.","Mrs. Ayu: Bagus, come here and eat first! Bagus: No, Ma'am, (Thank you, Ma'am), I'm still full."
 1252,471,0,ngoko,ngoko,biasa,Di mana saja sekarang sudah banyak radio.,Ana ing ngendi wae saiki awis akeh radhio.,Radios are now available almost everywhere.
 1253,471,2,krama,krama,biasa,Di mana saja sekarang sudah banyak radio.,Wonten ing pundi kemawon samenika sampun kathah radio.,Radios are now available almost everywhere.
 1254,472,0,ngoko,ngoko,biasa,Di mana saja ada Kantor Pos yang dekat?,Ing ngendi wae ana Kantor Pos sing cedhak?,Where are the nearby post offices?
@@ -981,8 +981,8 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1273,479,2,krama,krama,biasa,Bambang Kumbayana itu masa mudanya Pendhita Durna.,Bambang Kumbayana menika enem-enemanipun Pendhita Durna.,Bambang Kumbayana in his youth was Pendhita Durna.
 1276,481,0,ngoko,ngoko,biasa,Rumah kosong itu sekarang menjadi tempat tinggal kelelawar.,Omah suwung kuwi saiki dadi enggon lawa.,The empty house has now become a home for bats.
 1277,481,2,krama,krama,biasa,Rumah kosong itu sekarang menjadi tempat tinggal kelelawar.,Griya suweng menika samenika dados enggen lawa,The empty house has now become a home for bats.
-1278,482,0,ngoko,ngoko,biasa,Ia menulis di mana?,Enggone nulis ana ing ngendhi?,Where is he/she writing?
-1279,482,2,krama,krama,biasa,Ia menulis di mana?,Enggenipun nyerat wonten ing pundhi?,Where is he/she writing?
+1278,482,0,ngoko,ngoko,biasa,Ia menulis di mana?,Enggone nulis ana ing ngendi?,Where is he/she writing?
+1279,482,2,krama,krama,biasa,Ia menulis di mana?,Enggenipun nyerat wonten ing pundi?,Where is he/she writing?
 1280,483,0,ngoko,ngoko,biasa,Engkau tidur apakah berselimut kain?,Enggonmu turu apa kemulan jarit?,Are you sleeping covered with a cloth?
 1281,483,1,ngoko_alus,ngoko,alus,Engkau tidur apakah berselimut kain?,Enggon panjenengan sare apa singeban nyamping?,Are you sleeping covered with a cloth?
 1282,483,2,krama,krama,biasa,Engkau tidur apakah berselimut kain?,Enggen sampeyan tilem menapa kemulan singjang?,Are you sleeping covered with a cloth?
@@ -1014,7 +1014,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1308,491,0,ngoko,ngoko,biasa,"Pak Guru tidak pulang, akan saya beri nasi dan minuman.","Pak Guru ora mulih, arep daketeri sega karo wedang.","The teacher didn't go home, I will give him rice and a drink."
 1309,491,1,ngoko_alus,ngoko,alus,"Pak Guru tidak pulang, akan saya beri nasi dan minuman.","Pak Guru ora kondur, arep adalem caosi dhahar karo unjukan.","The teacher didn't go home, I will give him rice and a drink."
 1310,491,2,krama,krama,biasa,"Pak Guru tidak pulang, akan saya beri nasi dan minuman.","Pak Guru boten mantuk, badhe kula eteri sekul kaliyan wedang.","The teacher didn't go home, I will give him rice and a drink."
-1311,491,3,krama_alus,krama,alus,"Pak Guru tidak pulang, akan saya beri nasi dan minuman.","Pak Guru boten kondur, badhe adalem caosi dhahar kaliyan unjukkan.","The teacher didn't go home, I will give him rice and a drink."
+1311,491,3,krama_alus,krama,alus,"Pak Guru tidak pulang, akan saya beri nasi dan minuman.","Pak Guru boten kondur, badhe adalem caosi dhahar kaliyan unjukan.","The teacher didn't go home, I will give him rice and a drink."
 1312,492,0,ngoko,ngoko,biasa,Raden Janaka pergi ke pertapaan diantar pengiring panakawan.,Raden Janaka lunga menyang pretapan dietutake prepat panakawan.,Raden Janaka went to the hermitage accompanied by his panakawan attendants.
 1313,492,1,ngoko_alus,ngoko,alus,Raden Janaka pergi ke pertapaan diantar pengiring panakawan.,Raden Janaka tindak menyang pretapan didherekake prepat panakawan.,Raden Janaka went to the hermitage accompanied by his panakawan attendants.
 1314,492,2,krama,krama,biasa,Raden Janaka pergi ke pertapaan diantar pengiring panakawan.,Raden Janaka kesah dhateng pretapan dipunetutaken prepat panakawan.,Raden Janaka went to the hermitage accompanied by his panakawan attendants.
@@ -1068,12 +1068,12 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1372,516,2,krama,krama,biasa,Besok pagi kamu minta dibangunkan pukul berapa?,Benjing enjing sampeyan nedha dipun-gigah pukul pinten?,What time do you want to be woken up tomorrow morning?
 1373,516,3,krama_alus,krama,alus,Besok pagi kamu minta dibangunkan pukul berapa?,Benjing enjing panjenengan mundhut dipunwungu pukul pinten?,What time do you want to be woken up tomorrow morning?
 1374,517,0,ngoko,ngoko,biasa,Vitamin C itu dapat untuk mencegah sakit gusi.,Vitamin C iku kena kanggo nyegah lara gusi.,Vitamin C can help prevent gum disease.
-1375,517,1,ngoko_alus,ngoko,alus,Vitamin C itu dapat untuk mencegah sakit gusi.,Vitamin C iku kena kaglm nyegah gerah wingkisan.,Vitamin C can help prevent gum disease.
+1375,517,1,ngoko_alus,ngoko,alus,Vitamin C itu dapat untuk mencegah sakit gusi.,Vitamin C iku kena kagem nyegah gerah wingkisan.,Vitamin C can help prevent gum disease.
 1376,517,2,krama,krama,biasa,Vitamin C itu dapat untuk mencegah sakit gusi.,Vitamin C menika kenging kangge nyegah sakit gusi.,Vitamin C can help prevent gum disease.
 1377,517,3,krama_alus,krama,alus,Vitamin C itu dapat untuk mencegah sakit gusi.,Vitamin C menika kenging kagem nyegah gerah wingkisan.,Vitamin C can help prevent gum disease.
 1382,519,0,ngoko,ngoko,biasa,"Silakan duduk di sini, ini bakminya dimakan!","Ayo lungguh kene, iki bakmine diicipi!","Please sit here, here's the noodles, enjoy!"
 1383,519,1,ngoko_alus,ngoko,alus,"Silakan duduk di sini, ini bakminya dimakan!","Sumangga pinarak kene, iki bakmine dikedhapi!","Please sit here, here's the noodles, enjoy!"
-1384,519,2,krama,krama,biasa,"Silakan duduk di sini, ini bakminya dimakan!","Mangga Ienggah ngriki, menika bakminipun dipunicipi!","Please sit here, here's the noodles, enjoy!"
+1384,519,2,krama,krama,biasa,"Silakan duduk di sini, ini bakminya dimakan!","Mangga Lenggah ngriki, menika bakminipun dipunicipi!","Please sit here, here's the noodles, enjoy!"
 1385,519,3,krama_alus,krama,alus,"Silakan duduk di sini, ini bakminya dimakan!","Sumangga pinarak ngriki, menika bakminipun dipunkedhapi!","Please sit here, here's the noodles, enjoy!"
 1386,520,0,ngoko,ngoko,biasa,"Anak perempuanmu ini bulu matanya asli tumengen tawang. (bulu mata tumengeng tawang, bulu mata yang melengkung ke atas)",Anakmu wadon iki idepe asli tumengeng tawang,Your daughter's eyelashes naturally curl upwards.
 1387,520,1,ngoko_alus,ngoko,alus,"Anak perempuanmu ini bulu matanya asli tumengen tawang. (bulu mata tumengeng tawang, bulu mata yang melengkung ke atas)",Putra putri panjenengan iki ibinge asli tumengeng tawang,Your daughter's eyelashes naturally curl upwards.
@@ -1094,7 +1094,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1402,526,0,ngoko,ngoko,biasa,Itu tadi kalau tidak bangun kesiangan.,Iku mau manawa ora kerinan.,That was if I didn't wake up late.
 1403,526,2,krama,krama,biasa,Itu tadi kalau tidak bangun kesiangan.,Menika wau manawi boten kerinan.,That was if I didn't wake up late.
 1404,527,0,ngoko,ngoko,biasa,Itu tadi semuanya memang yang saya harapkan.,Iku mau kabeh mula sing dak-arep-arep.,That was indeed everything I had hoped for.
-1405,527,2,krama,krama,biasa,Itu tadi semuanya memang yang saya harapkan.,Monika wau sadaya mila ingkang kula ajeng-ajeng.,That was indeed everything I had hoped for.
+1405,527,2,krama,krama,biasa,Itu tadi semuanya memang yang saya harapkan.,Menika wau sadaya mila ingkang kula ajeng-ajeng.,That was indeed everything I had hoped for.
 1406,528,0,ngoko,ngoko,biasa,"Mbak Srini mempunyai cermin kecil, yang sering untuk berbedak.",Mbak Srini duwe pangilon cilik sok kanggo pupuran.,"Ms. Srini has a small mirror, which she often uses for applying powder."
 1407,528,1,ngoko_alus,ngoko,alus,"Mbak Srini mempunyai cermin kecil, yang sering untuk berbedak.","Mbak Srini kagungan paningalan cilik, sok kagem tasikan.","Ms. Srini has a small mirror, which she often uses for applying powder."
 1408,528,2,krama,krama,biasa,"Mbak Srini mempunyai cermin kecil, yang sering untuk berbedak.","Mbak Srini gadhah pangilon cilik, asring kangge pupuran.","Ms. Srini has a small mirror, which she often uses for applying powder."
@@ -1197,7 +1197,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1529,575,1,ngoko_alus,ngoko,alus,Di Bali banyak wisatawan yang melihat upacara Ngaben atau membakar mayat.,Ing Bali akeh wisatawan sing padha mriksani upacara Ngaben utawa ngobong layon.,"In Bali, many tourists watch the Ngaben ceremony or cremation."
 1530,575,2,krama,krama,biasa,Di Bali banyak wisatawan yang melihat upacara Ngaben atau membakar mayat.,Ing Bali kathah wisatawan ingkang sami ningali upacara Ngaben utawi mbesmi jisim.,"In Bali, many tourists watch the Ngaben ceremony or cremation."
 1531,575,3,krama_alus,krama,alus,Di Bali banyak wisatawan yang melihat upacara Ngaben atau membakar mayat.,Ing Bali kathah wisatawan ingkang sami mriksani upacara Ngaben utawi mbesmi layon.,"In Bali, many tourists watch the Ngaben ceremony or cremation."
-1532,576,0,ngoko,ngoko,biasa,Bu Niken disuruh menjadi guru tari di sekolah.,Bu Niken dikon dadi guru joged ana ing sdkolahan.,Ms. Niken was asked to become a dance teacher at the school.
+1532,576,0,ngoko,ngoko,biasa,Bu Niken disuruh menjadi guru tari di sekolah.,Bu Niken dikon dadi guru joged ana ing sekolahan.,Ms. Niken was asked to become a dance teacher at the school.
 1533,576,1,ngoko_alus,ngoko,alus,Bu Niken disuruh menjadi guru tari di sekolah.,Bu Niken diaturi dadi guru beksa ana ing sekolahan.,Ms. Niken was asked to become a dance teacher at the school.
 1534,576,2,krama,krama,biasa,Bu Niken disuruh menjadi guru tari di sekolah.,Bu Niken dipunken dados guru joged wonten ing sekolahan.,Ms. Niken was asked to become a dance teacher at the school.
 1535,576,3,krama_alus,krama,alus,Bu Niken disuruh menjadi guru tari di sekolah.,Bu Niken dipunaturi dados guru beksa wonten ing sekolahan.,Ms. Niken was asked to become a dance teacher at the school.
@@ -1290,7 +1290,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1642,619,0,ngoko,ngoko,biasa,"Anak nakal itu perlu dinasehati, jangan sampai menjadi-jadi.","Bocah nakal iku perlu dikandhani, aja nganti kebanjur-banjur.","The naughty child needs to be advised, so it doesn't get worse."
 1643,619,2,krama,krama,biasa,"Anak nakal itu perlu dinasehati, jangan sampai menjadi-jadi.","Lare nakal menika perlu dipun criyosi, sampun ngantos kelajeng-lajeng.","The naughty child needs to be advised, so it doesn't get worse."
 1644,620,0,ngoko,ngoko,biasa,Matamu kok kejap berkali-kali itu kenapa?,Matamu kok kedhep nrithil iku kena apa?,Why are your eyes blinking repeatedly like that?
-1645,620,1,ngoko_alus,ngoko,alus,Matamu kok kejap berkali-kali itu kenapa?,Tinggal panjenengan kok kejep nrithil iku kena apa?,Why are your eyes blinking repeatedly like that?
+1645,620,1,ngoko_alus,ngoko,alus,Matamu kok kejap berkali-kali itu kenapa?,Tingal panjenengan kok kejep nrithil iku kena apa?,Why are your eyes blinking repeatedly like that?
 1646,620,2,krama,krama,biasa,Matamu kok kejap berkali-kali itu kenapa?,Mripat sampeyan kok kedhep nrithil menika kenging menapa?,Why are your eyes blinking repeatedly like that?
 1647,620,3,krama_alus,krama,alus,Matamu kok kejap berkali-kali itu kenapa?,Tingal panjenengan kok kejep nrithil menika kenging menapa?,Why are your eyes blinking repeatedly like that?
 1648,621,0,ngoko,ngoko,biasa,Ambilkan kelud untuk membersihkan tempat tidur!,Jupukna kelud kanggo ngresiki peturon!,Get the duster to clean the bed!
@@ -1351,9 +1351,9 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1707,642,1,ngoko_alus,ngoko,alus,"Bu Sri, suruhlah Tinah mengembalikan piring Bu Fitri!","Bu Sri, panjenengan utus Tinah nyaosake bali ambengane Bu Fitri!","Mrs. Sri, tell Tinah to return Mrs. Fitri's plate!"
 1708,642,2,krama,krama,biasa,"Bu Sri, suruhlah Tinah mengembalikan piring Bu Fitri!","Bu Sri, sampeyan kengken Tinah mangsulaken piringipun Bu Fitri!","Mrs. Sri, tell Tinah to return Mrs. Fitri's plate!"
 1709,642,3,krama_alus,krama,alus,"Bu Sri, suruhlah Tinah mengembalikan piring Bu Fitri!","Bu Sri, panjenengan utus Tinah nyaosaken wangsul ambenganipun Bu Fitri!","Mrs. Sri, tell Tinah to return Mrs. Fitri's plate!"
-1710,643,0,ngoko,ngoko,biasa,"Bu Sri, piring Bu Fitri dua puluh dosin, mengembalikannya suruhkanlah pada kawan-kawan Tinah!","Bu Sri, piringe Bu Fitri rong puluh Iosin, anggone mbalekake kongkon-na kanca-kancane Tinah!","Mrs. Sri, Mrs. Fitri's plates are twenty dozen, have them returned through Tinah's friends!"
-1711,643,1,ngoko_alus,ngoko,alus,"Bu Sri, piring Bu Fitri dua puluh dosin, mengembalikannya suruhkanlah pada kawan-kawan Tinah!","Bu Sri, ambengane Bu Fitri rong puluh Iosin, anggone nyaosake bali panjenengan utusake kanca-kancane Tinah!","Mrs. Sri, Mrs. Fitri's plates are twenty dozen, have them returned through Tinah's friends!"
-1712,643,2,krama,krama,biasa,"Bu Sri, piring Bu Fitri dua puluh dosin, mengembalikannya suruhkanlah pada kawan-kawan Tinah!","Bu Sri, piringipun Bu Fitri kalih dasa Iosin, anggenipun mangsulaken sampeyan kengkenaken kanca-kancanipun Tinah!","Mrs. Sri, Mrs. Fitri's plates are twenty dozen, have them returned through Tinah's friends!"
+1710,643,0,ngoko,ngoko,biasa,"Bu Sri, piring Bu Fitri dua puluh dosin, mengembalikannya suruhkanlah pada kawan-kawan Tinah!","Bu Sri, piringe Bu Fitri rong puluh losin, anggone mbalekake kongkon-na kanca-kancane Tinah!","Mrs. Sri, Mrs. Fitri's plates are twenty dozen, have them returned through Tinah's friends!"
+1711,643,1,ngoko_alus,ngoko,alus,"Bu Sri, piring Bu Fitri dua puluh dosin, mengembalikannya suruhkanlah pada kawan-kawan Tinah!","Bu Sri, ambengane Bu Fitri rong puluh losin, anggone nyaosake bali panjenengan utusake kanca-kancane Tinah!","Mrs. Sri, Mrs. Fitri's plates are twenty dozen, have them returned through Tinah's friends!"
+1712,643,2,krama,krama,biasa,"Bu Sri, piring Bu Fitri dua puluh dosin, mengembalikannya suruhkanlah pada kawan-kawan Tinah!","Bu Sri, piringipun Bu Fitri kalih dasa losin, anggenipun mangsulaken sampeyan kengkenaken kanca-kancanipun Tinah!","Mrs. Sri, Mrs. Fitri's plates are twenty dozen, have them returned through Tinah's friends!"
 1713,643,3,krama_alus,krama,alus,"Bu Sri, piring Bu Fitri dua puluh dosin, mengembalikannya suruhkanlah pada kawan-kawan Tinah!","Bu Sri, ambenganipun Bu Fitri kalih dasa losin, anggenipun nyaosaken wangsul panjenengan utusaken kanca-kancanipun Tinah!","Mrs. Sri, Mrs. Fitri's plates are twenty dozen, have them returned through Tinah's friends!"
 1714,644,0,ngoko,ngoko,biasa,"Pak Ikhsan, menyuruhlah Parjan menunggu dan membersih-bersihkan rumah yang baru!","Pak Ikhsan, ngongkona Parjan nunggu lan reresik omah sing anyar!","Mr. Ikhsan, have Parjan wait and clean up the new house!"
 1715,644,1,ngoko_alus,ngoko,alus,"Pak Ikhsan, menyuruhlah Parjan menunggu dan membersih-bersihkan rumah yang baru!","Pak Ikhsan, panjenengan ngutus Parjan nunggu lan reresik dalem sing anyar!","Mr. Ikhsan, have Parjan wait and clean up the new house!"
@@ -1524,7 +1524,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1924,722,0,ngoko,ngoko,biasa,"Jika mau membeli, nanti istrimu saya bawakan kucing.","Yen gelem tuku, mengko bojomu dakgawakne kalung.","If you want to buy it, I'll bring your wife a cat later."
 1925,722,1,ngoko_alus,ngoko,alus,"Jika mau membeli, nanti istrimu saya bawakan kucing.","Yen kersa mundhut, mengko ingkang garwa adalem gawakne sangsangan.","If you want to buy it, I'll bring your wife a cat later."
 1926,722,2,krama,krama,biasa,"Jika mau membeli, nanti istrimu saya bawakan kucing.","Yen purun tumbas, mangke semah sampeyan kula bektakaken kalung.","If you want to buy it, I'll bring your wife a cat later."
-1927,722,3,krama_alus,krama,alus,"Jika mau membeli, nanti istrimu saya bawakan kucing.","Yen kersa mundut, mangke ingkang garwa adalem-bektakaken sangsangan.","If you want to buy it, I'll bring your wife a cat later."
+1927,722,3,krama_alus,krama,alus,"Jika mau membeli, nanti istrimu saya bawakan kucing.","Yen kersa mundhut, mangke ingkang garwa adalem-bektakaken sangsangan.","If you want to buy it, I'll bring your wife a cat later."
 1928,723,0,ngoko,ngoko,biasa,Setelah hidup (ada) di desa saya merasa tenteram.,Sawise urip neng desa aku rumangsa tentrem.,"After living in the village, I feel at peace."
 1929,723,2,krama,krama,biasa,Setelah hidup (ada) di desa saya merasa tenteram.,Sasampunipun gesang wonten ing dhusun kula rumaos tentrem.,"After living in the village, I feel at peace."
 1930,724,0,ngoko,ngoko,biasa,Pulanglah ke desa sekarang saja!,Muliha nang desa saiki wae!,Just go back to the village now!
@@ -1582,7 +1582,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1984,740,2,krama,krama,biasa,"Jikalau dik Tinah itu akan kau-ambil istri, orang tuanya sangat boleh.","Manawi dhik Tinah menika badhe sampeyan-pek semah, tiyang sepuhipun kangsalen.","If you want to take Tinah as your wife, her parents are very agreeable."
 1985,741,0,ngoko,ngoko,biasa,Perkenankanlah saya berkata sebentar!,Muga oleha aku matur sadhela!,Allow me to speak for a moment!
 1986,741,1,ngoko_alus,ngoko,alus,Perkenankanlah saya berkata sebentar!,Muga keparenga adalem munjuk sadhela!,Allow me to speak for a moment!
-1987,741,2,krama,krama,biasa,Perkenankanlah saya berkata sebentar!,Mugi angsala ku la matur sakedhap!,Allow me to speak for a moment!
+1987,741,2,krama,krama,biasa,Perkenankanlah saya berkata sebentar!,Mugi angsala kula matur sakedhap!,Allow me to speak for a moment!
 1988,741,3,krama_alus,krama,alus,Perkenankanlah saya berkata sebentar!,Mugi keparenga adalem munjuk sakedhap!,Allow me to speak for a moment!
 1989,742,0,ngoko,ngoko,biasa,Pak Darja membeli rumah di tepi jalan.,Pak Darja tuku omah ing pinggir dalan.,Mr. Darja bought a house by the roadside.
 1990,742,1,ngoko_alus,ngoko,alus,Pak Darja membeli rumah di tepi jalan.,Pak Darja mundhut dalem ing pinggir dalan.,Mr. Darja bought a house by the roadside.
