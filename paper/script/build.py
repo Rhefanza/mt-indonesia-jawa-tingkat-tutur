@@ -29,7 +29,8 @@ TEXT_W = Cm(16.5)
 
 # ---------------------------------------------------------------- inline markup
 NUM = {}  # {"fig:eda": 3, "tab:cmp": 2}, diisi sebelum build dari urutan BODY
-WIDTH = {"flow": 12.0, "trade": 14.5, "fish": 15.5, "audit": 15.0, "eda": 14.5, "lc": 15.5}
+WIDTH = {"flow": 12.0, "trade": 13.0, "fish": 15.5, "audit": 15.0, "eda": 11.0, "lc": 15.5,
+         "kurva": 15.5, "typo": 12.5, "forest": 16.0, "konfusi": 16.0, "oov": 15.5}
 
 
 def number_blocks(body):
@@ -175,25 +176,52 @@ class Builder:
         self.caption(f"Gambar {self.fig_n}.", text)
 
     def table(self, key, title, header, rows, widths=None, notes=None, font=8.5, bold_rows=()):
+        """Tabel gaya IEEE: tanpa garis vertikal, hanya garis atas, bawah header, dan bawah tabel; selebar teks;
+        kolom teks rata kiri-kanan (justify), kolom angka rata tengah."""
         self.tab_n += 1; assert NUM["tab:" + key] == self.tab_n
-        left = {i for i, h in enumerate(header) if h in ("Method", "Varian")}
+        def is_text(j):
+            vals = [str(r[j]) for r in rows]
+            return header[j] in ("Method", "Varian") or (
+                sum(bool(re.search(r"[A-Za-z]{3}", v)) for v in vals) > len(vals) / 2
+                and sum(map(len, vals)) / max(len(vals), 1) >= 12)
+        text_cols = {j for j in range(len(header)) if is_text(j)}
         cap = self.caption(f"Tabel {self.tab_n}.", title)
         cap.paragraph_format.keep_with_next = True; cap.paragraph_format.space_after = Pt(3)
         t = self.doc.add_table(rows=1 + len(rows), cols=len(header))
-        t.style = self.doc.styles["Table Grid"]
         self.sect.addprevious(t._tbl)
+        tblPr = t._tbl.tblPr
+        borders = OxmlElement("w:tblBorders")
+        for edge, sz in (("top", 8), ("left", 0), ("bottom", 8), ("right", 0), ("insideH", 0), ("insideV", 0)):
+            e = OxmlElement(f"w:{edge}")
+            e.set(qn("w:val"), "single" if sz else "nil")
+            if sz: e.set(qn("w:sz"), str(sz)); e.set(qn("w:space"), "0"); e.set(qn("w:color"), "000000")
+            borders.append(e)
+        tblPr.append(borders)
+        jc = OxmlElement("w:jc"); jc.set(qn("w:val"), "center"); tblPr.append(jc)
         for j, h in enumerate(header):
-            self._cell(t.cell(0, j), h, font, bold=True, shade="D9E2EC", center=True)
+            c = t.cell(0, j); self._cell(c, h, font, bold=True, center=True)
+            tcb = OxmlElement("w:tcBorders"); b = OxmlElement("w:bottom")
+            b.set(qn("w:val"), "single"); b.set(qn("w:sz"), "4"); b.set(qn("w:space"), "0"); b.set(qn("w:color"), "000000")
+            tcb.append(b); c._tc.get_or_add_tcPr().append(tcb)
         for i, row in enumerate(rows, 1):
             for j, v in enumerate(row):
-                self._cell(t.cell(i, j), str(v), font, bold=(i - 1) in bold_rows, center=j not in left)
+                self._cell(t.cell(i, j), str(v), font, bold=(i - 1) in bold_rows,
+                           center=j not in text_cols, justify=j in text_cols)
         for row in t.rows:  # header ikut berulang dan baris tidak terpotong halaman
             trPr = row._tr.get_or_add_trPr(); cs = OxmlElement("w:cantSplit"); trPr.append(cs)
         th = OxmlElement("w:tblHeader"); t.rows[0]._tr.get_or_add_trPr().append(th)
-        if widths:
-            for row in t.rows:
-                for j, w in enumerate(widths):
-                    row.cells[j].width = Cm(w)
+        if len(rows) <= 25:  # tabel pendek tidak boleh terbelah halaman (keep_with_next di semua baris kecuali terakhir)
+            for row in t.rows[:-1]:
+                for cell in row.cells:
+                    for p in cell.paragraphs: p.paragraph_format.keep_with_next = True
+        sec = self.doc.sections[0]
+        tw = (sec.page_width - sec.left_margin - sec.right_margin) / 360000  # cm
+        widths = widths or [1.0] * len(header)
+        widths = [w * tw / sum(widths) for w in widths]  # selebar area teks
+        t.autofit = False
+        for row in t.rows:
+            for j, w in enumerate(widths):
+                row.cells[j].width = Cm(w)
         if notes:
             p = self._new("p"); add_runs(p, render_inline(notes, self.used), size=8.5)
             p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY; p.paragraph_format.space_after = Pt(8)
@@ -201,11 +229,17 @@ class Builder:
         else:
             self._new("p")
 
-    def _cell(self, cell, text, font, bold=False, shade=None, center=True):
+    def _cell(self, cell, text, font, bold=False, shade=None, center=True, justify=False):
         p = cell.paragraphs[0]; clear_runs(p)
         add_runs(p, render_inline(text, self.used), size=font, base_bold=bold)
-        p.alignment = WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.LEFT
-        p.paragraph_format.space_after = Pt(0); p.paragraph_format.space_before = Pt(0)
+        p.alignment = (WD_ALIGN_PARAGRAPH.JUSTIFY if justify else
+                       WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.LEFT)
+        p.paragraph_format.space_after = Pt(1); p.paragraph_format.space_before = Pt(1)
+        # ukuran tanda paragraf = ukuran font tabel, supaya sel kosong tidak membuat baris lebih tinggi
+        rPr = OxmlElement("w:rPr")
+        for tag in ("w:sz", "w:szCs"):
+            e = OxmlElement(tag); e.set(qn("w:val"), str(int(font * 2))); rPr.append(e)
+        p._p.get_or_add_pPr().append(rPr)
         if shade:
             tcPr = cell._tc.get_or_add_tcPr(); sh = OxmlElement("w:shd")
             sh.set(qn("w:val"), "clear"); sh.set(qn("w:color"), "auto"); sh.set(qn("w:fill"), shade); tcPr.append(sh)

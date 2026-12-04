@@ -1,0 +1,39 @@
+folder,metode,split,dimuat_di,alasan
+baseline_zeroshot,Salin input; M2M100-418M dan NLLB-200-600M zero-shot,test,tab:cmp,
+finetune,"Fine-tuning awal empat tingkat (notebook gabungan, sebelum dipisah per model)",-,tab:inv,run awal tanpa output tersimpan; digantikan finetune_m2m100 dan finetune_nllb
+finetune_m2m100,M2M100 fine-tuning tanpa tag dan dengan source tag (empat tingkat),test,tab:cmp,
+finetune_nllb,NLLB-600M dengan source tag (empat tingkat),test,tab:cmp,
+finetune_r2,Ronde 2: varian tag dan oversampling (notebook gabungan),-,tab:inv,notebook gabungan tanpa output; hasilnya ada di finetune_r2_m2m100 dan finetune_r2_nllb
+finetune_r2_m2m100,"Ronde 2 M2M100: ablasi init embedding, oversampling, multi-task (empat tingkat)",test empat tingkat,tab:inv,ablasi empat tingkat; komponennya dipakai di resep tiga tingkat
+finetune_r2_nllb,"Ronde 2 NLLB-600M: ablasi init embedding, oversampling, multi-task (empat tingkat)",test empat tingkat,tab:inv,ablasi empat tingkat; komponennya dipakai di resep tiga tingkat
+finetune_r3,Ronde 3: empat tingkat dengan multi-task (notebook gabungan),-,tab:inv,notebook gabungan tanpa output; hasilnya ada di finetune_r3_m2m100 dan finetune_r3_nllb
+finetune_r3_m2m100,"Ronde 3 M2M100: base vs init + oversampling, 3 seed (empat tingkat)",test empat tingkat,tab:inv,replikasi empat tingkat; diganti setelah fokus tiga tingkat
+finetune_r3_nllb,"Ronde 3 NLLB-600M: init + oversampling + multi-task, 3 seed (empat tingkat)",test empat tingkat,tab:inv,replikasi empat tingkat; diganti setelah fokus tiga tingkat
+finetune_3lv,"Tiga tingkat, notebook gabungan",-,tab:inv,run tanpa output tersimpan; hasil diwakili finetune_3lv_m2m100 dan finetune_3lv_nllb
+finetune_3lv_m2m100,"M2M100 tiga tingkat: tag, init embedding, oversampling (3 seed)",test,tab:cmp,
+finetune_3lv_nllb,"NLLB-600M tiga tingkat: init, oversampling, multi-task (3 seed)",test,tab:cmp,
+final_m2m100,Kandidat final empat tingkat (notebook),-,tab:inv,notebook tanpa direktori output; digantikan final_3lv_m2m100
+final_3lv_m2m100,"Kandidat final tiga tingkat: oversampling 2 dan 3, multi-task, 15 epoch",test,tab:inv,pendahulu resep v2; varian terbaiknya diteruskan ke final_3lv_v2
+final_3lv_v2,"Resep v2: empat varian (base, Ngoko Alus, label smoothing, NLLB) dengan rerank; model final sebelum perbaikan data",test,tab:cmp,
+final_3lv_v2_typo,Resep v2 empat varian pada data terkoreksi (perbaikan typo),test,tab:cmp,
+final_3lv_v2_typo_base,Resep v2 m2m_base + rerank pada data terkoreksi: MODEL FINAL,test,tab:cmp,
+final_3lv_merge,"Data tambahan: NusaX, Krama Alus sintetis leksikon, gabungan",test,tab:hist,
+final_3lv_postedit,Post-editing leksikon Krama ke Krama Alus,test,tab:cmp,
+final_3lv_selftrain,"Self-training pseudo Krama Alus, dengan dan tanpa NusaX",test,tab:cmp,
+final_3lv_cendol,"Cendol mT5-base, run pertama (bug learning rate) dan varian gabungan",test,tab:neg,output_run1_bug: learning rate salah; varian C_merge gagal CUDA out of memory
+final_3lv_cendol_tune,"Cendol mT5-base: prompt tingkat, oversampling, label smoothing",test,tab:hist,
+multiseed_demo_v2,"Ulang resep v2 dengan seed 42, 43, 44",validation set,tab:valid,
+pool_makna_v1,Pool beam 8 dan 16 dengan skor back-translation,validation set,tab:valid,
+training_makna_tingkat_v1,"NLLB-600M resep v2, gerbang NLLB-1.3B, konverter Krama ke Krama Alus",validation set,tab:valid,
+learning_curve_v2,Learning curve subset 25/50/75/100 persen,validation set,fig:lc,
+lc_kontrol_langkah_v1,Kontrol learning curve dengan update step disamakan,validation set,fig:lc,
+data_eksternal_v1,"Data eksternal: NgokoKrama, NusaX, NusaTranslation, gabungan",validation set,fig:forest,
+data_eksternal_ep20,"Data eksternal gabungan, 20 epoch",validation set,fig:forest,
+pagar_llm_v1,LLM Qwen3-4B-Instruct zero-shot dan few-shot,validation set,tab:neg,
+pagar_llm_gemma,LLM Gemma 3 4B zero-shot dan few-shot,validation set,tab:neg,
+reverse_jv_id,"Model back-translation Jawa ke Indonesia, 15 epoch",validation set,para:reverse,
+reverse_jv_id_ep10,"Model back-translation Jawa ke Indonesia, 10 epoch",validation set,para:reverse,
+reverse_jv_id_ep20,"Model back-translation Jawa ke Indonesia, 20 epoch",validation set,para:reverse,
+demo,Kernel demo Gradio (antarmuka),-,dikecualikan,"antarmuka demo, bukan eksperimen"
+demo_gradio_live,Kernel demo dua arah dengan UI web (antarmuka),-,dikecualikan,"antarmuka demo, bukan eksperimen"
+notebook_laporan,Notebook laporan untuk dosen (penyajian ulang hasil),-,dikecualikan,"penyajian, bukan eksperimen"

@@ -22,9 +22,25 @@ def check_text(content):
     assert 1 <= len(kw) <= 5, "keywords harus 1-5"
     # istilah teknis tidak boleh diterjemahkan
     BAD = ["penyetelan halus", "pemeringkatan ulang", "titik periksa", "pencarian berkas", "kurva pembelajaran",
-           "sumber terbuka", "penghalusan label", "penyematan"]
+           "sumber terbuka", "penghalusan label", "penyematan", "pembelajaran mendalam", "pembelajaran mesin", "set data",
+           "prapemrosesan", "pencilan", "kecocokan berlebih",
+           # istilah evaluasi/data (revisi 2026-12-04, permintaan user): pakai bentuk Inggrisnya
+           "set uji", "data uji", "kalimat uji", "referensi uji", "skor uji", "chrf++ uji", "set validasi",
+           "chrf++ validasi", "gerbang validasi", "data latih", "kalimat latih", "kosakata latih", "terjemahan balik",
+           "rerata makro", "pasca-proses", "langkah update", "interval kepercayaan", "ketepatan tingkat",
+           "ketepatan krama", "token baru (", "pralatih", "setelan pelatihan"]
+    # imbuhan Indonesia tidak ditempel ke kata Inggris (di-fine-tuning, di-oversampling)
+    for m in re.finditer(r"(di|me|ter)-(fine|over|train|resize|rerank|tuning)", allt):
+        raise AssertionError(f"imbuhan Indonesia pada kata Inggris: {m.group(0)!r}")
+    # tanpa singkatan di deliverable (memori pengguna): KA, OS, CI90 di teks harus ditulis lengkap
+    for sing in [" KA ", " KA)", "(KA", " OS ", "+ OS", "CI90"]:
+        assert sing not in allt, f"singkatan di naskah: {sing!r}"
     for b in BAD:
         assert b not in allt.lower(), f"istilah teknis diterjemahkan: {b}"
+    # label grafik ada di figures.py (tidak terbaca lewat teks PDF)
+    fsrc = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "figures.py"), encoding="utf-8").read().lower()
+    for b in BAD:
+        assert b not in fsrc, f"istilah teknis diterjemahkan di figures.py: {b}"
     return allt
 
 
@@ -71,6 +87,31 @@ def check_body_refs(content):
     assert not re.search(r"(Gambar|Tabel) \d", allt), "nomor gambar/tabel ditulis manual; pakai [[fig:..]]/[[tab:..]]"
 
 
+def check_inventaris(content):
+    """Diskusi 2026-12-04 kriteria 3: setiap folder kaggle/* punya tepat satu baris, tempat muat valid, alasan bila perlu."""
+    root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+    folders = {d for d in os.listdir(os.path.join(root, "kaggle")) if os.path.isdir(os.path.join(root, "kaggle", d))}
+    rows = content.INV; names = [r["folder"] for r in rows]
+    assert len(names) == len(set(names)), "baris inventaris duplikat"
+    assert set(names) == folders, f"inventaris tidak cocok: kurang {folders - set(names)}, lebih {set(names) - folders}"
+    keys = {("fig:" if b[0] == "figure" else "tab:") + b[1] for b in content.BODY if b[0] in ("figure", "table")}
+    for r in rows:
+        w = r["dimuat_di"]
+        assert w in keys or w in ("para:reverse", "dikecualikan"), f"{r['folder']}: tempat muat {w} tidak ada di BODY"
+        if w in ("tab:inv", "dikecualikan"):
+            assert r["alasan"].strip(), f"{r['folder']}: alasan wajib diisi"
+
+
+def check_angka(content):
+    """Diagonal confusion matrix kontrol = ketepatan tingkat di tabel; regresi OOV harus tetap negatif (syarat gambar G5)."""
+    cm = content.CM["rerank"]; la = content.T["demo"]["level_acc"]
+    for i, lv in enumerate(["ngoko", "krama", "krama_alus"]):
+        assert abs(cm[i][i] / sum(cm[i]) - la[lv]) < 1e-9, f"diagonal {lv} tidak sama dengan tabel"
+    assert abs(sum(cm[i][i] for i in range(3)) / 225 - la["all"]) < 1e-9
+    assert content.REG["ci90"][1] < 0, "CI90 koefisien OOV menyentuh nol: ganti gambar G5 dengan tabel deskriptif"
+
+
 def run(content, references, figures):
     check_text(content); check_refs(content, references); check_figures(figures); check_body_refs(content)
+    check_inventaris(content); check_angka(content)
     print("checks OK")

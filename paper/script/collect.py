@@ -87,11 +87,14 @@ def from_log(path, variant, decode):
 
 # ---------------------------------------------------------------- paired bootstrap vs demo (per grup)
 def boot(h_a, h_b, B=1000, seed=0):
+    """h_a boleh list hipotesis (beberapa seed): indeks grup yang sama untuk semua seed, selisih dirata-ratakan."""
+    hs = h_a if isinstance(h_a, list) else [h_a]
     rng = np.random.default_rng(seed); g = TEST.group.values; ug = np.unique(g)
     idx = {x: np.where(g == x)[0] for x in ug}; R = TEST.javanese.values; diff = []
     for _ in range(B):
         s = np.concatenate([idx[x] for x in rng.choice(ug, len(ug))])
-        diff.append(chrf(h_a[s], R[s]) - chrf(h_b[s], R[s]))
+        rb = chrf(h_b[s], R[s])
+        diff.append(np.mean([chrf(h[s], R[s]) - rb for h in hs]))
     diff = np.array(diff)
     return {"ci90": [float(np.percentile(diff, 5)), float(np.percentile(diff, 95))]}
 
@@ -116,15 +119,23 @@ ROWS = [
      [f"{F3M}/control3_m2m100_418m_atomic_init_os_{s}.csv" for s in SEEDS], "3 seed"),
     ("r3_nllb", "Fine-tuning", "NLLB-600M + tag + init + OS + MT", [f"{F3N}/pred3_nllb_600m_atomic_init_os_mt_{s}.csv" for s in SEEDS], "hyp",
      [f"{F3N}/control3_nllb_600m_atomic_init_os_mt_{s}.csv" for s in SEEDS], "3 seed"),
-    ("v2_beam", "Resep v2", "M2M100 resep v2, beam 4", ["final_3lv_v2/output/pred_m2m_base_beam4.csv"], "hyp",
-     ["final_3lv_v2/output/control_m2m_base_beam4.csv"], ""),
-    ("demo", "Resep v2", "M2M100 resep v2 + rerank (DEMO)", ["final_3lv_v2/output/pred_m2m_base_rerank2.0.csv"], "hyp",
+    ("v2_beam", "Resep v2", "M2M100 resep v2, beam 4 (data terkoreksi)", ["final_3lv_v2_typo_base/output/pred_m2m_base_beam4.csv"], "hyp",
+     ["final_3lv_v2_typo_base/output/control_m2m_base_beam4.csv"], ""),
+    ("demo", "Resep v2", "M2M100 resep v2 + rerank 1,0 (FINAL, data terkoreksi)", ["final_3lv_v2_typo_base/output/pred_m2m_base_rerank1.0.csv"], "hyp",
+     ["final_3lv_v2_typo_base/output/control_m2m_base_rerank1.0.csv"], ""),
+    ("v2_lama", "Resep v2", "M2M100 resep v2 + rerank 2 (data sebelum perbaikan)", ["final_3lv_v2/output/pred_m2m_base_rerank2.0.csv"], "hyp",
      ["final_3lv_v2/output/control_m2m_base_rerank2.0.csv"], ""),
+    ("v2_lama_beam", "Resep v2", "M2M100 resep v2, beam 4 (data sebelum perbaikan)", ["final_3lv_v2/output/pred_m2m_base_beam4.csv"], "hyp",
+     ["final_3lv_v2/output/control_m2m_base_beam4.csv"], ""),
+    ("win_typo", "Resep v2", "Pemenang valid data terkoreksi: + Ngoko Alus + label smoothing, beam 4",
+     ["final_3lv_v2_typo/output/pred_m2m_na_ls_beam4.csv"], "hyp", ["final_3lv_v2_typo/output/control_m2m_na_ls_beam4.csv"], ""),
+    ("st_nusax", "Data tambahan", "Self-training (pseudo KA) + NusaX + rerank", ["final_3lv_selftrain/output/pred_st_train_nusax_rerank0.5.csv"], "hyp",
+     ["final_3lv_selftrain/output/control_st_train_nusax_rerank0.5.csv"], ""),
     ("v2_na_ls", "Resep v2", "v2 + data Ngoko Alus + label smoothing + rerank", ["final_3lv_v2/output/pred_m2m_na_ls_rerank1.0.csv"], "hyp",
      ["final_3lv_v2/output/control_m2m_na_ls_rerank1.0.csv"], ""),
     ("v2_nllb", "Resep v2", "NLLB-600M resep v2 + rerank", ["final_3lv_v2/output/pred_nllb_na_rerank2.0.csv"], "hyp",
      ["final_3lv_v2/output/control_nllb_na_rerank2.0.csv"], ""),
-    ("pe", "Pasca-proses", "Demo + post-editing leksikon KA", ["final_3lv_postedit/output/pred_rerank2.0_pe_trig_gain.csv"], "hyp",
+    ("pe", "Post-processing", "Demo + post-editing leksikon KA", ["final_3lv_postedit/output/pred_rerank2.0_pe_trig_gain.csv"], "hyp",
      ["final_3lv_postedit/output/control_rerank2.0_pe_trig_gain.csv"], ""),
     ("st", "Data tambahan", "Self-training (pseudo KA) + rerank", ["final_3lv_selftrain/output/pred_st_train_rerank0.5.csv"], "hyp",
      ["final_3lv_selftrain/output/control_st_train_rerank0.5.csv"], ""),
@@ -144,29 +155,31 @@ LOG_ROWS = [
 
 
 def main():
-    res = {"test": {}, "valid": {}, "eda": {}, "sacrebleu": sacrebleu.__version__}
+    res = {"test": {}, "test_hist": {}, "valid": {}, "eda": {}, "sacrebleu": sacrebleu.__version__}
     hyps = {}
     for rid, fam, name, preds, col, ctrl, note in ROWS:
         hs = [load_pred(p, col) for p in preds]
         sc = mean_scores([scores(h) for h in hs])
-        hyps[rid] = hs[0]
+        hyps[rid] = hs
         res["test"][rid] = {"family": fam, "name": name, "scores": sc, "note": note, "source": preds,
                             "level_acc": level_acc(ctrl) if ctrl else None, "judge": "tetap" if ctrl else None}
         print(rid, round(sc["all"]["chrF++"], 2))
     for rid, fam, name, path, dec, ctrl in METRIC_ROWS:
         sc, _ = from_metrics(path, dec)
-        res["test"][rid] = {"family": fam, "name": name, "scores": sc, "note": "", "source": [path],
-                            "level_acc": level_acc([ctrl]), "judge": "tetap"}
+        res["test_hist"][rid] = {"family": fam, "name": name, "scores": sc, "note": "", "source": [path],
+                                 "level_acc": level_acc([ctrl]), "judge": "tetap", "referensi": "sebelum perbaikan"}
     for rid, fam, name, path, var, dec in LOG_ROWS:
         sc, acc = from_log(path, var, dec)
-        res["test"][rid] = {"family": fam, "name": name, "scores": sc, "note": "", "source": [path],
-                            "level_acc": acc, "judge": "kernel"}
+        res["test_hist"][rid] = {"family": fam, "name": name, "scores": sc, "note": "", "source": [path],
+                                 "level_acc": acc, "judge": "kernel", "referensi": "sebelum perbaikan"}
     for rid, h in hyps.items():
         if rid != "demo":
-            res["test"][rid]["boot_vs_demo"] = boot(h, hyps["demo"])
-    # cek: demo harus sama dengan angka tercatat kernel v2
+            res["test"][rid]["boot_vs_demo"] = boot(h, hyps["demo"][0])
+    # cek: model final = angka kernel final_3lv_v2_typo_base; model lama dinilai ulang pada referensi terkoreksi
     d = res["test"]["demo"]["scores"]["all"]
-    assert abs(d["chrF++"] - 58.62) < 0.01 and abs(d["BLEU"] - 33.17) < 0.01, d
+    assert abs(d["chrF++"] - 57.74) < 0.01 and abs(d["BLEU"] - 31.78) < 0.01, d
+    d = res["test"]["v2_lama"]["scores"]["all"]
+    assert abs(d["chrF++"] - 58.63) < 0.01 and abs(d["BLEU"] - 33.18) < 0.01, d
 
     # ---------------------------------------------------- VALID
     ms = json.load(open(f"{K}/multiseed_demo_v2/output/manifest.json", encoding="utf-8"))
@@ -190,6 +203,18 @@ def main():
     v["kontrol_langkah"] = {"gap": kt["gap_akhir"], "boot": {k: kta[k] for k in ["f050_s0", "f050_s1"]},
                             "akhir": {n: r["akhir"]["valid_rerank"]["per_level"] for n, r in kt["runs"].items()},
                             "juri_tetap": {n: kta[n]["juri_tetap_lv"] for n in kta}}
+
+    sf = json.load(open(f"{K}/final_3lv_v2_typo_base/output/summary_v2.json", encoding="utf-8"))["runs"]["m2m_base"]
+    s4 = json.load(open(f"{K}/final_3lv_v2_typo/output/summary_v2.json", encoding="utf-8"))
+    v["final_baru"] = {"all": sf["valid"][sf["best_decode"]]["chrF++"], "best_epoch": sf["best_epoch"], "decode": sf["best_decode"]}
+    v["run4"] = {k: {"chrF++": r["valid"][r["best_decode"]]["chrF++"], "score": r["valid_score"], "decode": r["best_decode"],
+                     "best_epoch": r["best_epoch"]} for k, r in s4["runs"].items()}
+    v["run4_winner"] = s4["winner"]
+
+    # ---------------------------------------------------- analisis revisi 2026-12-04
+    import analisis
+    tr = pd.read_csv("data/unggah_ungguh/split/train.csv"); tr = tr[tr.level.isin(LV)]
+    res["analisis"] = analisis.run(K, ROOT, TEST, tr, judges, load_pred, scores, boot)
 
     # ---------------------------------------------------- EDA
     tr = pd.read_csv("data/unggah_ungguh/translation.csv")

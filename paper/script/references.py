@@ -83,6 +83,10 @@ MANUAL = {
     "susanto2023": {"authors": _authors("Susanto, Lucky and Diandaru, Ryandito and Krisnadhi, Adila and Purwarianti, Ayu and Wijaya, Derry"),
                     "year": "2023", "title": "Replicable benchmarking of neural machine translation (NMT) on low-resource local languages in Indonesia",
                     "venue": "arXiv", "url": "https://arxiv.org/abs/2311.00998", "arxiv": "2311.00998"},
+    "qwen3": {"authors": [('Yang', 'A.'), ('Li', 'A.'), ('Yang', 'B.'), ('Zhang', 'B.'), ('Hui', 'B.'), ('Zheng', 'B.'), ('Yu', 'B.'), ('Gao', 'C.'), ('Huang', 'C.'), ('Lv', 'C.'), ('Zheng', 'C.'), ('Liu', 'D.'), ('Zhou', 'F.'), ('Huang', 'F.'), ('Hu', 'F.'), ('Ge', 'H.'), ('Wei', 'H.'), ('Lin', 'H.'), ('Tang', 'J.'), ('…', ''), ('Qiu', 'Z.')], "year": "2025", "title": "Qwen3 Technical Report", "venue": "arXiv",
+               "url": "https://arxiv.org/abs/2505.09388", "arxiv": "2505.09388"},  # penulis dari arXiv API (60 penulis)
+    "gemma3": {"authors": [('Gemma Team', ''), ('Kamath', 'A.'), ('Ferret', 'J.'), ('Pathak', 'S.'), ('Vieillard', 'N.'), ('Merhej', 'R.'), ('Perrin', 'S.'), ('Matejovicova', 'T.'), ('Ramé', 'A.'), ('Rivière', 'M.'), ('Rouillard', 'L.'), ('Mesnard', 'T.'), ('Cideron', 'G.'), ('Grill', 'J.'), ('Ramos', 'S.'), ('Yvinec', 'E.'), ('Casbon', 'M.'), ('Pot', 'E.'), ('Penchev', 'I.'), ('…', ''), ('Hussenot', 'L.')], "year": "2025", "title": "Gemma 3 Technical Report", "venue": "arXiv",
+               "url": "https://arxiv.org/abs/2503.19786", "arxiv": "2503.19786"},  # penulis dari arXiv API (216 penulis)
 }
 
 # Nama pendek kunci ACL -> kunci yang dipakai di content.py
