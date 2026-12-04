@@ -18,6 +18,8 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
 - `Proposal_MT_Jawa_Tingkat_Tutur.pptx` adalah proposal topik Jawa.
 
 ## Model final (demo)
+- **Sejak 2026-12-04 demo memakai `final_3lv_v2_typo_base`** (resep sama, data sesudah perbaikan typo, λ 1,0; lihat bagian Dataset).
+  Uraian di bawah ini tentang model demo lama, yang angkanya dipakai di laporan.
 - **M2M100-418M** full fine-tuning, 3 tingkat (v2), dilatih di Kaggle kernel
   `mdevian/unggah-ungguh-final-3lv-v2` (seed 42, fp16). Skrip: `kaggle/final_3lv_v2/final_3lv_v2.ipynb`.
 - Teknik: init embedding tag dari kata penanda, oversampling Krama Alus ×3, multi-task JV Krama → Krama Alus,
@@ -86,9 +88,18 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
   (train 47, valid 4, test 1); kolom Indonesia, label, split, dan jumlah baris tetap. Angka lama (demo 58,62 dst.) dihitung
   dengan referensi **sebelum** perbaikan. Dataset Kaggle lama `mdevian/unggah-ungguh-id-jv-split` sengaja tidak diubah;
   data baru ada di `mdevian/unggah-ungguh-id-jv-split-v2`. Training ulang resep demo v2 (seed 42) di `kaggle/final_3lv_v2_typo/`
-  (kernel private `mdevian/unggah-ungguh-final-3lv-v2-typo`, di-push 2026-12-04, **hasil belum diambil**). Pembanding adil di valid
+  (kernel private `mdevian/unggah-ungguh-final-3lv-v2-typo`, SELESAI 2026-12-04; output tanpa weights di `output/`). Pembanding adil di valid
   adalah rerun seed 42 kode yang sama di `kaggle/multiseed_demo_v2/` (62,17), bukan demo asli (62,66), karena juri kernel bervariasi.
-  Demo belum diganti.
+  **Hasil: tidak ada perbaikan yang jelas; demo tidak diganti.** Pemenang valid berpindah ke `m2m_na_ls` beam4 (62,76 vs `m2m_base` 62,53,
+  selisih dalam variasi juri). Test (referensi baru): pemenang chrF++ 57,72, juri tetap 0,907 / KA 0,787; `m2m_base` rerank1.0 57,74,
+  juri tetap 0,951 / KA 0,893; demo lama 58,62, 0,947 / 0,867. Jangan memilih ulang berdasarkan test. 1 seed.
+- **Demo diganti (2026-12-04, keputusan user, alasan: output demo lama memuat typo data lama `dipun-ken`, `unjukkan`):**
+  `kaggle/final_3lv_v2_typo_base/` (kernel `mdevian/unggah-ungguh-final-3lv-v2-typo-base`) melatih ulang **hanya resep demo**
+  `m2m_base` + rerank (λ 1,0 dipilih di valid) supaya weights-nya tersimpan. Output identik 100 % dengan `m2m_base` di `final_3lv_v2_typo`
+  (epoch 11, valid 62,53, test 57,74 / 31,78, juri tetap 0,951 / KA 0,893), 0 kata typo dari 44 kata typo data lama.
+  `demo_gradio_live` kini memakai kernel ini sebagai `kernel_sources`. **Catatan jujur:** resep dipertahankan sesudah angka test
+  terlihat (pemenang valid sebenarnya `m2m_na_ls` beam4); sebutkan ini jika angka model demo baru masuk laporan. Angka laporan lama
+  (58,62 dst.) tetap milik model demo lama.
 - **Unggah-Ungguh** (HF: `JavaneseHonorifics/Unggah-Ungguh`, CC BY-NC 4.0) di `data/unggah_ungguh/`
   (`translation.csv`, `conversation.csv`, `split/`). Untuk 3 tingkat: train 1.395 / valid 175 / test 176.
 - Split dibuat oleh `scripts/split_data.py`. 176 kalimat test yang sama dipakai di semua perbandingan.

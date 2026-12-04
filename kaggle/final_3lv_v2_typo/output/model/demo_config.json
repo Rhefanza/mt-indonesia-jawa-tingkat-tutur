@@ -1,0 +1,48 @@
+{
+ "levels": [
+  "ngoko",
+  "krama",
+  "krama_alus"
+ ],
+ "tags": {
+  "ngoko": "<ngoko>",
+  "krama": "<krama>",
+  "krama_alus": "<krama_alus>"
+ },
+ "src_lang": "id",
+ "tgt_lang": "jv",
+ "seed": 42,
+ "variant": "m2m_na_ls",
+ "base_model": "facebook/m2m100_418M",
+ "decode": "beam4",
+ "test": {
+  "chrF++/BLEU": {
+   "ngoko": [
+    54.2,
+    29.59
+   ],
+   "krama": [
+    60.09,
+    34.28
+   ],
+   "krama_alus": [
+    59.26,
+    30.32
+   ],
+   "all": [
+    57.72,
+    31.7
+   ]
+  },
+  "control_acc": 0.9022,
+  "control_per_level": {
+   "ngoko": 1.0,
+   "krama": 0.92,
+   "krama_alus": 0.7867
+  },
+  "identical_rate": {
+   "krama=krama_alus": 0.04,
+   "ngoko=krama": 0.0
+  }
+ }
+}
