@@ -103,9 +103,14 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
 - **Perbaikan typo tahap 2 (2026-12-05):** PR #2 (`ishaq-lutfi`) di-merge (`cc46571`). 125 kalimat diperbaiki
   (train 97, valid 15, test 13), kali ini kolom **Jawa dan Indonesia** (input model ikut berubah). Label, split, dan jumlah baris tetap
   (dicek pandas). Dataset Kaggle `mdevian/unggah-ungguh-id-jv-split-v2` diberi versi baru berisi tahap 2, lalu kernel
-  `final_3lv_v2_typo_base` di-push ulang (version 4, 2026-12-05, permintaan user "run ulang", **hasil belum diambil**). Karena demo memakai kernel ini
-  sebagai `kernel_sources`, run demo berikutnya ikut memakai weights version 4. Angka model demo 57,74 / 0,951 berasal dari version
-  sebelumnya dengan referensi **sebelum** tahap 2; jangan bandingkan langsung dengan angka version 4.
+  `final_3lv_v2_typo_base` di-push ulang (version 4, 2026-12-05, permintaan user "run ulang", SELESAI). Output tanpa weights di
+  `kaggle/final_3lv_v2_typo_base/output_v4/` (`output/` tetap milik version sebelumnya). Karena demo memakai kernel ini sebagai `kernel_sources`,
+  **demo kini memakai weights version 4** (pada run demo berikutnya).
+  **Hasil version 4 (1 seed, rerank λ 1,0 tetap terpilih di valid):** epoch terpilih 15 (sebelumnya 11), valid 62,03 (referensi baru).
+  Test pada **referensi yang sama (sesudah tahap 2)**: chrF++ 58,62 / BLEU 31,93 vs version sebelumnya 57,91 / 31,98 (Ngoko 54,81 vs 54,82,
+  Krama 60,98 vs 60,27, KA 60,76 vs 58,48). Juri tetap (ensemble, `models/juri_tetap`): 0,938 / KA 0,867 vs 0,951 / KA 0,893. Juri kernel 0,898 / KA 0,71.
+  138 dari 176 output test berubah. Selisih kecil dan berlawanan arah (chrF++ naik, ketepatan tingkat turun); 1 seed, interval kepercayaan belum dihitung,
+  makna belum diaudit. Jangan klaim perbaikan. Angka 57,74 / 0,951 lama dihitung dengan referensi sebelum tahap 2.
 - **Unggah-Ungguh** (HF: `JavaneseHonorifics/Unggah-Ungguh`, CC BY-NC 4.0) di `data/unggah_ungguh/`
   (`translation.csv`, `conversation.csv`, `split/`). Untuk 3 tingkat: train 1.395 / valid 175 / test 176.
 - Split dibuat oleh `scripts/split_data.py`. 176 kalimat test yang sama dipakai di semua perbandingan.
