@@ -11,7 +11,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 93,35,2,krama,krama,biasa,"Saya mencari uang ke pasar, jual-jual kelapa.","Kula pados arta dhateng peken, sade-sade klapa.",I went to the market to earn money by selling coconuts.
 98,38,0,ngoko,ngoko,biasa,"Sesudah Kicaka siap, pertarungan melawan Jagal Abilawa dimulai.","Sawise Kicaka siyaga, adon-adon mungsuh Jagal Abilawa diwiwiti.","After Kicaka was ready, the battle against Jagal Abilawa began."
 99,38,2,krama,krama,biasa,"Sesudah Kicaka siap, pertarungan melawan Jagal Abilawa dimulai.","Sasampunipun Kicaka siyaga, aben-abenan mengsah Jagal Abilawa dipunwiwiti.","After Kicaka was ready, the battle against Jagal Abilawa began."
-100,39,0,ngoko,ngoko,biasa,"Jamunya telah diramu dengan lada, madu dan telur.","Jamune wes diadon-adoni mrica, madu lan endhog.","The herbal medicine has been prepared with pepper, honey, and egg."
+100,39,0,ngoko,ngoko,biasa,"Jamunya telah diramu dengan lada, madu dan telur.","Jamune wis diadon-adoni mrica, madu lan endhog.","The herbal medicine has been prepared with pepper, honey, and egg."
 101,39,2,krama,krama,biasa,"Jamunya telah diramu dengan lada, madu dan telur.","Jampinipun sampun dipunaben-abeni mrica, madu lan tigan.","The herbal medicine has been prepared with pepper, honey, and egg."
 102,40,0,ngoko,ngoko,biasa,"Itu, kakek disuruh mandi terlebih dahulu!","Kae, embah lanang dikon adus dhisik!","Grandpa, you are asked to take a bath first!"
 103,40,1,ngoko_alus,ngoko,alus,"Itu, kakek disuruh mandi terlebih dahulu!","Kae, eyang kakung diaturi siram dhisik!","Grandpa, you are asked to take a bath first!"
@@ -47,15 +47,15 @@ index,group,label,level,base,honor,indonesian,javanese,english
 357,131,3,krama_alus,krama,alus,Saya memberi kabar keselamatan kepadanya.,Adalem ngaturi kabar kawilujengan dhateng panjenenganipun,I gave him/her the news of safety.
 370,135,0,ngoko,ngoko,biasa,Itu maknanya tembang yang saya baca di depan.,Iku werdine tembang sing dak-waca ing ngarep.,The meaning of that is the song I recited earlier.
 371,135,2,krama,krama,biasa,Itu maknanya tembang yang saya baca di depan.,Menika werdinipun tembang ingkang kula waos ing ngajeng.,The meaning of that is the song I recited earlier.
-390,142,0,ngoko,ngoko,biasa,Tana itu memeang cocok jika disebut anak pandai.,Tana iku mula cocog yen diarani bocah pinter.,Tana is indeed suitable to be called a smart child.
-391,142,2,krama,krama,biasa,Tana itu memeang cocok jika disebut anak pandai.,Tana menika mila cocog yen dipunwastani lare pinter.,Tana is indeed suitable to be called a smart child.
+390,142,0,ngoko,ngoko,biasa,Tana itu memang cocok jika disebut anak pandai.,Tana iku mula cocog yen diarani bocah pinter.,Tana is indeed suitable to be called a smart child.
+391,142,2,krama,krama,biasa,Tana itu memang cocok jika disebut anak pandai.,Tana menika mila cocog yen dipunwastani lare pinter.,Tana is indeed suitable to be called a smart child.
 446,161,0,ngoko,ngoko,biasa,"Jika belajar jangan malam-malam, supaya besok tidak bangun kesiangan!","Yen sinau aja bengi-bengi, sesuk mundhak tangi kawanan!","If you study, don't do it too late at night, so you won't wake up late tomorrow!"
 447,161,2,krama,krama,biasa,"Jika belajar jangan malam-malam, supaya besok tidak bangun kesiangan!","Yen sinau sampun dalu-dalu, benjing-enjing mindhak tangi kasiyangan!","If you study, don't do it too late at night, so you won't wake up late tomorrow!"
 506,181,0,ngoko,ngoko,biasa,"Anakmu perutnya sakit, katanya akan buang air besar.","Anakmu wetenge lara, jare arip bebanyu.","Your child's stomach hurts, they said they need to have a bowel movement."
 507,181,1,ngoko_alus,ngoko,alus,"Anakmu perutnya sakit, katanya akan buang air besar.","Ingkang putra padharane gerah, ngendikane arep bobotan.","Your child's stomach hurts, they said they need to have a bowel movement."
 508,181,2,krama,krama,biasa,"Anakmu perutnya sakit, katanya akan buang air besar.","Anak sampeyan wetengipun sakit, criyosipun badhe bebucal.","Your child's stomach hurts, they said they need to have a bowel movement."
 509,181,3,krama_alus,krama,alus,"Anakmu perutnya sakit, katanya akan buang air besar.","Ingkang putra padharanipun gerah, ngandikanipun badhe bobotan.","Your child's stomach hurts, they said they need to have a bowel movement."
-524,188,0,ngoko,ngoko,biasa,"Iya, kalau begitu sedapat mungkin saya datang.","lya, yen mangkono sabisa-bisa dak-teka.","Yes, if that's the case, I will come if possible."
+524,188,0,ngoko,ngoko,biasa,"Iya, kalau begitu sedapat mungkin saya datang.","Iya, yen mangkono sabisa-bisa dak-teka.","Yes, if that's the case, I will come if possible."
 525,188,2,krama,krama,biasa,"Iya, kalau begitu sedapat mungkin saya datang.","Inggih, yen makaten sasaged-saged kula dhateng.","Yes, if that's the case, I will come if possible."
 618,219,0,ngoko,ngoko,biasa,Jenangnya kauberi gula secukupnya!,Jenange wenehana gula sacukupe!,Add just enough sugar to the jenang!
 619,219,2,krama,krama,biasa,Jenangnya kauberi gula secukupnya!,Jenangipun sampeyan sukani gendhis sacekapipun!,Add just enough sugar to the jenang!
@@ -110,7 +110,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 966,360,0,ngoko,ngoko,biasa,"Mana ada, ibu tidak cinta kepada anaknya?","Endi ana, embok ora tresna marang anake?",How could it be that a mother doesn't love her child?
 967,360,1,ngoko_alus,ngoko,alus,"Mana ada, ibu tidak cinta kepada anaknya?","Endi ana, ibu ora tresna marang putrane?",How could it be that a mother doesn't love her child?
 968,360,2,krama,krama,biasa,"Mana ada, ibu tidak cinta kepada anaknya?","Pundi wonten, embok boten tresna dhateng anakipun?",How could it be that a mother doesn't love her child?
-969,360,3,krama_alus,krama,alus,"Mana ada, ibu tidak cinta kepada anaknya?","Pundi wonten, ibu botta tresna dhateng putranipun?",How could it be that a mother doesn't love her child?
+969,360,3,krama_alus,krama,alus,"Mana ada, ibu tidak cinta kepada anaknya?","Pundi wonten, ibu boten tresna dhateng putranipun?",How could it be that a mother doesn't love her child?
 1078,399,0,ngoko,ngoko,biasa,Si Totok bermain sendiri.,Si Totok dolan dhewe.,Totok is playing alone.
 1079,399,2,krama,krama,biasa,Si Totok bermain sendiri.,Pun Totok dolan piyambak.,Totok is playing alone.
 1102,410,0,ngoko,ngoko,biasa,"Kainmu ketinggian, diturunkan sedikit!","Bebedmu kedhuwuren, didhunake sathithik!","Your skirt is too high, lower it a bit!"
@@ -123,7 +123,7 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1121,419,2,krama,krama,biasa,Yang mendapat nilai tujuh ke atas dua puluh orang anak.,Ingkang angsal biji pitu sapanginggil lare kalih dasa.,The number of children who scored seven and above is twenty.
 1126,421,0,ngoko,ngoko,biasa,Cincinnya Mbak Arum juga dibeli Bu Ambar.,Ali-aline Mbak Arum uga dituku Bu Ambar,Ms. Arum's ring was also bought by Mrs. Ambar.
 1127,421,1,ngoko_alus,ngoko,alus,Cincinnya Mbak Arum juga dibeli Bu Ambar.,Sesupene Mbak Arum uga dipundhut Bu Ambar,Ms. Arum's ring was also bought by Mrs. Ambar.
-1128,421,2,krama,krama,biasa,Cincinnya Mbak Arum juga dibeli Bu Ambar.,Alini-alinipun Mbak Arum ugi dipuntumbas Bu Ambar,Ms. Arum's ring was also bought by Mrs. Ambar.
+1128,421,2,krama,krama,biasa,Cincinnya Mbak Arum juga dibeli Bu Ambar.,Ali-alinipun Mbak Arum ugi dipuntumbas Bu Ambar,Ms. Arum's ring was also bought by Mrs. Ambar.
 1129,421,3,krama_alus,krama,alus,Cincinnya Mbak Arum juga dibeli Bu Ambar.,Sesupenipun Mbak Arum ugi dipunpundhut Bu Ambar,Ms. Arum's ring was also bought by Mrs. Ambar.
 1152,431,0,ngoko,ngoko,biasa,Mari makan-makan yang serba enak di restoran!,Ayo jajan enak-enakan ana ing restoran!,Let's enjoy a variety of delicious foods at the restaurant!
 1153,431,2,krama,krama,biasa,Mari makan-makan yang serba enak di restoran!,Mangga jajan eca-ecanan wonten ing restoran!,Let's enjoy a variety of delicious foods at the restaurant!
@@ -131,10 +131,10 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1181,444,2,krama,krama,biasa,"Kupu itu menyulitkan, terbang kian kemari ditangkap sukar.","Kupu menika ngewedaken, mabur mrika-mriki dipunincup angel.","The butterfly is difficult, flying here and there, hard to catch."
 1184,446,0,ngoko,ngoko,biasa,"Itu ayahmu di dalam, tidak mengerjakan sesuatu, hanya membaca koran.","Kae bapakmu ana ing njero, ora ewuh-ewuh mung maca koran.","That's your father inside, not doing anything, just reading the newspaper."
 1185,446,2,krama,krama,biasa,"Itu ayahmu di dalam, tidak mengerjakan sesuatu, hanya membaca koran.","Menika bapak sampeyan ing nglebet, boten ewed-ewed namung maos koran.","That's your father inside, not doing anything, just reading the newspaper."
-1248,470,0,ngoko,ngoko,biasa,"Katanya, pada zaman dahulu orang-orang kalau melihat tayub sambil bermabuk-mabukan.","Jarene , dhek biyen wong-wong yen nonton tayub karo padha endem-endeman.","It is said that in the past, people would get drunk while watching tayub."
+1248,470,0,ngoko,ngoko,biasa,"Katanya, pada zaman dahulu orang-orang kalau melihat tayub sambil bermabuk-mabukan.","Jarene, dhek biyen wong-wong yen nonton tayub karo padha endem-endeman.","It is said that in the past, people would get drunk while watching tayub."
 1249,470,1,ngoko_alus,ngoko,alus,"Katanya, pada zaman dahulu orang-orang kalau melihat tayub sambil bermabuk-mabukan.","Ngandikane, dhek biyen wong-wong yen mriksani tayub karo padha wuron.","It is said that in the past, people would get drunk while watching tayub."
 1250,470,2,krama,krama,biasa,"Katanya, pada zaman dahulu orang-orang kalau melihat tayub sambil bermabuk-mabukan.","Criyosipun, kala rumiyin tiyang-tiyang yen ningali tayub kaliyan sami endem-endeman.","It is said that in the past, people would get drunk while watching tayub."
-1251,470,3,krama_alus,krama,alus,"Katanya, pada zaman dahulu orang-orang kalau melihat tayub sambil bermabuk-mabukan.","Ngandikanipun, kala rumiyin tiyang-tiyang yen mriksani tayun kaliyan sami wuron.","It is said that in the past, people would get drunk while watching tayub."
+1251,470,3,krama_alus,krama,alus,"Katanya, pada zaman dahulu orang-orang kalau melihat tayub sambil bermabuk-mabukan.","Ngandikanipun, kala rumiyin tiyang-tiyang yen mriksani tayub kaliyan sami wuron.","It is said that in the past, people would get drunk while watching tayub."
 1262,476,0,ngoko,ngoko,biasa,Bibi berkata bahwa kepalanya agak pusing.,Embok cilik kandha yen endhase rada ngelu.,Aunt said that her head feels a bit dizzy.
 1263,476,1,ngoko_alus,ngoko,alus,Bibi berkata bahwa kepalanya agak pusing.,Ibu cilik ngandika yen mustakane rada puyeng.,Aunt said that her head feels a bit dizzy.
 1264,476,2,krama,krama,biasa,Bibi berkata bahwa kepalanya agak pusing.,Embok alit criyos yen sirahipun radi ngelu.,Aunt said that her head feels a bit dizzy.
@@ -165,17 +165,17 @@ index,group,label,level,base,honor,indonesian,javanese,english
 1513,568,1,ngoko_alus,ngoko,alus,Apa betul namamu Sudarsana?,Apa bener asma panjenengan Sudarsana?,Is your name really Sudarsana?
 1514,568,2,krama,krama,biasa,Apa betul namamu Sudarsana?,Menapa leres nama sampeyan Sudarsana?,Is your name really Sudarsana?
 1515,568,3,krama_alus,krama,alus,Apa betul namamu Sudarsana?,Menapa leres asma panjenengan Sudarsana?,Is your name really Sudarsana?
-1596,599,0,ngoko,ngoko,biasa,"Setelah dispikirkan, Mas Darman mantap akan kuliah lagi.","Sawise kapikir, Mas Darman mantep arep kuliah maneh.","After thinking it over, Mas Darman is determined to go back to college."
-1597,599,1,ngoko_alus,ngoko,alus,"Setelah dispikirkan, Mas Darman mantap akan kuliah lagi.","Sawise kapanggalih, Mas Darman mantep arep kuliah maneh.","After thinking it over, Mas Darman is determined to go back to college."
-1598,599,2,krama,krama,biasa,"Setelah dispikirkan, Mas Darman mantap akan kuliah lagi.","Sasampunipun kamanah, Mas Darman mantep badhe kuliah malih.","After thinking it over, Mas Darman is determined to go back to college."
-1599,599,3,krama_alus,krama,alus,"Setelah dispikirkan, Mas Darman mantap akan kuliah lagi.","Sasampunipun kapanggalih, Mas Darman mantep badhe kuliah malih.","After thinking it over, Mas Darman is determined to go back to college."
+1596,599,0,ngoko,ngoko,biasa,"Setelah dipikirkan, Mas Darman mantap akan kuliah lagi.","Sawise kapikir, Mas Darman mantep arep kuliah maneh.","After thinking it over, Mas Darman is determined to go back to college."
+1597,599,1,ngoko_alus,ngoko,alus,"Setelah dipikirkan, Mas Darman mantap akan kuliah lagi.","Sawise kapanggalih, Mas Darman mantep arep kuliah maneh.","After thinking it over, Mas Darman is determined to go back to college."
+1598,599,2,krama,krama,biasa,"Setelah dipikirkan, Mas Darman mantap akan kuliah lagi.","Sasampunipun kamanah, Mas Darman mantep badhe kuliah malih.","After thinking it over, Mas Darman is determined to go back to college."
+1599,599,3,krama_alus,krama,alus,"Setelah dipikirkan, Mas Darman mantap akan kuliah lagi.","Sasampunipun kapanggalih, Mas Darman mantep badhe kuliah malih.","After thinking it over, Mas Darman is determined to go back to college."
 1616,608,0,ngoko,ngoko,biasa,Keselamatan kakek/nenek di jalan saya serahkan kamu!,Kaslametane embah ana ing dalan dak-pasrahake kowe!,"The safety of grandpa/grandma on the road, I entrust to you!"
 1617,608,1,ngoko_alus,ngoko,alus,Keselamatan kakek/nenek di jalan saya serahkan kamu!,Kasugengane eyang ana ing dalan adalem pasrahake panjenengan!,"The safety of grandpa/grandma on the road, I entrust to you!"
 1618,608,2,krama,krama,biasa,Keselamatan kakek/nenek di jalan saya serahkan kamu!,Kawilujenganipun embah wonten ing margi kula pasrahaken sampeyan!,"The safety of grandpa/grandma on the road, I entrust to you!"
 1619,608,3,krama_alus,krama,alus,Keselamatan kakek/nenek di jalan saya serahkan kamu!,Kasugenganipun eyang wonten ing margi adalem pasrahaken panjenengan!,"The safety of grandpa/grandma on the road, I entrust to you!"
 1634,616,0,ngoko,ngoko,biasa,"Jika berkain tidak tinggi-tinggi, jangan sampai tampak betisnya.","Yen tapihan ora dhuwur-dhuwur, aja nganti katon kempole!","If wearing a sarong, don't wear it too high, so that the calves are not visible."
 1635,616,1,ngoko_alus,ngoko,alus,"Jika berkain tidak tinggi-tinggi, jangan sampai tampak betisnya.","Yen nyampingan ora dhuwur-dhuwur, aja nganti katon wengkelane!","If wearing a sarong, don't wear it too high, so that the calves are not visible."
-1636,616,2,krama,krama,biasa,"Jika berkain tidak tinggi-tinggi, jangan sampai tampak betisnya.",Yen sinjangan boten inggil-inggih sampun ngantos katingal kempolipun,"If wearing a sarong, don't wear it too high, so that the calves are not visible."
+1636,616,2,krama,krama,biasa,"Jika berkain tidak tinggi-tinggi, jangan sampai tampak betisnya.",Yen sinjangan boten inggil-inggil sampun ngantos katingal kempolipun,"If wearing a sarong, don't wear it too high, so that the calves are not visible."
 1637,616,3,krama_alus,krama,alus,"Jika berkain tidak tinggi-tinggi, jangan sampai tampak betisnya.","Yen nyampingan boten inggil-inggil, sampun ngantos katingal wengkelanipun","If wearing a sarong, don't wear it too high, so that the calves are not visible."
 1664,626,0,ngoko,ngoko,biasa,"Dienakkanlah dudukmu, saya tinggalkan sebentar!","Dikepenakake enggonmu linggih, dak-tinggal sadhela!","Make yourself comfortable, I'll be back in a moment!"
 1665,626,2,krama,krama,biasa,"Dienakkanlah dudukmu, saya tinggalkan sebentar!","Dipunsekecakaken enggen sampeyan lenggah, kula tilar sekedhap!","Make yourself comfortable, I'll be back in a moment!"
