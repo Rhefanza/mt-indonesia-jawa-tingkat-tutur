@@ -100,6 +100,12 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
   `demo_gradio_live` kini memakai kernel ini sebagai `kernel_sources`. **Catatan jujur:** resep dipertahankan sesudah angka test
   terlihat (pemenang valid sebenarnya `m2m_na_ls` beam4); sebutkan ini jika angka model demo baru masuk laporan. Angka laporan lama
   (58,62 dst.) tetap milik model demo lama.
+- **Perbaikan typo tahap 2 (2026-12-05):** PR #2 (`ishaq-lutfi`) di-merge (`cc46571`). 125 kalimat diperbaiki
+  (train 97, valid 15, test 13), kali ini kolom **Jawa dan Indonesia** (input model ikut berubah). Label, split, dan jumlah baris tetap
+  (dicek pandas). Dataset Kaggle `mdevian/unggah-ungguh-id-jv-split-v2` diberi versi baru berisi tahap 2, lalu kernel
+  `final_3lv_v2_typo_base` di-push ulang (version 4, 2026-12-05, permintaan user "run ulang", **hasil belum diambil**). Karena demo memakai kernel ini
+  sebagai `kernel_sources`, run demo berikutnya ikut memakai weights version 4. Angka model demo 57,74 / 0,951 berasal dari version
+  sebelumnya dengan referensi **sebelum** tahap 2; jangan bandingkan langsung dengan angka version 4.
 - **Unggah-Ungguh** (HF: `JavaneseHonorifics/Unggah-Ungguh`, CC BY-NC 4.0) di `data/unggah_ungguh/`
   (`translation.csv`, `conversation.csv`, `split/`). Untuk 3 tingkat: train 1.395 / valid 175 / test 176.
 - Split dibuat oleh `scripts/split_data.py`. 176 kalimat test yang sama dipakai di semua perbandingan.
