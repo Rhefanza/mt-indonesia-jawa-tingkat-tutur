@@ -20,3 +20,7 @@ kaggle/notebook_laporan/dataset/
 
 # render halaman sementara dari pengecekan paper
 paper/script/tmp_render/
+
+# File di luar repo publik (salinan lokal tetap ada)
+*.pptx
+data/emea_*.csv
