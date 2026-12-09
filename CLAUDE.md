@@ -111,6 +111,11 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
   Krama 60,98 vs 60,27, KA 60,76 vs 58,48). Juri tetap (ensemble, `models/juri_tetap`): 0,938 / KA 0,867 vs 0,951 / KA 0,893. Juri kernel 0,898 / KA 0,71.
   138 dari 176 output test berubah. Selisih kecil dan berlawanan arah (chrF++ naik, ketepatan tingkat turun); 1 seed, interval kepercayaan belum dihitung,
   makna belum diaudit. Jangan klaim perbaikan. Angka 57,74 / 0,951 lama dihitung dengan referensi sebelum tahap 2.
+- **Kontrol beam 8 (2026-12-09, permintaan user):** `kaggle/beam8_kontrol/` (kernel private `mdevian/unggah-ungguh-beam8-kontrol`) memuat weights
+  model final (typo_base version 4) dan reranker tersimpan, lalu decoding beam 4 / beam 8 tanpa rerank / rerank λ 1,0. Gerbang reproduksi lolos
+  (test beam 4 99,4 % identik, rerank 100 %). Valid chrF++ 61,70 / 61,74 / 62,03; test 58,66 / 58,64 / 58,62; juri tetap test 0,907 / 0,907 / 0,938
+  (KA 0,773 / 0,773 / 0,867). Jadi kenaikan ketepatan tingkat berasal dari rerank, bukan lebar beam; chrF++ tidak berbeda. Laporan: Tabel 5 baris 21 baru
+  (beam 8), baris 20 diisi juri tetap, paragraf sesudah Tabel 10, Methodology dan tabel konfigurasi. `analisis.py` untuk juri tetap + bootstrap.
 - **Unggah-Ungguh** (HF: `JavaneseHonorifics/Unggah-Ungguh`, CC BY-NC 4.0) di `data/unggah_ungguh/`
   (`translation.csv`, `conversation.csv`, `split/`). Untuk 3 tingkat: train 1.395 / valid 175 / test 176.
 - Split dibuat oleh `scripts/split_data.py`. 176 kalimat test yang sama dipakai di semua perbandingan.

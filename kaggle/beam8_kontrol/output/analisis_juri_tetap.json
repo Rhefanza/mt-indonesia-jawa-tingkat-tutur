@@ -1,0 +1,86 @@
+{
+ "valid": {
+  "beam4": {
+   "chrF++": 61.7,
+   "juri_tetap": 0.9657,
+   "juri_tetap_lv": {
+    "ngoko": 0.973,
+    "krama": 0.9865,
+    "krama_alus": 0.8889
+   }
+  },
+  "beam8": {
+   "chrF++": 61.74,
+   "juri_tetap": 0.96,
+   "juri_tetap_lv": {
+    "ngoko": 0.973,
+    "krama": 0.9595,
+    "krama_alus": 0.9259
+   }
+  },
+  "rerank1.0": {
+   "chrF++": 62.03,
+   "juri_tetap": 0.9771,
+   "juri_tetap_lv": {
+    "ngoko": 0.9865,
+    "krama": 0.973,
+    "krama_alus": 0.963
+   }
+  }
+ },
+ "test": {
+  "beam4": {
+   "chrF++": 58.66,
+   "BLEU": 32.27,
+   "juri_tetap": 0.9067,
+   "juri_tetap_lv": {
+    "ngoko": 0.9867,
+    "krama": 0.96,
+    "krama_alus": 0.7733
+   }
+  },
+  "beam8": {
+   "chrF++": 58.64,
+   "BLEU": 32.11,
+   "juri_tetap": 0.9067,
+   "juri_tetap_lv": {
+    "ngoko": 0.9867,
+    "krama": 0.96,
+    "krama_alus": 0.7733
+   }
+  },
+  "rerank1.0": {
+   "chrF++": 58.62,
+   "BLEU": 31.93,
+   "juri_tetap": 0.9378,
+   "juri_tetap_lv": {
+    "ngoko": 0.9867,
+    "krama": 0.96,
+    "krama_alus": 0.8667
+   }
+  }
+ },
+ "bootstrap_test": {
+  "beam8-beam4": {
+   "selisih": -0.02,
+   "interval_90": [
+    -0.18,
+    0.13
+   ]
+  },
+  "rerank1.0-beam8": {
+   "selisih": -0.02,
+   "interval_90": [
+    -0.44,
+    0.41
+   ]
+  },
+  "rerank1.0-beam4": {
+   "selisih": -0.04,
+   "interval_90": [
+    -0.49,
+    0.41
+   ]
+  }
+ }
+}

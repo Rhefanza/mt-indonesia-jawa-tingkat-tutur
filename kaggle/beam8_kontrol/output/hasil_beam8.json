@@ -1,0 +1,240 @@
+{
+ "judge": {
+  "base": "w11wo/javanese-distilbert-small",
+  "acc_valid": 0.96,
+  "per_class_acc_valid": {
+   "ngoko": 0.9865,
+   "krama": 0.9865,
+   "krama_alus": 0.8148
+  },
+  "acc_test": 0.9432,
+  "per_class_acc_test": {
+   "ngoko": 0.9867,
+   "krama": 0.973,
+   "krama_alus": 0.7407
+  }
+ },
+ "valid": {
+  "beam4": {
+   "score": 90.5,
+   "chrF++": 61.7,
+   "ctrl": 0.96,
+   "ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 1.0,
+    "krama_alus": 0.7778
+   },
+   "per_tingkat": {
+    "ngoko": {
+     "n": 74,
+     "chrF++": 56.75,
+     "BLEU": 34.78
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 64.23,
+     "BLEU": 41.35
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 65.43,
+     "BLEU": 43.88
+    },
+    "all": {
+     "n": 175,
+     "chrF++": 61.7,
+     "BLEU": 39.33
+    }
+   }
+  },
+  "beam8": {
+   "score": 90.71,
+   "chrF++": 61.74,
+   "ctrl": 0.9657,
+   "ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 1.0,
+    "krama_alus": 0.8148
+   },
+   "per_tingkat": {
+    "ngoko": {
+     "n": 74,
+     "chrF++": 56.72,
+     "BLEU": 34.49
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 64.16,
+     "BLEU": 41.35
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 65.87,
+     "BLEU": 43.76
+    },
+    "all": {
+     "n": 175,
+     "chrF++": 61.74,
+     "BLEU": 39.12
+    }
+   }
+  },
+  "nbest8_top1": {
+   "score": 90.71,
+   "chrF++": 61.74,
+   "ctrl": 0.9657,
+   "ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 1.0,
+    "krama_alus": 0.8148
+   },
+   "per_tingkat": {
+    "ngoko": {
+     "n": 74,
+     "chrF++": 56.72,
+     "BLEU": 34.49
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 64.16,
+     "BLEU": 41.35
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 65.85,
+     "BLEU": 43.76
+    },
+    "all": {
+     "n": 175,
+     "chrF++": 61.74,
+     "BLEU": 39.12
+    }
+   }
+  },
+  "rerank1.0": {
+   "score": 91.69,
+   "chrF++": 62.03,
+   "ctrl": 0.9886,
+   "ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 1.0,
+    "krama_alus": 0.963
+   },
+   "per_tingkat": {
+    "ngoko": {
+     "n": 74,
+     "chrF++": 56.62,
+     "BLEU": 34.84
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 64.55,
+     "BLEU": 42.14
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 66.7,
+     "BLEU": 44.5
+    },
+    "all": {
+     "n": 175,
+     "chrF++": 62.03,
+     "BLEU": 39.71
+    }
+   }
+  }
+ },
+ "test": {
+  "beam4": {
+   "metrik": {
+    "ngoko": {
+     "n": 75,
+     "chrF++": 54.62,
+     "BLEU": 30.79
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 61.2,
+     "BLEU": 34.24
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 60.85,
+     "BLEU": 30.8
+    },
+    "all": {
+     "n": 176,
+     "chrF++": 58.66,
+     "BLEU": 32.27
+    }
+   },
+   "ctrl_kernel_judge": 0.8756
+  },
+  "beam8": {
+   "metrik": {
+    "ngoko": {
+     "n": 75,
+     "chrF++": 54.64,
+     "BLEU": 30.35
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 61.14,
+     "BLEU": 34.3
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 60.82,
+     "BLEU": 30.8
+    },
+    "all": {
+     "n": 176,
+     "chrF++": 58.64,
+     "BLEU": 32.11
+    }
+   },
+   "ctrl_kernel_judge": 0.8711
+  },
+  "rerank1.0": {
+   "metrik": {
+    "ngoko": {
+     "n": 75,
+     "chrF++": 54.81,
+     "BLEU": 30.4
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 60.98,
+     "BLEU": 33.92
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 60.76,
+     "BLEU": 30.5
+    },
+    "all": {
+     "n": 176,
+     "chrF++": 58.62,
+     "BLEU": 31.93
+    }
+   },
+   "ctrl_kernel_judge": 0.9022
+  }
+ },
+ "gerbang": {
+  "beam4": {
+   "identik": 0.9943,
+   "chrF++_tersimpan": 58.67,
+   "chrF++_ulang": 58.66,
+   "lolos": true
+  },
+  "rerank1.0": {
+   "identik": 1.0,
+   "chrF++_tersimpan": 58.62,
+   "chrF++_ulang": 58.62,
+   "lolos": true
+  },
+  "lolos": true
+ },
+ "nbest8_top1_sama_dengan_beam8_valid": 0.9943
+}

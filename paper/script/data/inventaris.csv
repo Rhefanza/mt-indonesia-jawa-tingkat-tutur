@@ -38,3 +38,4 @@ demo,Kernel demo Gradio (antarmuka),-,dikecualikan,"antarmuka demo, bukan eksper
 demo_gradio_live,Kernel demo dua arah dengan UI web (antarmuka),-,dikecualikan,"antarmuka demo, bukan eksperimen"
 notebook_laporan,Notebook laporan untuk dosen (penyajian ulang hasil),-,dikecualikan,"penyajian, bukan eksperimen"
 reverse_jv_id_test,"Evaluasi test set model Jawa ke Indonesia (base, semua, zero-shot, salin input)",test,para:reverse,
+beam8_kontrol,"Kontrol decoding model final: beam 4, beam 8 tanpa reranking, dan reranking pada valid dan test",valid+test,dikecualikan,"dimuat langsung di laporan Google Docs (tabel perbandingan metode dan paragraf pemilihan lambda), belum di generator"
