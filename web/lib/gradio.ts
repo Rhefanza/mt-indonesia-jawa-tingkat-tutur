@@ -1,7 +1,7 @@
 /**
  * Memanggil endpoint demo Gradio (`translate_one`, `translate_rev`) lewat REST API-nya.
  * Path relatif: di Kaggle halaman disajikan oleh server Gradio sendiri (origin sama),
- * di localhost diteruskan oleh rewrite di next.config.ts.
+ * di Vercel dan localhost diteruskan oleh app/gradio_api/[...path]/route.proxy.ts.
  */
 
 const LEVEL_LABEL: Record<string, string> = {
@@ -25,13 +25,19 @@ async function callGradio(fn: string, data: unknown[], signal?: AbortSignal): Pr
   }
   if (!start.ok) {
     throw new Error(
-      start.status === 404 ? "Server demo tidak ditemukan. Link mungkin sudah mati." : `Server menolak permintaan (${start.status}).`,
+      start.status === 503
+        ? "Demo sedang tidak aktif. Model dijalankan di Kaggle hanya saat demo berlangsung."
+        : start.status === 404
+          ? "Server demo tidak ditemukan. Link mungkin sudah mati."
+          : `Server menolak permintaan (${start.status}).`,
     );
   }
   const { event_id } = (await start.json()) as { event_id: string };
 
   // Hasil dikirim sebagai server-sent events; ambil event "complete" atau "error".
-  const body = await (await fetch(`/gradio_api/call/${fn}/${event_id}`, { signal })).text();
+  const res = await fetch(`/gradio_api/call/${fn}/${event_id}`, { signal });
+  if (res.status === 503) throw new Error("Demo sedang tidak aktif. Model dijalankan di Kaggle hanya saat demo berlangsung.");
+  const body = await res.text();
   for (const ev of body.split("\n\n")) {
     const type = /^event: (\w+)/m.exec(ev)?.[1];
     const payload = /^data: (.*)$/m.exec(ev)?.[1];

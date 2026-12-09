@@ -2,9 +2,11 @@ import type { NextConfig } from "next";
 
 /**
  * Dua mode:
- * - `npm run dev`: halaman di localhost, permintaan `/gradio_api/*` diteruskan (rewrite) ke GRADIO_URL di .env.local.
+ * - Vercel dan `npm run dev`: permintaan `/gradio_api/*` ditangani `app/gradio_api/[...path]/route.proxy.ts`,
+ *   yang meneruskannya ke GRADIO_URL atau ke link gradio.live terbaru dari topik ntfy (NTFY_TOPIC).
+ *   Ekstensi `proxy.ts` hanya dikenali di mode ini.
  * - `npm run build:kaggle` (STATIC_EXPORT=1): HTML statis di `out/`, disajikan oleh server Gradio di path `/web/`.
- *   Halaman dan API Gradio berada di origin yang sama, jadi tidak perlu proxy maupun CORS.
+ *   Halaman dan API Gradio berada di origin yang sama, jadi route proxy tidak ikut dibangun.
  */
 const isExport = process.env.STATIC_EXPORT === "1";
 
@@ -16,10 +18,7 @@ const nextConfig: NextConfig = isExport
       images: { unoptimized: true },
     }
   : {
-      async rewrites() {
-        const base = process.env.GRADIO_URL?.replace(/\/+$/, "");
-        return base ? [{ source: "/gradio_api/:path*", destination: `${base}/gradio_api/:path*` }] : [];
-      },
+      pageExtensions: ["tsx", "ts", "jsx", "js", "proxy.ts"],
     };
 
 export default nextConfig;

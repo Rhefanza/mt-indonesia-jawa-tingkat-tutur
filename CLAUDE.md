@@ -141,6 +141,9 @@ Detail di `demo/README.md` (bagian "Menjalankan demo di cloud"). Ringkas: push k
 - **UI web Next.js + shadcn (2026-12-03):** folder `web/`. Build statis (`npm run build:kaggle`, basePath `/web`) diunggah sebagai dataset
   privat `mdevian/unggah-ungguh-web-ui`; kernel `demo_gradio_live` me-mount-nya di `/web/` sesudah `launch`, jadi link publiknya
   `https://xxxx.gradio.live/web/` (ntfy mengirim link ini). Setiap ubah `web/`, build ulang lalu `kaggle datasets version`. Detail: `web/README.md`.
+- **Deploy Vercel (2026-12-09, belum di-deploy):** `web/` di Vercel (Root Directory `web`, env `NTFY_TOPIC`) sebagai link tetap untuk laporan;
+  model tetap di Kaggle. `app/gradio_api/[...path]/route.proxy.ts` membaca link gradio.live terbaru dari ntfy saat runtime (cache 60 detik),
+  503 → UI "Demo sedang tidak aktif". Model tidak bisa di Vercel/GitHub (batas 250 MB fungsi, 100 MB file). Diuji lokal dengan server Gradio tiruan.
 - **Weights model tidak ada di repo** (hanya config/tokenizer). Weights ada di output kernel Kaggle
   `mdevian/unggah-ungguh-final-3lv-v2`; `app.py` memuat dari `MODEL_DIR` (default `./model`).
 - Hugging Face Spaces cpu-basic butuh PRO, makanya demo di Kaggle (CPU, maksimal ~11,5 jam per run).
