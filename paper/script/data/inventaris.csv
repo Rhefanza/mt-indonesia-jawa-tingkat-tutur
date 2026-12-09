@@ -37,3 +37,4 @@ reverse_jv_id_ep20,"Model back-translation Jawa ke Indonesia, 20 epoch",validati
 demo,Kernel demo Gradio (antarmuka),-,dikecualikan,"antarmuka demo, bukan eksperimen"
 demo_gradio_live,Kernel demo dua arah dengan UI web (antarmuka),-,dikecualikan,"antarmuka demo, bukan eksperimen"
 notebook_laporan,Notebook laporan untuk dosen (penyajian ulang hasil),-,dikecualikan,"penyajian, bukan eksperimen"
+reverse_jv_id_test,"Evaluasi test set model Jawa ke Indonesia (base, semua, zero-shot, salin input)",test,para:reverse,

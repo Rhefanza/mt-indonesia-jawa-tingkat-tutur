@@ -1,0 +1,254 @@
+{
+ "protokol": "evaluasi test reverse jv-id v1",
+ "beams": 5,
+ "nboot": 1000,
+ "device": "cuda",
+ "versions": {
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "sacrebleu": "2.6.0"
+ },
+ "inputs": {
+  "test_baru": "50eb538e029ea0bc408ce8f7d03fd03dede23f5e18d03f44d4891d3122c2e8f7",
+  "test_lama": "379151d40f2a82cc272f9c7b824568521ea726e1adc751d0d16cd45a9ee4e6be",
+  "valid_lama": "521164cbd1e447f310a4f5d86d79d2bf1b23d3471ae4edaa384b1d5f074546fb"
+ },
+ "beda_test_lama_baru": {
+  "javanese": 8,
+  "indonesian": 5
+ },
+ "gerbang": {
+  "base": {
+   "valid_chrF++": 51.82,
+   "manifest_v1": 51.85,
+   "lolos": true
+  },
+  "semua": {
+   "valid_chrF++": 55.72,
+   "manifest_v1": 55.72,
+   "lolos": true
+  }
+ },
+ "gerbang_lolos": true,
+ "test": {
+  "baru": {
+   "salin": {
+    "all": {
+     "n": 176,
+     "chrF++": 23.0,
+     "BLEU": 1.78
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 23.72,
+     "BLEU": 2.3
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 22.46,
+     "BLEU": 1.99
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 22.59,
+     "BLEU": 3.2
+    }
+   },
+   "zeroshot": {
+    "all": {
+     "n": 176,
+     "chrF++": 20.71,
+     "BLEU": 3.03
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 22.54,
+     "BLEU": 4.36
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 19.57,
+     "BLEU": 1.94
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 18.93,
+     "BLEU": 2.54
+    }
+   },
+   "base": {
+    "all": {
+     "n": 176,
+     "chrF++": 49.55,
+     "BLEU": 27.11
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 49.43,
+     "BLEU": 27.68
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 48.96,
+     "BLEU": 25.8
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 51.5,
+     "BLEU": 28.41
+    }
+   },
+   "semua": {
+    "all": {
+     "n": 176,
+     "chrF++": 52.92,
+     "BLEU": 31.11
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 52.44,
+     "BLEU": 29.81
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 53.74,
+     "BLEU": 32.71
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 51.98,
+     "BLEU": 30.2
+    }
+   }
+  },
+  "lama": {
+   "salin": {
+    "all": {
+     "n": 176,
+     "chrF++": 22.96,
+     "BLEU": 1.77
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 23.67,
+     "BLEU": 2.28
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 22.44,
+     "BLEU": 1.99
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 22.49,
+     "BLEU": 3.18
+    }
+   },
+   "zeroshot": {
+    "all": {
+     "n": 176,
+     "chrF++": 20.69,
+     "BLEU": 3.03
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 22.5,
+     "BLEU": 4.36
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 19.58,
+     "BLEU": 1.94
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 18.83,
+     "BLEU": 2.58
+    }
+   },
+   "base": {
+    "all": {
+     "n": 176,
+     "chrF++": 49.26,
+     "BLEU": 26.68
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 48.9,
+     "BLEU": 26.97
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 48.83,
+     "BLEU": 25.71
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 51.39,
+     "BLEU": 28.23
+    }
+   },
+   "semua": {
+    "all": {
+     "n": 176,
+     "chrF++": 52.78,
+     "BLEU": 30.64
+    },
+    "ngoko": {
+     "n": 75,
+     "chrF++": 52.37,
+     "BLEU": 29.22
+    },
+    "krama": {
+     "n": 74,
+     "chrF++": 53.65,
+     "BLEU": 32.4
+    },
+    "krama_alus": {
+     "n": 27,
+     "chrF++": 51.53,
+     "BLEU": 29.57
+    }
+   }
+  }
+ },
+ "bootstrap": {
+  "baru": {
+   "semua_vs_base": {
+    "selisih": 3.37,
+    "ci90": [
+     1.32,
+     5.49
+    ],
+    "signifikan": true
+   },
+   "semua_vs_zeroshot": {
+    "selisih": 32.21,
+    "ci90": [
+     28.78,
+     35.46
+    ],
+    "signifikan": true
+   }
+  },
+  "lama": {
+   "semua_vs_base": {
+    "selisih": 3.52,
+    "ci90": [
+     1.48,
+     5.66
+    ],
+    "signifikan": true
+   },
+   "semua_vs_zeroshot": {
+    "selisih": 32.09,
+    "ci90": [
+     28.64,
+     35.27
+    ],
+    "signifikan": true
+   }
+  }
+ },
+ "elapsed_s": 894
+}

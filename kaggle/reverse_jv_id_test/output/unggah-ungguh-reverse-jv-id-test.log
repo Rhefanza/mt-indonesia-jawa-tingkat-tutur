@@ -1,0 +1,512 @@
+[{"stream_name":"stderr","time":6.666711449,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.666780973,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.487824508,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.487851366,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.487856871,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.487860579,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.045342077,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.045379056,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.045384538,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.045388115,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":36.15534432,"data":"[     1s] data ok {'javanese': 8, 'indonesian': 5}\n"}
+,{"stream_name":"stderr","time":332.786869534,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":332.786909568,"data":"\n"}
+,{"stream_name":"stderr","time":332.786915456,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":333.434722285,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":333.434788157,"data":"\n"}
+,{"stream_name":"stderr","time":333.434793843,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":334.039750017,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":334.039785977,"data":"\n"}
+,{"stream_name":"stderr","time":334.039791446,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":334.628889802,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":334.62892006,"data":"\n"}
+,{"stream_name":"stderr","time":334.628928106,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":335.016647658,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":335.016680809,"data":"\n"}
+,{"stream_name":"stderr","time":335.016684083,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":335.462750633,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":335.462787357,"data":"\n"}
+,{"stream_name":"stderr","time":335.462791104,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":335.897890699,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":335.897921985,"data":"\n"}
+,{"stream_name":"stderr","time":335.89792656,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":336.256392934,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":336.256429674,"data":"\n"}
+,{"stream_name":"stderr","time":336.256434088,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":336.737121536,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":336.737155671,"data":"\n"}
+,{"stream_name":"stderr","time":336.737177241,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":337.302654599,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":337.302691745,"data":"\n"}
+,{"stream_name":"stderr","time":337.302695256,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":337.799392579,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":337.799427838,"data":"\n"}
+,{"stream_name":"stderr","time":337.799432941,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":338.504542981,"data":"[   303s] gerbang base {'valid_chrF++': 51.82, 'manifest_v1': 51.85, 'lolos': True}\n"}
+,{"stream_name":"stderr","time":338.522872835,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":338.522894634,"data":"\n"}
+,{"stream_name":"stderr","time":338.522899777,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":338.86041246,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":338.860444295,"data":"\n"}
+,{"stream_name":"stderr","time":338.860448831,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":339.206687291,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":339.206723283,"data":"\n"}
+,{"stream_name":"stderr","time":339.206726669,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":339.651433277,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":339.651470132,"data":"\n"}
+,{"stream_name":"stderr","time":339.651473386,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":340.180039471,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":340.180091404,"data":"\n"}
+,{"stream_name":"stderr","time":340.1800984,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":340.634452492,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":340.634489041,"data":"\n"}
+,{"stream_name":"stderr","time":340.634492684,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":341.078699828,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":341.078732099,"data":"\n"}
+,{"stream_name":"stderr","time":341.078753971,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":341.554050564,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":341.554084462,"data":"\n"}
+,{"stream_name":"stderr","time":341.554089422,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":342.190021402,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":342.190081645,"data":"\n"}
+,{"stream_name":"stderr","time":342.190087951,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":342.7871711,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":342.78720323,"data":"\n"}
+,{"stream_name":"stderr","time":342.787208149,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":343.306092084,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":343.30613311,"data":"\n"}
+,{"stream_name":"stderr","time":343.306138659,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":343.905648571,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":343.905686667,"data":"\n"}
+,{"stream_name":"stderr","time":343.905691816,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":344.242380229,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":344.242416802,"data":"\n"}
+,{"stream_name":"stderr","time":344.242422218,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":344.585844251,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":344.585874764,"data":"\n"}
+,{"stream_name":"stderr","time":344.58587956,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":345.034424213,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":345.034456285,"data":"\n"}
+,{"stream_name":"stderr","time":345.034461376,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":345.55878504,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":345.55881826,"data":"\n"}
+,{"stream_name":"stderr","time":345.558823935,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":346.004415251,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":346.004451217,"data":"\n"}
+,{"stream_name":"stderr","time":346.004456325,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":346.431367241,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":346.431399992,"data":"\n"}
+,{"stream_name":"stderr","time":346.431405011,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":346.879280461,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":346.879314699,"data":"\n"}
+,{"stream_name":"stderr","time":346.879319112,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":347.509653197,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":347.509687429,"data":"\n"}
+,{"stream_name":"stderr","time":347.509709057,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":348.104027951,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":348.104074578,"data":"\n"}
+,{"stream_name":"stderr","time":348.104081288,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":348.616657785,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":348.616691593,"data":"\n"}
+,{"stream_name":"stderr","time":348.616698164,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":646.073587411,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":646.073642167,"data":"\n"}
+,{"stream_name":"stderr","time":646.073646636,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":646.493890995,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":646.493922504,"data":"\n"}
+,{"stream_name":"stderr","time":646.493928425,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":646.839791105,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":646.839828892,"data":"\n"}
+,{"stream_name":"stderr","time":646.839835029,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":647.205578202,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":647.205629328,"data":"\n"}
+,{"stream_name":"stderr","time":647.20563473,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":647.65258238,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":647.652614796,"data":"\n"}
+,{"stream_name":"stderr","time":647.652619741,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":648.090239255,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":648.090275731,"data":"\n"}
+,{"stream_name":"stderr","time":648.090281017,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":648.47730798,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":648.477340823,"data":"\n"}
+,{"stream_name":"stderr","time":648.477345887,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":648.864599778,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":648.864631503,"data":"\n"}
+,{"stream_name":"stderr","time":648.864636375,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":649.497590018,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":649.497624151,"data":"\n"}
+,{"stream_name":"stderr","time":649.497629107,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":650.011251899,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":650.011285928,"data":"\n"}
+,{"stream_name":"stderr","time":650.011290609,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":650.451098228,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":650.451130736,"data":"\n"}
+,{"stream_name":"stderr","time":650.45113566,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":651.140473327,"data":"[   616s] gerbang semua {'valid_chrF++': 55.72, 'manifest_v1': 55.72, 'lolos': True}\n"}
+,{"stream_name":"stderr","time":651.166981442,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":651.16701569,"data":"\n"}
+,{"stream_name":"stderr","time":651.167021616,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":651.508722473,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":651.508767924,"data":"\n"}
+,{"stream_name":"stderr","time":651.508775844,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":651.870457563,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":651.870488878,"data":"\n"}
+,{"stream_name":"stderr","time":651.870494107,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":652.272617088,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":652.272653472,"data":"\n"}
+,{"stream_name":"stderr","time":652.272657026,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":652.673066446,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":652.673095113,"data":"\n"}
+,{"stream_name":"stderr","time":652.6730996,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":653.155253766,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":653.155292646,"data":"\n"}
+,{"stream_name":"stderr","time":653.15529627,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":653.600440662,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":653.600475684,"data":"\n"}
+,{"stream_name":"stderr","time":653.600479097,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":654.0720966,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":654.072130577,"data":"\n"}
+,{"stream_name":"stderr","time":654.072138789,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":654.520566321,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":654.520607328,"data":"\n"}
+,{"stream_name":"stderr","time":654.520625894,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":654.997455478,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":654.997500663,"data":"\n"}
+,{"stream_name":"stderr","time":654.997509201,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":655.449369844,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":655.449405303,"data":"\n"}
+,{"stream_name":"stderr","time":655.449410155,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":655.9876714,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":655.987702999,"data":"\n"}
+,{"stream_name":"stderr","time":655.987707325,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":656.321077495,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":656.321116882,"data":"\n"}
+,{"stream_name":"stderr","time":656.321120522,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":656.69006543,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":656.690098839,"data":"\n"}
+,{"stream_name":"stderr","time":656.690103346,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":657.096167275,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":657.096221234,"data":"\n"}
+,{"stream_name":"stderr","time":657.096224976,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":657.521313286,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":657.521346713,"data":"\n"}
+,{"stream_name":"stderr","time":657.521351102,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":658.009461228,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":658.009493045,"data":"\n"}
+,{"stream_name":"stderr","time":658.009497589,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":658.466328639,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":658.466369985,"data":"\n"}
+,{"stream_name":"stderr","time":658.466373915,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":658.942896712,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":658.942932921,"data":"\n"}
+,{"stream_name":"stderr","time":658.942936305,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":659.414829192,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":659.414866552,"data":"\n"}
+,{"stream_name":"stderr","time":659.414870517,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":659.885341916,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":659.885376437,"data":"\n"}
+,{"stream_name":"stderr","time":659.885379769,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":660.333419693,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":660.333452518,"data":"\n"}
+,{"stream_name":"stderr","time":660.333457071,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":661.071129179,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":661.071155094,"data":"\n"}
+,{"stream_name":"stderr","time":661.071158366,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":677.920873469,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":677.920906826,"data":"\n"}
+,{"stream_name":"stderr","time":677.920913923,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":678.952354114,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":678.952385721,"data":"\n"}
+,{"stream_name":"stderr","time":678.955955241,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":680.077604165,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":680.077651918,"data":"\n"}
+,{"stream_name":"stderr","time":680.078954308,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":680.803096057,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":681.418055204,"data":"\n"}
+,{"stream_name":"stderr","time":681.41810335,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":681.454175122,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":681.454200261,"data":"\n"}
+,{"stream_name":"stderr","time":681.454205181,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":681.972836918,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":681.972871096,"data":"\n"}
+,{"stream_name":"stderr","time":681.972876445,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":682.532986116,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":682.533013958,"data":"\n"}
+,{"stream_name":"stderr","time":682.533018161,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":683.374269723,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":683.374297452,"data":"\n"}
+,{"stream_name":"stderr","time":683.374302357,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":684.004386239,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":684.004416436,"data":"\n"}
+,{"stream_name":"stderr","time":684.004421725,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":684.868796404,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":684.868825904,"data":"\n"}
+,{"stream_name":"stderr","time":684.868831346,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":685.711044476,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":685.711071399,"data":"\n"}
+,{"stream_name":"stderr","time":685.711076717,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":686.623562883,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":686.623596789,"data":"\n"}
+,{"stream_name":"stderr","time":686.623602404,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":687.025773216,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":687.025807483,"data":"\n"}
+,{"stream_name":"stderr","time":687.025813684,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":687.567368546,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":687.567396754,"data":"\n"}
+,{"stream_name":"stderr","time":687.567415078,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":688.110875968,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":688.110905839,"data":"\n"}
+,{"stream_name":"stderr","time":688.110923977,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":688.621881506,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":688.621915108,"data":"\n"}
+,{"stream_name":"stderr","time":688.621921539,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":689.136012733,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":689.136048583,"data":"\n"}
+,{"stream_name":"stderr","time":689.136053683,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":689.661607841,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":689.661643337,"data":"\n"}
+,{"stream_name":"stderr","time":689.661648674,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":690.47299363,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":690.473035273,"data":"\n"}
+,{"stream_name":"stderr","time":690.47304083,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":691.071855331,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":691.071904317,"data":"\n"}
+,{"stream_name":"stderr","time":691.071909703,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":691.934687895,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":691.934722472,"data":"\n"}
+,{"stream_name":"stderr","time":691.934728123,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":692.74807675,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":692.748109384,"data":"\n"}
+,{"stream_name":"stderr","time":692.748114211,"data":"[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":928.668670734,"data":"{\n"}
+,{"stream_name":"stdout","time":928.66871224,"data":" \"test\": {\n"}
+,{"stream_name":"stdout","time":928.668717064,"data":"  \"baru\": {\n"}
+,{"stream_name":"stdout","time":928.668720096,"data":"   \"salin\": {\n"}
+,{"stream_name":"stdout","time":928.668723048,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.668725984,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.668728938,"data":"     \"chrF++\": 23.0,\n"}
+,{"stream_name":"stdout","time":928.668731765,"data":"     \"BLEU\": 1.78\n"}
+,{"stream_name":"stdout","time":928.668734591,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668737338,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.668770448,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.668775282,"data":"     \"chrF++\": 23.72,\n"}
+,{"stream_name":"stdout","time":928.668780222,"data":"     \"BLEU\": 2.3\n"}
+,{"stream_name":"stdout","time":928.668784429,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668788537,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.668792736,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.668796836,"data":"     \"chrF++\": 22.46,\n"}
+,{"stream_name":"stdout","time":928.668801084,"data":"     \"BLEU\": 1.99\n"}
+,{"stream_name":"stdout","time":928.66881014,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668813298,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.668816073,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.668818813,"data":"     \"chrF++\": 22.59,\n"}
+,{"stream_name":"stdout","time":928.668821554,"data":"     \"BLEU\": 3.2\n"}
+,{"stream_name":"stdout","time":928.668833034,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.668835504,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.668837618,"data":"   \"zeroshot\": {\n"}
+,{"stream_name":"stdout","time":928.668839811,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.668842034,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.66884419,"data":"     \"chrF++\": 20.71,\n"}
+,{"stream_name":"stdout","time":928.668846359,"data":"     \"BLEU\": 3.03\n"}
+,{"stream_name":"stdout","time":928.668848528,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668850697,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.668852836,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.66885497,"data":"     \"chrF++\": 22.54,\n"}
+,{"stream_name":"stdout","time":928.668857185,"data":"     \"BLEU\": 4.36\n"}
+,{"stream_name":"stdout","time":928.668859437,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668861534,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.668863672,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.668865812,"data":"     \"chrF++\": 19.57,\n"}
+,{"stream_name":"stdout","time":928.668868053,"data":"     \"BLEU\": 1.94\n"}
+,{"stream_name":"stdout","time":928.668870209,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.66887231,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.668874509,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.668876733,"data":"     \"chrF++\": 18.93,\n"}
+,{"stream_name":"stdout","time":928.668878904,"data":"     \"BLEU\": 2.54\n"}
+,{"stream_name":"stdout","time":928.668881059,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.668883145,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.668885234,"data":"   \"base\": {\n"}
+,{"stream_name":"stdout","time":928.668887387,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.668889525,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.668891691,"data":"     \"chrF++\": 49.55,\n"}
+,{"stream_name":"stdout","time":928.668893851,"data":"     \"BLEU\": 27.11\n"}
+,{"stream_name":"stdout","time":928.668896035,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668898137,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.668900275,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.668902437,"data":"     \"chrF++\": 49.43,\n"}
+,{"stream_name":"stdout","time":928.668904609,"data":"     \"BLEU\": 27.68\n"}
+,{"stream_name":"stdout","time":928.66890677,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668908856,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.668911004,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.668913139,"data":"     \"chrF++\": 48.96,\n"}
+,{"stream_name":"stdout","time":928.66891531,"data":"     \"BLEU\": 25.8\n"}
+,{"stream_name":"stdout","time":928.668917472,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668919573,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.668921765,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.668923905,"data":"     \"chrF++\": 51.5,\n"}
+,{"stream_name":"stdout","time":928.668926237,"data":"     \"BLEU\": 28.41\n"}
+,{"stream_name":"stdout","time":928.668928507,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.668930599,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.668932772,"data":"   \"semua\": {\n"}
+,{"stream_name":"stdout","time":928.668934927,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.668939767,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.668942174,"data":"     \"chrF++\": 52.92,\n"}
+,{"stream_name":"stdout","time":928.668944359,"data":"     \"BLEU\": 31.11\n"}
+,{"stream_name":"stdout","time":928.668946514,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.66894861,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.668950823,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.668952976,"data":"     \"chrF++\": 52.44,\n"}
+,{"stream_name":"stdout","time":928.66895514,"data":"     \"BLEU\": 29.81\n"}
+,{"stream_name":"stdout","time":928.668957436,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.6689599,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.668962049,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.668964177,"data":"     \"chrF++\": 53.74,\n"}
+,{"stream_name":"stdout","time":928.668966337,"data":"     \"BLEU\": 32.71\n"}
+,{"stream_name":"stdout","time":928.668968464,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.668970552,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.668972698,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.668974825,"data":"     \"chrF++\": 51.98,\n"}
+,{"stream_name":"stdout","time":928.668977017,"data":"     \"BLEU\": 30.2\n"}
+,{"stream_name":"stdout","time":928.66897917,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.668981261,"data":"   }\n"}
+,{"stream_name":"stdout","time":928.668983385,"data":"  },\n"}
+,{"stream_name":"stdout","time":928.668985469,"data":"  \"lama\": {\n"}
+,{"stream_name":"stdout","time":928.668987607,"data":"   \"salin\": {\n"}
+,{"stream_name":"stdout","time":928.668989742,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.668991894,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.668994047,"data":"     \"chrF++\": 22.96,\n"}
+,{"stream_name":"stdout","time":928.668996206,"data":"     \"BLEU\": 1.77\n"}
+,{"stream_name":"stdout","time":928.668998375,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669000455,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.669002589,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.669004741,"data":"     \"chrF++\": 23.67,\n"}
+,{"stream_name":"stdout","time":928.66900691,"data":"     \"BLEU\": 2.28\n"}
+,{"stream_name":"stdout","time":928.669009047,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669011134,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.669013269,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.669015392,"data":"     \"chrF++\": 22.44,\n"}
+,{"stream_name":"stdout","time":928.669017551,"data":"     \"BLEU\": 1.99\n"}
+,{"stream_name":"stdout","time":928.669019696,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669021799,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.669023945,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.66902608,"data":"     \"chrF++\": 22.49,\n"}
+,{"stream_name":"stdout","time":928.669028235,"data":"     \"BLEU\": 3.18\n"}
+,{"stream_name":"stdout","time":928.669030377,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.669032463,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.669034557,"data":"   \"zeroshot\": {\n"}
+,{"stream_name":"stdout","time":928.669036754,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.66903889,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.669043265,"data":"     \"chrF++\": 20.69,\n"}
+,{"stream_name":"stdout","time":928.669045582,"data":"     \"BLEU\": 3.03\n"}
+,{"stream_name":"stdout","time":928.669047792,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669049887,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.669052042,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.66905418,"data":"     \"chrF++\": 22.5,\n"}
+,{"stream_name":"stdout","time":928.669056359,"data":"     \"BLEU\": 4.36\n"}
+,{"stream_name":"stdout","time":928.669058639,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669060728,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.669062863,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.66906501,"data":"     \"chrF++\": 19.58,\n"}
+,{"stream_name":"stdout","time":928.669067175,"data":"     \"BLEU\": 1.94\n"}
+,{"stream_name":"stdout","time":928.669069336,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669071436,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.669073585,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.669075736,"data":"     \"chrF++\": 18.83,\n"}
+,{"stream_name":"stdout","time":928.669077901,"data":"     \"BLEU\": 2.58\n"}
+,{"stream_name":"stdout","time":928.669080054,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.669082154,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.669084254,"data":"   \"base\": {\n"}
+,{"stream_name":"stdout","time":928.669086448,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.669090058,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.669092271,"data":"     \"chrF++\": 49.26,\n"}
+,{"stream_name":"stdout","time":928.669100065,"data":"     \"BLEU\": 26.68\n"}
+,{"stream_name":"stdout","time":928.669102257,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669104348,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.669106475,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.669108599,"data":"     \"chrF++\": 48.9,\n"}
+,{"stream_name":"stdout","time":928.669110846,"data":"     \"BLEU\": 26.97\n"}
+,{"stream_name":"stdout","time":928.66911299,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.6691151,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.669117239,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.669119368,"data":"     \"chrF++\": 48.83,\n"}
+,{"stream_name":"stdout","time":928.669121516,"data":"     \"BLEU\": 25.71\n"}
+,{"stream_name":"stdout","time":928.669123662,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669125747,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.669127905,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.669130035,"data":"     \"chrF++\": 51.39,\n"}
+,{"stream_name":"stdout","time":928.669132184,"data":"     \"BLEU\": 28.23\n"}
+,{"stream_name":"stdout","time":928.669134337,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.66913643,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.669138526,"data":"   \"semua\": {\n"}
+,{"stream_name":"stdout","time":928.669140673,"data":"    \"all\": {\n"}
+,{"stream_name":"stdout","time":928.669142816,"data":"     \"n\": 176,\n"}
+,{"stream_name":"stdout","time":928.669144961,"data":"     \"chrF++\": 52.78,\n"}
+,{"stream_name":"stdout","time":928.669147123,"data":"     \"BLEU\": 30.64\n"}
+,{"stream_name":"stdout","time":928.66914928,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669151421,"data":"    \"ngoko\": {\n"}
+,{"stream_name":"stdout","time":928.669155901,"data":"     \"n\": 75,\n"}
+,{"stream_name":"stdout","time":928.669160143,"data":"     \"chrF++\": 52.37,\n"}
+,{"stream_name":"stdout","time":928.66916238,"data":"     \"BLEU\": 29.22\n"}
+,{"stream_name":"stdout","time":928.669164611,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669166723,"data":"    \"krama\": {\n"}
+,{"stream_name":"stdout","time":928.669169109,"data":"     \"n\": 74,\n"}
+,{"stream_name":"stdout","time":928.669171305,"data":"     \"chrF++\": 53.65,\n"}
+,{"stream_name":"stdout","time":928.669173565,"data":"     \"BLEU\": 32.4\n"}
+,{"stream_name":"stdout","time":928.669175735,"data":"    },\n"}
+,{"stream_name":"stdout","time":928.669177843,"data":"    \"krama_alus\": {\n"}
+,{"stream_name":"stdout","time":928.669180094,"data":"     \"n\": 27,\n"}
+,{"stream_name":"stdout","time":928.669182238,"data":"     \"chrF++\": 51.53,\n"}
+,{"stream_name":"stdout","time":928.669184394,"data":"     \"BLEU\": 29.57\n"}
+,{"stream_name":"stdout","time":928.66918656,"data":"    }\n"}
+,{"stream_name":"stdout","time":928.669188648,"data":"   }\n"}
+,{"stream_name":"stdout","time":928.669190751,"data":"  }\n"}
+,{"stream_name":"stdout","time":928.669192878,"data":" },\n"}
+,{"stream_name":"stdout","time":928.669194982,"data":" \"bootstrap\": {\n"}
+,{"stream_name":"stdout","time":928.66919718,"data":"  \"baru\": {\n"}
+,{"stream_name":"stdout","time":928.669199315,"data":"   \"semua_vs_base\": {\n"}
+,{"stream_name":"stdout","time":928.66920154,"data":"    \"selisih\": 3.37,\n"}
+,{"stream_name":"stdout","time":928.669203723,"data":"    \"ci90\": [\n"}
+,{"stream_name":"stdout","time":928.669205877,"data":"     1.32,\n"}
+,{"stream_name":"stdout","time":928.669208026,"data":"     5.49\n"}
+,{"stream_name":"stdout","time":928.669210155,"data":"    ],\n"}
+,{"stream_name":"stdout","time":928.669212261,"data":"    \"signifikan\": true\n"}
+,{"stream_name":"stdout","time":928.669214464,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.669216576,"data":"   \"semua_vs_zeroshot\": {\n"}
+,{"stream_name":"stdout","time":928.669218797,"data":"    \"selisih\": 32.21,\n"}
+,{"stream_name":"stdout","time":928.669220965,"data":"    \"ci90\": [\n"}
+,{"stream_name":"stdout","time":928.669223116,"data":"     28.78,\n"}
+,{"stream_name":"stdout","time":928.669225279,"data":"     35.46\n"}
+,{"stream_name":"stdout","time":928.669227396,"data":"    ],\n"}
+,{"stream_name":"stdout","time":928.669229507,"data":"    \"signifikan\": true\n"}
+,{"stream_name":"stdout","time":928.669231688,"data":"   }\n"}
+,{"stream_name":"stdout","time":928.66923379,"data":"  },\n"}
+,{"stream_name":"stdout","time":928.669235878,"data":"  \"lama\": {\n"}
+,{"stream_name":"stdout","time":928.669238051,"data":"   \"semua_vs_base\": {\n"}
+,{"stream_name":"stdout","time":928.669240348,"data":"    \"selisih\": 3.52,\n"}
+,{"stream_name":"stdout","time":928.669242519,"data":"    \"ci90\": [\n"}
+,{"stream_name":"stdout","time":928.669244664,"data":"     1.48,\n"}
+,{"stream_name":"stdout","time":928.669246763,"data":"     5.66\n"}
+,{"stream_name":"stdout","time":928.66924889,"data":"    ],\n"}
+,{"stream_name":"stdout","time":928.669251018,"data":"    \"signifikan\": true\n"}
+,{"stream_name":"stdout","time":928.669253181,"data":"   },\n"}
+,{"stream_name":"stdout","time":928.669255291,"data":"   \"semua_vs_zeroshot\": {\n"}
+,{"stream_name":"stdout","time":928.669257493,"data":"    \"selisih\": 32.09,\n"}
+,{"stream_name":"stdout","time":928.669259715,"data":"    \"ci90\": [\n"}
+,{"stream_name":"stdout","time":928.66926397,"data":"     28.64,\n"}
+,{"stream_name":"stdout","time":928.669266244,"data":"     35.27\n"}
+,{"stream_name":"stdout","time":928.669268386,"data":"    ],\n"}
+,{"stream_name":"stdout","time":928.669270545,"data":"    \"signifikan\": true\n"}
+,{"stream_name":"stdout","time":928.669272716,"data":"   }\n"}
+,{"stream_name":"stdout","time":928.669274823,"data":"  }\n"}
+,{"stream_name":"stdout","time":928.669276948,"data":" }\n"}
+,{"stream_name":"stdout","time":928.669279078,"data":"}\n"}
+,{"stream_name":"stdout","time":928.669281214,"data":"[   894s] SELESAI\n"}
+,{"stream_name":"stderr","time":934.118497127,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":934.118524583,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":934.246344466,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":934.246368368,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":934.971528341,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":935.072335483,"data":"[NbConvertApp] Writing 204911 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":937.574778998,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":938.111195455,"data":"[NbConvertApp] Writing 478876 bytes to __results__.html\n"}
+]

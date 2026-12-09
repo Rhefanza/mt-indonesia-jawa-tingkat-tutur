@@ -1,0 +1,22 @@
+{
+ "id": "mdevian/unggah-ungguh-reverse-jv-id-test",
+ "title": "Unggah-Ungguh Reverse Jv Id Test",
+ "code_file": "reverse_jv_id_test.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "keywords": [],
+ "dataset_sources": [
+  "mdevian/unggah-ungguh-id-jv-split",
+  "mdevian/unggah-ungguh-id-jv-split-v2"
+ ],
+ "kernel_sources": [
+  "mdevian/unggah-ungguh-reverse-jv-id-v1"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

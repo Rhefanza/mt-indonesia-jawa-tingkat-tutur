@@ -188,6 +188,11 @@ Detail di `demo/README.md` (bagian "Menjalankan demo di cloud"). Ringkas: push k
   Epoch terbaik base 10, semua 7. Interval kepercayaan belum dihitung; langkah ikut naik (1.320 → 3.375); makna masih sering salah (baca 25 sampel), belum layak demo.
   Varian 10 epoch (permintaan pengguna): `kaggle/reverse_jv_id_ep10/`, kernel `mdevian/unggah-ungguh-reverse-jv-id-ep10`, SELESAI. chrF++ / BLEU: base 52,44 / 32,66,
   semua 55,31 / 33,34 (KA 57,72 / 33,90). Tidak lebih baik dari 15 epoch `semua` (55,72 / 35,07); selisih kecil, 1 seed, valid saja.
+  **Test set (2026-12-09, permintaan user untuk laporan):** `kaggle/reverse_jv_id_test/` (kernel `mdevian/unggah-ungguh-reverse-jv-id-test`), model v1 15 epoch,
+  beam 5. Gerbang reproduksi valid lolos (base 51,82 vs 51,85; semua 55,72). Test referensi baru (split-v2), chrF++ / BLEU: salin input 23,00 / 1,78,
+  M2M100 zero-shot 20,71 / 3,03, base 49,55 / 27,11, **semua (demo) 52,92 / 31,11** (Ngoko 52,44 · Krama 53,74 · Krama Alus 51,98).
+  semua − base +3,37 (bootstrap group CI90 1,32–5,49), semua − zero-shot +32,21. Referensi lama hampir sama (semua 52,78). 1 seed; makna masih sering
+  salah (baca 10 sampel: mis. "memperbaiki jembatan" → "berbedak"); `semua` dilatih dengan NgokoKrama (tanpa lisensi), sebutkan di laporan.
 - **20 epoch lengan `semua` (2026-11-26, permintaan pengguna, tanpa uji lokal, SELESAI):** `kaggle/data_eksternal_ep20/`
   (Indonesia → Jawa, pembanding semua 15 epoch 64,95) dan `kaggle/reverse_jv_id_ep20/` (Jawa → Indonesia, pembanding 55,72 / 35,07). Valid saja, 1 seed.
   **Hasil: 20 epoch tidak lebih baik dari 15 epoch** (bootstrap grup CI90, `scripts/banding_epoch.py`). Indonesia → Jawa 64,92 vs 64,95 (−0,03; −0,86 s.d. 0,81),
