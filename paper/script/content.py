@@ -408,7 +408,7 @@ BODY = [
          f"turun ke {n(V['nllb600']['krama_alus'])}. Konverter Krama ke Krama Alus menaikkan chrF++ dan akurasi tingkat, "
          "tetapi sering *menebak* kata alus (misalnya *pundhut*) yang mengubah fakta. LLM 4B dengan prompt masih banyak menulis "
          "bahasa Indonesia atau kata Jawa yang tidak berhubungan. Model back-translation Jawa ke Indonesia yang dipakai untuk "
-         f"skor makna mencapai chrF++ {n(VL['reverse']['ep15'])} di validation set (20 epoch: {n(VL['reverse']['ep20'])}), cukup "
+         f"skor makna (5 epoch) mencapai chrF++ {n(VL['reverse']['skor_makna'])} di validation set, cukup "
          "untuk lolos uji fakta sederhana tetapi tidak cukup untuk memperbaiki pilihan kandidat."),
 ("table", "neg", "Upaya yang tidak lolos gerbang (detail per varian di Lampiran A)",
  ["Varian", "Gerbang yang ditetapkan", "Hasil"],

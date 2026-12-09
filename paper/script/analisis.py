@@ -161,6 +161,9 @@ def valid_lain(K):
         llm[nm] = {"model": mf["model"].split("/")[-1] if "Qwen" in mf["model"] else "gemma-3-4b-it",
                    **{mode: {lv: mf["chrF++"][mode][lv]["chrF++"] for lv in LV} for mode in ["zero", "few3"]}}
     rev = {"ep15": e20["jv_id/all"]["ep15"], "ep20": e20["jv_id/all"]["ep20"], "ci_ep20": e20["jv_id/all"]["interval_90"]}
+    # Model reverse yang dipakai sebagai skor makna di pool_makna_v1 (5 epoch), diukur ulang oleh reverse_jv_id/ukur_valid.py.
+    # Berbeda dari ep15/ep20 di atas (model reverse-jv-id-v1 untuk demo).
+    rev["skor_makna"] = json.load(open(os.path.join(K, "reverse_jv_id/metrics.json"), encoding="utf-8"))["fine_tuned"]["all"]["chrF++"]
     return {"kontras": kontras, "base": base, "llm": llm, "reverse": rev}
 
 
