@@ -1,9 +1,4 @@
-"""python build.py  ->  ../output/Paper_MT_Jawa_Tingkat_Tutur.docx dan .pdf
-
-Urutan: (opsional) collect.py -> figures.py -> checks.py -> isi template DOCX -> PDF lewat Word (docx2pdf)
--> render tiap halaman PDF ke PNG (tmp_render/) untuk dicek.
-Flag: --collect (hitung ulang results.json dari kaggle/*/output; lambat karena bootstrap), --no-pdf.
-"""
+"""python build.py -> ../output/Paper_MT_Jawa_Tingkat_Tutur.docx dan .pdf"""
 import copy, os, re, sys, subprocess
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -28,7 +23,7 @@ TEXT_W = Cm(16.5)
 
 
 # ---------------------------------------------------------------- inline markup
-NUM = {}  # {"fig:eda": 3, "tab:cmp": 2}, diisi sebelum build dari urutan BODY
+NUM = {}  # {"fig:eda": 3, "tab:cmp": 2}
 WIDTH = {"flow": 12.0, "trade": 13.0, "fish": 15.5, "audit": 15.0, "eda": 11.0, "lc": 15.5,
          "kurva": 15.5, "typo": 12.5, "forest": 16.0, "konfusi": 16.0, "oov": 15.5}
 
@@ -41,7 +36,7 @@ def number_blocks(body):
 
 
 def render_inline(text, used):
-    """[@a; @b] -> (A, 2016; B, 2017);  @{a} -> A et al. (2016); *x* italic; **x** bold; [[fig:k]]/[[tab:k]] -> Gambar/Tabel n"""
+    """[@a; @b] ->; @{a} -> A et al.; *x* italic; **x** bold; [[fig:k]]/[[tab:k]] -> Gambar/Tabel n"""
     text = re.sub(r"\[\[(fig|tab):(\w+)\]\]", lambda m: ("Gambar " if m.group(1) == "fig" else "Tabel ") + str(NUM[f"{m.group(1)}:{m.group(2)}"]), text)
     def par(m):
         keys = [k.strip().lstrip("@") for k in m.group(1).split(";")]
@@ -176,8 +171,7 @@ class Builder:
         self.caption(f"Gambar {self.fig_n}.", text)
 
     def table(self, key, title, header, rows, widths=None, notes=None, font=8.5, bold_rows=()):
-        """Tabel gaya IEEE: tanpa garis vertikal, hanya garis atas, bawah header, dan bawah tabel; selebar teks;
-        kolom teks rata kiri-kanan (justify), kolom angka rata tengah."""
+        """Tabel gaya IEEE: tanpa garis vertikal, hanya garis atas, bawah header, dan bawah tabel"""
         self.tab_n += 1; assert NUM["tab:" + key] == self.tab_n
         def is_text(j):
             vals = [str(r[j]) for r in rows]
@@ -210,7 +204,7 @@ class Builder:
         for row in t.rows:  # header ikut berulang dan baris tidak terpotong halaman
             trPr = row._tr.get_or_add_trPr(); cs = OxmlElement("w:cantSplit"); trPr.append(cs)
         th = OxmlElement("w:tblHeader"); t.rows[0]._tr.get_or_add_trPr().append(th)
-        if len(rows) <= 25:  # tabel pendek tidak boleh terbelah halaman (keep_with_next di semua baris kecuali terakhir)
+        if len(rows) <= 25:  # tabel pendek tidak boleh terbelah halaman
             for row in t.rows[:-1]:
                 for cell in row.cells:
                     for p in cell.paragraphs: p.paragraph_format.keep_with_next = True

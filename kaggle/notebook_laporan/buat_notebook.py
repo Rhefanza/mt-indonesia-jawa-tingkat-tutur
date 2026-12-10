@@ -1,7 +1,5 @@
 """Bangkitkan notebook_laporan.ipynb (notebook yang dikumpulkan ke dosen).
 
-Aturan isi: tanpa singkatan buatan sendiri (tulis "Krama Alus", bukan "KA"; "interval kepercayaan 90%", bukan "CI90"),
-istilah teknis Inggris tidak diterjemahkan, semua angka dihitung ulang dari bahan mentah di dataset Kaggle.
 Jalankan:  python kaggle/notebook_laporan/buat_notebook.py
 """
 import json, os, sys

@@ -1,16 +1,8 @@
 """Seleksi varian pool-makna-v1 di valid (CPU), lalu kunci pilihan dan buat kernel run B (test).
 
-Aturan dipatok di diskusi `2026-11-22-kualitas-terjemahan-tingkat-tutur.md` sebelum run A:
-- baseline = beam8, λ=2 (resep demo v2); varian = pool gabungan beam8+beam16, λ=2, μ ∈ {0, 0.5, 1}
-- promosi: batas bawah CI 90% (2.000 paired bootstrap per `group`) selisih corpus chrF++ Krama Alus > 0,
-  kehilangan ≤1 keputusan benar Krama Alus (juri valid), turun ≤1 poin chrF++ di Ngoko dan Krama
-- μ > 0 hanya bila uji fakta reverse ≥16/20 DAN gerbang cakupan (≥3 baris pulih fakta inti di audit) lolos,
-  dan harus mengungguli μ=0 pada pool yang sama
-- pilih chrF++ Krama Alus valid tertinggi; seri → μ terkecil; tidak ada yang lolos → baseline
-
 Pemakaian:
-  python scripts/pilih_pool_makna.py seleksi      # pertama: tulis lembar audit cakupan; kedua (audit terisi): kunci pilihan
-  python scripts/pilih_pool_makna.py audit-buta   # setelah run B: lembar audit buta 15 grup test
+python scripts/pilih_pool_makna.py seleksi
+python scripts/pilih_pool_makna.py audit-buta
 """
 import argparse, hashlib, json, random, shutil, sys, time
 from pathlib import Path

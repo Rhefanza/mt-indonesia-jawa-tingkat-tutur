@@ -1,4 +1,4 @@
-"""Membuat ablation_cendol_v2.ipynb dari kode final_cendol_v2 (yang diubah hanya komponen metode). Jalankan dari root repo."""
+"""Membuat ablation_cendol_v2.ipynb dari kode final_cendol_v2 (yang diubah hanya komponen metode)."""
 import json
 S = json.load(open("kaggle/final_cendol_v2/final_cendol_v2.ipynb", encoding="utf-8"))
 code = "".join(S["cells"][1]["source"])
@@ -13,7 +13,7 @@ def potong(awal, akhir, isi):
     i, j = code.index(awal), code.index(akhir); assert i < j
     code = code[:i] + isi + code[j:]
 
-# 1) varian: komponen ditambah satu per satu; lr, label smoothing, epoch, seed, batch sama dengan model final
+# 1) varian: komponen ditambah satu per satu
 potong('VARIANTS = {"ref"', 'MEM = {"micro"', '''VARIANTS = {"T1_zeroshot": dict(_c, ls=0.1, os=1, prompt=P_OLD, tag=False, init=False, mt=False, zero=True),
             "T2_tanpa_tag": dict(_c, ls=0.1, os=1, prompt=P_OLD, tag=False, init=False, mt=False),
             "T3_level_tag": dict(_c, ls=0.1, os=1, prompt=P_LV, tag=True, init=False, mt=False),

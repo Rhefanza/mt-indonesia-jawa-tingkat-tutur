@@ -1,13 +1,4 @@
-"""Evaluasi test set model Jawa -> Indonesia (output kernel unggah-ungguh-reverse-jv-id-v1).
-
-Sistem: salin input, M2M100-418M zero-shot, base (Unggah-Ungguh saja), semua (Unggah-Ungguh + data eksternal,
-dipakai di demo). Beam 5, sama seperti validasi di kernel v1.
-Gerbang: chrF++ valid (data lama) model base dan semua harus sama dengan manifest v1 (selisih <= 0,3; weights tersimpan fp16);
-jika gagal, test tidak dihitung.
-Test dihitung pada dua versi referensi: "baru" (dataset split-v2, sesudah perbaikan typo, dipakai di laporan)
-dan "lama" (dataset split, sama dengan data training model).
-Bootstrap berpasangan per group (1.000 resample, CI90) untuk selisih chrF++ antarsistem.
-"""
+"""Evaluasi test set model Jawa -> Indonesia (output kernel unggah-ungguh-reverse-jv-id-v1)."""
 import glob, json, os, sys, time, hashlib, subprocess
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "sacrebleu", "sentencepiece"], check=False)
 import numpy as np, pandas as pd, torch, sacrebleu, transformers

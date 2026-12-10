@@ -1,5 +1,4 @@
-"""Uji murah: perkiraan porsi kalimat Ngoko/Krama/Krama Alus di Wikipedia Jawa (bahan back-translation).
-Juri tetap (DistilBERT, dilatih pada kalimat pendek Unggah-Ungguh) -> perkiraan kasar, beda domain. Jalankan dari root repo."""
+"""Uji murah: perkiraan porsi kalimat Ngoko/Krama/Krama Alus di Wikipedia Jawa."""
 import re, json, random, sys
 import numpy as np, pandas as pd
 from huggingface_hub import hf_hub_download

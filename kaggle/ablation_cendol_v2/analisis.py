@@ -1,5 +1,4 @@
-"""Uji bertahap komponen pada Cendol (test, fixed judge) + bootstrap grup selisih antar tahap (1.000x, seed 0).
-Tahap 5 dan 6 = model final (final_cendol_v2). Jalankan dari root repo: py -3.12 kaggle/ablation_cendol_v2/analisis.py"""
+"""Uji bertahap komponen pada Cendol + bootstrap grup selisih antar tahap."""
 import json, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")

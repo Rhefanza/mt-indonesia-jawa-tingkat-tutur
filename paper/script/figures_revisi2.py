@@ -1,10 +1,5 @@
 """Gambar pengganti untuk Laporan UAS NLP (Revisi 2) di Google Docs.
 
-Istilah internal ("resep v2", "juri", "pemenang", "kernel") diganti istilah yang dipakai di teks laporan
-(metode usulan, fixed judge, judge per run). Angka Gambar 7 diambil dari Tabel 5 dan Tabel 8 laporan Revisi 2,
-bukan dari data/results.json (yang masih memuat model sebelum perbaikan tahap 2).
-
-Output: paper/output/gambar_revisi2/*.png
 Jalankan: py -3.12 paper/script/figures_revisi2.py
 """
 import os
@@ -15,7 +10,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import FancyBboxPatch, Rectangle
 
-import figures as F  # gaya (rcParams), warna, dan results.json yang sama dengan gambar lain
+import figures as F  # gaya, warna, dan results.json yang sama dengan gambar lain
 
 C, R, LVN = F.C, F.R, F.LVN
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "gambar_revisi2")
@@ -33,10 +28,7 @@ def koma(x, d=2):
     return f"{x:.{d}f}".replace(".", ",")
 
 
-# ---------------------------------------------------------------- Gambar 7: trade-off chrF++ vs akurasi Krama Alus
-# (nomor baris, chrF++ test, akurasi Krama Alus, kelompok). Baris 1-3 tidak punya akurasi tingkat,
-# baris 16 (lexicon post-editing) identik dengan baris 11 dan baris 21 (beam 8) hampir identik dengan baris 20,
-# sehingga keduanya tidak digambar terpisah. Baris 23-27 (Cendol) dari kaggle/final_cendol_v2/output/tabel5_vs_cendol.json.
+# ---------------------------------------------------------------- Gambar 7
 import json as _json
 _CJ = {r["no"]: r for r in _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "kaggle",
        "final_cendol_v2", "output", "tabel5_vs_cendol.json"), encoding="utf-8"))}
@@ -118,7 +110,7 @@ def gambar11():
 
 # ---------------------------------------------------------------- Gambar 12: confusion matrix fixed judge
 def gambar12():
-    cm = R["analisis"]["cm"]  # angka sama dengan gambar lama; output = model data tahap 1 (sesuai caption dan teks)
+    cm = R["analisis"]["cm"]  # angka sama dengan gambar lama; output = model data tahap 1
     pan = [("referensi", "(a) Fixed judge pada reference test"), ("beam4", "(b) Model tahap 1, beam 4"),
            ("rerank", "(c) Model tahap 1, reranking")]
     fig, axs = plt.subplots(1, 3, figsize=(7.4, 2.7), constrained_layout=True)

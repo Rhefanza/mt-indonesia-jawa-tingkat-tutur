@@ -1,14 +1,4 @@
-"""SATU-SATUNYA sumber isi paper. Angka diambil dari data/results.json lewat helper di bawah (jangan ketik angka
-hasil secara manual kecuali yang bersumber dari README eksperimen dan disebut path-nya di komentar).
-
-Markup: [@a; @b] = sitasi dalam kurung, @{a} = sitasi naratif, *miring*, **tebal**.
-Blok BODY: ("h1", teks) ("h2", teks) ("para", teks) ("bullets", [..]) ("figure", file, caption)
-("table", judul, header, rows, widths, notes) ("refs",)
-Blok sesudah ("refs",) adalah lampiran; jangan menaruh sitasi di sana (daftar pustaka sudah dicetak).
-
-Revisi 2026-12-04: model final = kaggle/final_3lv_v2_typo_base (data terkoreksi). Keputusan dari diskusi
-D:/claude/diskusi bro 1 dan bro 2/2026-12-04-revisi-paper-visual-dan-model-final.md (Ringkasan Akhir).
-"""
+"""SATU-SATUNYA sumber isi paper."""
 import csv, json, os
 
 HERE = os.path.dirname(__file__)
@@ -179,7 +169,7 @@ LOK = {"tab:cmp": "Tabel Comparison Method", "tab:hist": "Tabel historis", "tab:
        "fig:forest": "Gambar forest plot", "para:reverse": "paragraf back-translation", "dikecualikan": "dikecualikan"}
 INV_ROWS = [[r["folder"].replace("_", "_\u200b"), r["metode"], r["split"], LOK[r["dimuat_di"]], r["alasan"] or "-"] for r in INV]
 
-# cek klaim paragraf "Model final tidak unggul di setiap sumbu": teks menyebut varian ini secara eksplisit
+# cek klaim paragraf "Model final tidak unggul di setiap sumbu"
 _LEBIH_TINGGI = sorted(r for r in ORDER if r != "demo" and "boot_vs_demo" in T[r] and ci_raw(r)[0] > 0)
 assert _LEBIH_TINGGI == sorted(["v2_nllb", "st", "v2_beam"]), _LEBIH_TINGGI
 for _r_ in _LEBIH_TINGGI:

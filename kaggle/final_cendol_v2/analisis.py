@@ -1,6 +1,7 @@
-"""Cendol final (B_os5_ls, data terbaru) vs M2M100 model final, juri tetap + bootstrap grup (1.000x, seed 0).
-Valid: prediksi pada tingkat referensi (juri menilai output = tingkat yang diminta). Test: chrF++ 176 kalimat + set kontrol.
-Jalankan dari root repo: py -3.12 kaggle/final_cendol_v2/analisis.py"""
+"""Cendol final vs M2M100 model final, juri tetap + bootstrap grup.
+
+Jalankan dari root repo: py -3.12 kaggle/final_cendol_v2/analisis.py
+"""
 import json, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")

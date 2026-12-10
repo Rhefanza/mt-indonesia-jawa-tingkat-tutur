@@ -1,5 +1,7 @@
 """Nilai output kernel beam8_kontrol dengan juri tetap (ensemble 3 seed) dan bootstrap per grup.
-Jalankan dari root repo: py -3.12 kaggle/beam8_kontrol/analisis.py"""
+
+Jalankan dari root repo: py -3.12 kaggle/beam8_kontrol/analisis.py
+"""
 import json, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")

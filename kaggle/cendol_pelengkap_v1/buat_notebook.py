@@ -1,4 +1,4 @@
-"""Membuat cendol_pelengkap_v1.ipynb dari kode final_cendol_v2: (A) Cendol Jawa -> Indonesia, (B) learning curve Cendol (valid saja). Jalankan dari root repo."""
+"""Membuat cendol_pelengkap_v1.ipynb dari kode final_cendol_v2"""
 import json
 S = json.load(open("kaggle/final_cendol_v2/final_cendol_v2.ipynb", encoding="utf-8"))
 code = "".join(S["cells"][1]["source"])

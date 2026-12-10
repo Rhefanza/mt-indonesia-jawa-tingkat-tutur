@@ -1,5 +1,4 @@
-"""Analisis laporan untuk model final Cendol: kurva training, pemilihan lambda, OOV, kata Krama Inggil, contoh kesalahan.
-Metode sama dengan paper/script/analisis.py (yang menghitung M2M100). Jalankan dari root: py -3.12 kaggle/final_cendol_v2/analisis_laporan.py"""
+"""Analisis laporan untuk model final Cendol"""
 import ast, json, re, sys
 import numpy as np, pandas as pd
 from sacrebleu.metrics import CHRF

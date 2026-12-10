@@ -1,8 +1,5 @@
-"""Gambar perbandingan model dasar yang dicoba: chrF++ test (176 kalimat) zero-shot dan sesudah metode tag dan rerank.
+"""Gambar perbandingan model dasar yang dicoba
 
-Sumber angka: Tabel 5 laporan (baris 2, 3, 13, 22, 27).
-Catatan untuk caption (sengaja tidak ditulis di gambar): NLLB-200-600M dilatih pada data sebelum perbaikan typo, dan
-zero-shot Cendol tidak diukur pada test.
 Jalankan: py -3.12 paper/script/figure_perbandingan_model.py
 """
 import os

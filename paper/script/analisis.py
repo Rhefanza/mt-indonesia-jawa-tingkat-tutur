@@ -1,15 +1,4 @@
-"""Analisis tambahan untuk revisi 2026-12-04 (keputusan diskusi
-D:/claude/diskusi bro 1 dan bro 2/2026-12-04-revisi-paper-visual-dan-model-final.md, Ringkasan Akhir).
-
-Dipanggil oleh collect.py -> results["analisis"]. Semua angka dihitung dari berkas mentah kaggle/*/output:
-- kurva    : chrF++ valid per epoch dan skor komposit dari log kernel (G1)
-- konfusi  : confusion matrix juri tetap pada referensi uji dan output kontrol model final (G3)
-- prf      : precision/recall/F1 per tingkat juri tetap dan reranker pada referensi uji (tabel Comparison Method)
-- typo     : model lama vs baru pada referensi uji terkoreksi + jumlah output berbentuk typo lama (G4)
-- oov      : chrF++ kalimat vs proporsi token referensi di luar kosakata latih, regresi terkendali (G5)
-- contoh   : contoh kesalahan dengan aturan pilih tetap (tabel contoh)
-- valid_*  : kontras valid data eksternal / 20 epoch (G2), pagar LLM, reverse Jawa ke Indonesia
-"""
+"""Analisis tambahan untuk revisi 2026-12-04."""
 import ast, json, os, re, subprocess
 import numpy as np, pandas as pd
 
@@ -134,7 +123,7 @@ def oov(TEST, TRAIN, load_pred, B=10000):
     bs = [coef(np.concatenate([idx[x] for x in rng.choice(ug, len(ug))])) for _ in range(B)]
     reg = {"coef_per_10pp": float(coef(np.arange(len(d)))), "ci90": [float(np.percentile(bs, 5)), float(np.percentile(bs, 95))],
            "B": B, "n_grup": int(len(ug))}
-    # contoh: aturan pilih tetap (diskusi [4]): chrF++ menaik, seri dipecah index, satu per tingkat + satu dari bin tertinggi
+    # contoh: aturan pilih tetap
     o = d.sort_values(["chrf", "index"]); pick = []
     for lv in LV: pick.append(int(o[o.level == lv].iloc[0]["index"]))
     pick.append(int(o[(o.bin == labs[-1]) & ~o["index"].isin(pick)].iloc[0]["index"]))
@@ -161,8 +150,7 @@ def valid_lain(K):
         llm[nm] = {"model": mf["model"].split("/")[-1] if "Qwen" in mf["model"] else "gemma-3-4b-it",
                    **{mode: {lv: mf["chrF++"][mode][lv]["chrF++"] for lv in LV} for mode in ["zero", "few3"]}}
     rev = {"ep15": e20["jv_id/all"]["ep15"], "ep20": e20["jv_id/all"]["ep20"], "ci_ep20": e20["jv_id/all"]["interval_90"]}
-    # Model reverse yang dipakai sebagai skor makna di pool_makna_v1 (5 epoch), diukur ulang oleh reverse_jv_id/ukur_valid.py.
-    # Berbeda dari ep15/ep20 di atas (model reverse-jv-id-v1 untuk demo).
+    # Model reverse yang dipakai sebagai skor makna di pool_makna_v1
     rev["skor_makna"] = json.load(open(os.path.join(K, "reverse_jv_id/metrics.json"), encoding="utf-8"))["fine_tuned"]["all"]["chrF++"]
     return {"kontras": kontras, "base": base, "llm": llm, "reverse": rev}
 

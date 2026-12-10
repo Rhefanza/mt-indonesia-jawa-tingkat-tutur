@@ -1,6 +1,4 @@
-"""Perbandingan arsitektur pada referensi test terbaru (data/unggah_ungguh/split/test.csv) dengan juri tetap,
-cara sama seperti Tabel 5 laporan (paper/script/collect.py): chrF++ per kalimat test, ketepatan tingkat pada set kontrol,
-bootstrap grup 1.000x seed 0 terhadap model final. Jalankan dari root repo."""
+"""Perbandingan arsitektur pada referensi test terbaru dengan juri tetap"""
 import json, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")
