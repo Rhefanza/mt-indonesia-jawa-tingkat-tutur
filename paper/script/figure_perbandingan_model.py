@@ -1,8 +1,8 @@
 """Gambar perbandingan model dasar yang dicoba: chrF++ test (176 kalimat) zero-shot dan sesudah metode tag dan rerank.
 
-Sumber angka: Tabel 5 laporan (baris 2, 3, 13, 22, 27).
-Catatan untuk caption (sengaja tidak ditulis di gambar): NLLB-200-600M dilatih pada data sebelum perbaikan typo, dan
-zero-shot Cendol tidak diukur pada test.
+Sumber angka: Tabel 4 dan 5 laporan.
+Catatan untuk caption (sengaja tidak ditulis di gambar): NLLB-200-600M dilatih pada data sebelum perbaikan typo.
+Zero-shot Cendol dari kaggle/ablation_cendol_v2 (Tabel 4).
 Jalankan: py -3.12 paper/script/figure_perbandingan_model.py
 """
 import os
@@ -19,7 +19,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.spines.
 
 # (nama, chrF++ zero-shot atau None, chrF++ metode tag dan rerank)
 KUAL = [
-    ("Cendol mT5-base\n(model final)", None, 62.59),
+    ("Cendol mT5-base\n(model final)", 34.68, 62.59),
     ("NLLB-200-600M", 27.67, 60.25),
     ("M2M100-418M", 19.26, 58.62),
 ]
@@ -47,7 +47,7 @@ def main():
                         Patch(color=FT, label="Metode tag dan rerank"),
                         Patch(color=FINAL, label="Metode tag dan rerank (model final)")],
                loc="outside lower center", fontsize=8, frameon=False, ncol=3)
-    p = os.path.normpath(os.path.join(OUT, "gambar_perbandingan_model.png"))
+    p = os.path.normpath(os.path.join(OUT, "gambar07_perbandingan_model.png"))
     fig.savefig(p, bbox_inches="tight", facecolor="white", dpi=220)
     print(p)
 

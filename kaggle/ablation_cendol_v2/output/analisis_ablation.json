@@ -1,0 +1,193 @@
+{
+ "tahap": {
+  "1 zero-shot": {
+   "chrF++": 34.68,
+   "BLEU": 13.6,
+   "level_accuracy": 0.333,
+   "level_accuracy_ngoko": 0.907,
+   "level_accuracy_krama": 0.027,
+   "level_accuracy_krama_alus": 0.067,
+   "chrF++_ngoko": 49.46,
+   "chrF++_krama": 25.98,
+   "chrF++_krama_alus": 22.91,
+   "output_sama_di_tiga_tingkat": 1.0
+  },
+  "2 fine-tuning tanpa tag": {
+   "chrF++": 43.82,
+   "BLEU": 20.67,
+   "level_accuracy": 0.333,
+   "level_accuracy_ngoko": 0.52,
+   "level_accuracy_krama": 0.387,
+   "level_accuracy_krama_alus": 0.093,
+   "chrF++_ngoko": 45.93,
+   "chrF++_krama": 44.44,
+   "chrF++_krama_alus": 37.25,
+   "output_sama_di_tiga_tingkat": 1.0
+  },
+  "3 + level tag": {
+   "chrF++": 63.17,
+   "BLEU": 38.25,
+   "level_accuracy": 0.898,
+   "level_accuracy_ngoko": 1.0,
+   "level_accuracy_krama": 0.933,
+   "level_accuracy_krama_alus": 0.76,
+   "chrF++_ngoko": 60.64,
+   "chrF++_krama": 65.9,
+   "chrF++_krama_alus": 61.59,
+   "output_sama_di_tiga_tingkat": 0.0
+  },
+  "4 + tag initialization + oversampling": {
+   "chrF++": 62.66,
+   "BLEU": 37.97,
+   "level_accuracy": 0.893,
+   "level_accuracy_ngoko": 1.0,
+   "level_accuracy_krama": 0.947,
+   "level_accuracy_krama_alus": 0.733,
+   "chrF++_ngoko": 59.74,
+   "chrF++_krama": 64.77,
+   "chrF++_krama_alus": 63.58,
+   "output_sama_di_tiga_tingkat": 0.0
+  },
+  "5 + multi-task": {
+   "chrF++": 62.37,
+   "BLEU": 36.06,
+   "level_accuracy": 0.911,
+   "level_accuracy_ngoko": 1.0,
+   "level_accuracy_krama": 0.947,
+   "level_accuracy_krama_alus": 0.787,
+   "chrF++_ngoko": 59.54,
+   "chrF++_krama": 64.09,
+   "chrF++_krama_alus": 64.06,
+   "output_sama_di_tiga_tingkat": 0.0
+  },
+  "6 + reranking (final)": {
+   "chrF++": 62.59,
+   "BLEU": 36.21,
+   "level_accuracy": 0.938,
+   "level_accuracy_ngoko": 1.0,
+   "level_accuracy_krama": 0.96,
+   "level_accuracy_krama_alus": 0.853,
+   "chrF++_ngoko": 60.18,
+   "chrF++_krama": 64.62,
+   "chrF++_krama_alus": 62.53,
+   "output_sama_di_tiga_tingkat": 0.0
+  }
+ },
+ "selisih_ci90": {
+  "2 fine-tuning tanpa tag vs 1 zero-shot": {
+   "chrF++": [
+    9.14,
+    [
+     7.414,
+     10.987
+    ]
+   ],
+   "level_accuracy": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "level_accuracy_krama_alus": [
+    0.027,
+    [
+     -0.04,
+     0.093
+    ]
+   ]
+  },
+  "3 + level tag vs 2 fine-tuning tanpa tag": {
+   "chrF++": [
+    19.35,
+    [
+     17.263,
+     21.562
+    ]
+   ],
+   "level_accuracy": [
+    0.564,
+    [
+     0.533,
+     0.591
+    ]
+   ],
+   "level_accuracy_krama_alus": [
+    0.667,
+    [
+     0.573,
+     0.747
+    ]
+   ]
+  },
+  "4 + tag initialization + oversampling vs 3 + level tag": {
+   "chrF++": [
+    -0.51,
+    [
+     -1.539,
+     0.438
+    ]
+   ],
+   "level_accuracy": [
+    -0.004,
+    [
+     -0.027,
+     0.013
+    ]
+   ],
+   "level_accuracy_krama_alus": [
+    -0.027,
+    [
+     -0.08,
+     0.027
+    ]
+   ]
+  },
+  "5 + multi-task vs 4 + tag initialization + oversampling": {
+   "chrF++": [
+    -0.29,
+    [
+     -1.241,
+     0.684
+    ]
+   ],
+   "level_accuracy": [
+    0.018,
+    [
+     0.0,
+     0.036
+    ]
+   ],
+   "level_accuracy_krama_alus": [
+    0.053,
+    [
+     0.0,
+     0.107
+    ]
+   ]
+  },
+  "6 + reranking (final) vs 5 + multi-task": {
+   "chrF++": [
+    0.22,
+    [
+     -0.308,
+     0.711
+    ]
+   ],
+   "level_accuracy": [
+    0.027,
+    [
+     0.004,
+     0.053
+    ]
+   ],
+   "level_accuracy_krama_alus": [
+    0.067,
+    [
+     0.013,
+     0.133
+    ]
+   ]
+  }
+ }
+}

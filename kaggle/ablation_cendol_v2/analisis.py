@@ -25,7 +25,7 @@ for nm, (d, n) in TAHAP.items():
     H[nm] = p.hyp.fillna("").astype(str).values
     pr = np.mean([J.probs(j, c.output.astype(str).tolist()) for j in judges], 0).argmax(-1)
     B[nm] = (pr == c.requested.map(J.LID).values).astype(float); q = c.requested.values
-    o = c.output.values.reshape(-1, 3)
+    o = c.output.astype(object).to_numpy().reshape(-1, 3)
     out[nm] = {"chrF++": round(chrf(H[nm], R), 2), "BLEU": round(bleu(H[nm], R), 2), "level_accuracy": round(B[nm].mean(), 3),
                **{f"level_accuracy_{l}": round(B[nm][q == l].mean(), 3) for l in LV},
                **{f"chrF++_{l}": round(chrf(H[nm][T.level == l], R[T.level == l]), 2) for l in LV},

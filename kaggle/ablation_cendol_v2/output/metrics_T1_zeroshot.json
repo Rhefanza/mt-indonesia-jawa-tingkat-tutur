@@ -1,0 +1,127 @@
+{
+ "variant": "T1_zeroshot",
+ "flags": {
+  "model": "cendol",
+  "na": false,
+  "lr": 0.0003,
+  "amp": false,
+  "ls": 0.1,
+  "os": 1,
+  "prompt": "Terjemahkan dari bahasa Indonesia ke bahasa Jawa: ",
+  "tag": false,
+  "init": false,
+  "mt": false,
+  "zero": true
+ },
+ "n_pairs": [
+  1395,
+  0
+ ],
+ "history": [],
+ "best_epoch": 0,
+ "valid_decode": {
+  "beam4": {
+   "score": 48.89,
+   "chrF++": 36.38,
+   "ctrl": 0.4171,
+   "ctrl_lv": {
+    "ngoko": 0.9459,
+    "krama": 0.0405,
+    "krama_alus": 0.0
+   }
+  }
+ },
+ "best_decode": "beam4",
+ "test": {
+  "beam4": {
+   "test": {
+    "ngoko": {
+     "n": 75,
+     "BLEU": 24.1,
+     "chrF++": 49.46,
+     "chrF++_CI95": [
+      45.13,
+      54.05
+     ]
+    },
+    "krama": {
+     "n": 74,
+     "BLEU": 3.87,
+     "chrF++": 25.98,
+     "chrF++_CI95": [
+      23.95,
+      28.24
+     ]
+    },
+    "krama_alus": {
+     "n": 27,
+     "BLEU": 5.5,
+     "chrF++": 22.91,
+     "chrF++_CI95": [
+      19.59,
+      26.47
+     ]
+    },
+    "all": {
+     "n": 176,
+     "BLEU": 13.6,
+     "chrF++": 34.68,
+     "chrF++_CI95": [
+      31.98,
+      37.51
+     ]
+    }
+   },
+   "control": {
+    "level_accuracy": 0.3333,
+    "per_level_accuracy": {
+     "ngoko": 0.8933,
+     "krama": 0.0267,
+     "krama_alus": 0.08
+    },
+    "confusion_rows_requested_cols_predicted": [
+     [
+      67,
+      2,
+      6
+     ],
+     [
+      67,
+      2,
+      6
+     ],
+     [
+      67,
+      2,
+      6
+     ]
+    ],
+    "identical_rate": {
+     "krama=krama_alus": 1.0,
+     "ngoko=krama": 1.0
+    },
+    "markers_by_requested_level": {
+     "ngoko": {
+      "ngoko": 9,
+      "krama": 3,
+      "alus": 4
+     },
+     "krama": {
+      "ngoko": 9,
+      "krama": 3,
+      "alus": 4
+     },
+     "krama_alus": {
+      "ngoko": 9,
+      "krama": 3,
+      "alus": 4
+     }
+    }
+   }
+  }
+ },
+ "memori": {
+  "micro": 8,
+  "oom_split": 0
+ }
+}

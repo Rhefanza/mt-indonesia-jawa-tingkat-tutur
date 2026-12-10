@@ -1,0 +1,175 @@
+{
+ "arah": "jv->id",
+ "n_pairs": 1395,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 3.6115,
+   "valid_chrF++": 53.79
+  },
+  {
+   "epoch": 2,
+   "train_loss": 2.653,
+   "valid_chrF++": 56.84
+  },
+  {
+   "epoch": 3,
+   "train_loss": 2.2145,
+   "valid_chrF++": 56.81
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.996,
+   "valid_chrF++": 56.76
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.8873,
+   "valid_chrF++": 57.59
+  },
+  {
+   "epoch": 6,
+   "train_loss": 1.8286,
+   "valid_chrF++": 58.25
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.7894,
+   "valid_chrF++": 58.8
+  },
+  {
+   "epoch": 8,
+   "train_loss": 1.7686,
+   "valid_chrF++": 57.65
+  },
+  {
+   "epoch": 9,
+   "train_loss": 1.7528,
+   "valid_chrF++": 57.85
+  },
+  {
+   "epoch": 10,
+   "train_loss": 1.7415,
+   "valid_chrF++": 58.59
+  },
+  {
+   "epoch": 11,
+   "train_loss": 1.7336,
+   "valid_chrF++": 58.69
+  },
+  {
+   "epoch": 12,
+   "train_loss": 1.7245,
+   "valid_chrF++": 58.48
+  },
+  {
+   "epoch": 13,
+   "train_loss": 1.7217,
+   "valid_chrF++": 58.53
+  },
+  {
+   "epoch": 14,
+   "train_loss": 1.7162,
+   "valid_chrF++": 58.1
+  },
+  {
+   "epoch": 15,
+   "train_loss": 1.7154,
+   "valid_chrF++": 58.17
+  }
+ ],
+ "best_epoch": 7,
+ "beams": 5,
+ "valid": {
+  "zeroshot": {
+   "all": {
+    "n": 175,
+    "chrF++": 46.37,
+    "BLEU": 24.16
+   },
+   "ngoko": {
+    "n": 74,
+    "chrF++": 48.25,
+    "BLEU": 26.33
+   },
+   "krama": {
+    "n": 74,
+    "chrF++": 45.61,
+    "BLEU": 23.16
+   },
+   "krama_alus": {
+    "n": 27,
+    "chrF++": 43.34,
+    "BLEU": 20.26
+   }
+  },
+  "finetuned": {
+   "all": {
+    "n": 175,
+    "chrF++": 59.34,
+    "BLEU": 38.52
+   },
+   "ngoko": {
+    "n": 74,
+    "chrF++": 59.93,
+    "BLEU": 38.82
+   },
+   "krama": {
+    "n": 74,
+    "chrF++": 58.48,
+    "BLEU": 37.24
+   },
+   "krama_alus": {
+    "n": 27,
+    "chrF++": 60.08,
+    "BLEU": 41.04
+   }
+  }
+ },
+ "test": {
+  "zeroshot": {
+   "all": {
+    "n": 176,
+    "chrF++": 44.06,
+    "BLEU": 21.0
+   },
+   "ngoko": {
+    "n": 75,
+    "chrF++": 49.37,
+    "BLEU": 25.02
+   },
+   "krama": {
+    "n": 74,
+    "chrF++": 41.43,
+    "BLEU": 18.99
+   },
+   "krama_alus": {
+    "n": 27,
+    "chrF++": 36.32,
+    "BLEU": 14.56
+   }
+  },
+  "finetuned": {
+   "all": {
+    "n": 176,
+    "chrF++": 58.45,
+    "BLEU": 38.3
+   },
+   "ngoko": {
+    "n": 75,
+    "chrF++": 59.2,
+    "BLEU": 39.11
+   },
+   "krama": {
+    "n": 74,
+    "chrF++": 58.34,
+    "BLEU": 38.49
+   },
+   "krama_alus": {
+    "n": 27,
+    "chrF++": 56.64,
+    "BLEU": 35.4
+   }
+  }
+ }
+}

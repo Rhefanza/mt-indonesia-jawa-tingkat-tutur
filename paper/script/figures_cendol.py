@@ -52,15 +52,29 @@ def flowchart():
 
 
 def kurva():
-    c = A["kurva"]; m = M4["history"]; fig, axs = plt.subplots(1, 3, figsize=(7.6, 2.6), constrained_layout=True)
+    c = A["kurva"]; fig, axs = plt.subplots(1, 3, figsize=(7.6, 2.4), constrained_layout=True)
     for ax, key, t, yl in zip(axs, ["train_loss", "valid_chrF++", "score"], ["(a) Train loss", "(b) chrF++ validation", "(c) Selection score"],
                               ["train loss", "chrF++ (greedy decoding)", "selection score"]):
-        ax.plot([e["epoch"] for e in c], [e[key] for e in c], "-o", ms=2.6, lw=1.5, color=CENDOL, label="Cendol mT5-base (model final)")
-        ax.plot([e["epoch"] for e in m], [e[key] for e in m], "-", lw=1.1, color=M2M, label="M2M100-418M")
-        ax.axvline(A["metrics"]["best_epoch"], color=CENDOL, ls="--", lw=0.9); ax.axvline(M4["best_epoch"], color=M2M, ls="--", lw=0.9)
+        ax.plot([e["epoch"] for e in c], [e[key] for e in c], "-o", ms=2.8, lw=1.5, color=CENDOL)
+        ax.axvline(A["metrics"]["best_epoch"], color=INK, ls="--", lw=0.9)
         ax.set_title(t); ax.set_xlabel("epoch"); ax.set_ylabel(yl); ax.set_xticks(range(1, 16, 2))
-    h, l = axs[0].get_legend_handles_labels(); fig.legend(h, l, loc="outside lower center", ncol=2, frameon=False, fontsize=7.5)
-    return save(fig, "gambar09_kurva.png")
+    return save(fig, "gambar08_kurva_cendol.png")
+
+
+def learning_curve():
+    """Learning curve Cendol (kaggle/cendol_pelengkap_v1): dua subset per ukuran, titik 100 persen = model final."""
+    lc = J(os.path.join(ROOT, "kaggle", "cendol_pelengkap_v1", "output", "analisis.json"))["lc"]
+    N = [349, 698, 1050, 1395]; K = [["f025_s0", "f025_s1"], ["f050_s0", "f050_s1"], ["f075_s0", "f075_s1"], ["f100"]]
+    fig, axs = plt.subplots(1, 2, figsize=(7.4, 2.9), constrained_layout=True)
+    for ax, m, t, yl in zip(axs, ["chrF++", "level_accuracy"], ["(a) chrF++ validation", "(b) Level accuracy validation"], ["chrF++ (reranking)", "level accuracy (fixed judge)"]):
+        for l, n in zip([None] + LV, ["Semua tingkat"] + LN):
+            k = m if l is None else f"{m}_{l}"; col = INK if l is None else C[l]
+            ax.plot(N, [np.mean([lc[r][k] for r in g]) for g in K], "-o", ms=3.5, lw=1.9 if l is None else 1.2, color=col, label=n)
+            for x, g in zip(N, K): ax.scatter([x] * len(g), [lc[r][k] for r in g], s=8, color=col, alpha=0.45)
+        ax.set_xticks(N, ["25%", "50%", "75%", "100%"]); ax.set_xlabel("data train yang dipakai"); ax.set_ylabel(yl); ax.set_title(t)
+    axs[1].set_ylim(0.6, 1.02); axs[1].yaxis.set_major_formatter(lambda v, _: ko(v)); h, l = axs[0].get_legend_handles_labels()
+    fig.legend(h, l, loc="outside lower center", ncol=4, frameon=False, fontsize=7.5)
+    return save(fig, "gambar09_learning_curve_cendol.png")
 
 
 def typo():
@@ -125,4 +139,4 @@ def oov():
 
 if __name__ == "__main__":
     import sys
-    for n in sys.argv[1:] or ["flowchart", "kurva", "typo", "konfusi", "human", "oov"]: print(globals()[n]())
+    for n in sys.argv[1:] or ["flowchart", "kurva", "learning_curve", "typo", "konfusi", "human", "oov"]: print(globals()[n]())
