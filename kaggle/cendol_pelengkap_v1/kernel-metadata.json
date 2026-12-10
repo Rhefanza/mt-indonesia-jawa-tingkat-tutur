@@ -1,0 +1,21 @@
+{
+  "id": "mdevian/unggah-ungguh-cendol-pelengkap-v1",
+  "title": "Unggah-Ungguh Cendol Pelengkap V1",
+  "code_file": "cendol_pelengkap_v1.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "mdevian/unggah-ungguh-id-jv-split-v2"
+  ],
+  "kernel_sources": [
+    "mdevian/unggah-ungguh-final-cendol-v2"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

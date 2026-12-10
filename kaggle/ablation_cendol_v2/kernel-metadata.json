@@ -1,0 +1,19 @@
+{
+  "id": "mdevian/unggah-ungguh-ablation-cendol-v2",
+  "title": "Unggah-Ungguh Ablation Cendol V2",
+  "code_file": "ablation_cendol_v2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "mdevian/unggah-ungguh-id-jv-split-v2"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}
