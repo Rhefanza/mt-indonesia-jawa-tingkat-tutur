@@ -7,7 +7,7 @@ import juri_tetap as J
 K = "kaggle"; LV = J.LEVELS
 T = pd.read_csv("data/unggah_ungguh/split/test.csv"); T = T[T.level.isin(LV)].reset_index(drop=True)
 F = {"cendol": "final_cendol_v2/output/%s_B_os5_ls_rerank0.5.csv", "cendol_beam4": "final_cendol_v2/output/%s_B_os5_ls_beam4.csv",
-     "m2m": "final_3lv_v2_typo_base/output_v4/%s_m2m_base_rerank1.0.csv"}
+     "m2m": "final_3lv_v2_typo_base/output_v4/%s_m2m_base_rerank1.0.csv", "m2m_beam4": "final_3lv_v2_typo_base/output_v4/%s_m2m_base_beam4.csv"}
 H = {}
 for k, p in F.items():
     d = pd.read_csv(f"{K}/{p % 'pred'}"); d = d[d.level.isin(LV)].reset_index(drop=True)
