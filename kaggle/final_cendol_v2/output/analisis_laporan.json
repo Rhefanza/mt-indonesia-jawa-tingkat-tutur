@@ -1,0 +1,2834 @@
+{
+ "kurva": [
+  {
+   "epoch": 1,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 3.9721,
+   "valid_chrF++": 54.93,
+   "valid_ctrl": 0.7429,
+   "valid_ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 0.5541,
+    "krama_alus": 0.5926
+   },
+   "score": 77.22
+  },
+  {
+   "epoch": 2,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 2.7029,
+   "valid_chrF++": 59.48,
+   "valid_ctrl": 0.8629,
+   "valid_ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 0.8108,
+    "krama_alus": 0.6667
+   },
+   "score": 85.37
+  },
+  {
+   "epoch": 3,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 2.2769,
+   "valid_chrF++": 61.79,
+   "valid_ctrl": 0.9257,
+   "valid_ctrl_lv": {
+    "ngoko": 0.973,
+    "krama": 0.9459,
+    "krama_alus": 0.7407
+   },
+   "score": 89.57
+  },
+  {
+   "epoch": 4,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 2.0784,
+   "valid_chrF++": 62.31,
+   "valid_ctrl": 0.9371,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 0.9595,
+    "krama_alus": 0.7037
+   },
+   "score": 90.43
+  },
+  {
+   "epoch": 5,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.969,
+   "valid_chrF++": 64.15,
+   "valid_ctrl": 0.9371,
+   "valid_ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 0.973,
+    "krama_alus": 0.7037
+   },
+   "score": 92.27
+  },
+  {
+   "epoch": 6,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.8999,
+   "valid_chrF++": 64.74,
+   "valid_ctrl": 0.9371,
+   "valid_ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 1.0,
+    "krama_alus": 0.6296
+   },
+   "score": 92.85
+  },
+  {
+   "epoch": 7,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.8506,
+   "valid_chrF++": 65.01,
+   "valid_ctrl": 0.9486,
+   "valid_ctrl_lv": {
+    "ngoko": 0.9865,
+    "krama": 1.0,
+    "krama_alus": 0.7037
+   },
+   "score": 93.47
+  },
+  {
+   "epoch": 8,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.8166,
+   "valid_chrF++": 64.28,
+   "valid_ctrl": 0.9543,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.7037
+   },
+   "score": 92.91
+  },
+  {
+   "epoch": 9,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.7947,
+   "valid_chrF++": 65.18,
+   "valid_ctrl": 0.9543,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.7037
+   },
+   "score": 93.8
+  },
+  {
+   "epoch": 10,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.7741,
+   "valid_chrF++": 65.3,
+   "valid_ctrl": 0.9543,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.7037
+   },
+   "score": 93.93
+  },
+  {
+   "epoch": 11,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.7608,
+   "valid_chrF++": 64.76,
+   "valid_ctrl": 0.9543,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.7037
+   },
+   "score": 93.39
+  },
+  {
+   "epoch": 12,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.751,
+   "valid_chrF++": 65.14,
+   "valid_ctrl": 0.9486,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.6667
+   },
+   "score": 93.6
+  },
+  {
+   "epoch": 13,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.7424,
+   "valid_chrF++": 65.27,
+   "valid_ctrl": 0.9543,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.7037
+   },
+   "score": 93.9
+  },
+  {
+   "epoch": 14,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.7381,
+   "valid_chrF++": 65.44,
+   "valid_ctrl": 0.9486,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.6667
+   },
+   "score": 93.9
+  },
+  {
+   "epoch": 15,
+   "peak_gib": 12.29,
+   "micro": 8,
+   "train_loss": 1.7342,
+   "valid_chrF++": 65.38,
+   "valid_ctrl": 0.9486,
+   "valid_ctrl_lv": {
+    "ngoko": 1.0,
+    "krama": 1.0,
+    "krama_alus": 0.6667
+   },
+   "score": 93.83
+  }
+ ],
+ "metrics": {
+  "variant": "B_os5_ls",
+  "flags": {
+   "model": "cendol",
+   "na": false,
+   "lr": 0.0003,
+   "amp": false,
+   "ls": 0.1,
+   "os": 5,
+   "prompt": "Terjemahkan dari bahasa Indonesia ke bahasa Jawa {lv}: ",
+   "aug": false,
+   "nusax": false
+  },
+  "n_pairs": [
+   2235,
+   206
+  ],
+  "history": [
+   {
+    "epoch": 1,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 3.9721,
+    "valid_chrF++": 54.93,
+    "valid_ctrl": 0.7429,
+    "valid_ctrl_lv": {
+     "ngoko": 0.9865,
+     "krama": 0.5541,
+     "krama_alus": 0.5926
+    },
+    "score": 77.22
+   },
+   {
+    "epoch": 2,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 2.7029,
+    "valid_chrF++": 59.48,
+    "valid_ctrl": 0.8629,
+    "valid_ctrl_lv": {
+     "ngoko": 0.9865,
+     "krama": 0.8108,
+     "krama_alus": 0.6667
+    },
+    "score": 85.37
+   },
+   {
+    "epoch": 3,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 2.2769,
+    "valid_chrF++": 61.79,
+    "valid_ctrl": 0.9257,
+    "valid_ctrl_lv": {
+     "ngoko": 0.973,
+     "krama": 0.9459,
+     "krama_alus": 0.7407
+    },
+    "score": 89.57
+   },
+   {
+    "epoch": 4,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 2.0784,
+    "valid_chrF++": 62.31,
+    "valid_ctrl": 0.9371,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 0.9595,
+     "krama_alus": 0.7037
+    },
+    "score": 90.43
+   },
+   {
+    "epoch": 5,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.969,
+    "valid_chrF++": 64.15,
+    "valid_ctrl": 0.9371,
+    "valid_ctrl_lv": {
+     "ngoko": 0.9865,
+     "krama": 0.973,
+     "krama_alus": 0.7037
+    },
+    "score": 92.27
+   },
+   {
+    "epoch": 6,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.8999,
+    "valid_chrF++": 64.74,
+    "valid_ctrl": 0.9371,
+    "valid_ctrl_lv": {
+     "ngoko": 0.9865,
+     "krama": 1.0,
+     "krama_alus": 0.6296
+    },
+    "score": 92.85
+   },
+   {
+    "epoch": 7,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.8506,
+    "valid_chrF++": 65.01,
+    "valid_ctrl": 0.9486,
+    "valid_ctrl_lv": {
+     "ngoko": 0.9865,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    },
+    "score": 93.47
+   },
+   {
+    "epoch": 8,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.8166,
+    "valid_chrF++": 64.28,
+    "valid_ctrl": 0.9543,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    },
+    "score": 92.91
+   },
+   {
+    "epoch": 9,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.7947,
+    "valid_chrF++": 65.18,
+    "valid_ctrl": 0.9543,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    },
+    "score": 93.8
+   },
+   {
+    "epoch": 10,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.7741,
+    "valid_chrF++": 65.3,
+    "valid_ctrl": 0.9543,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    },
+    "score": 93.93
+   },
+   {
+    "epoch": 11,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.7608,
+    "valid_chrF++": 64.76,
+    "valid_ctrl": 0.9543,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    },
+    "score": 93.39
+   },
+   {
+    "epoch": 12,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.751,
+    "valid_chrF++": 65.14,
+    "valid_ctrl": 0.9486,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.6667
+    },
+    "score": 93.6
+   },
+   {
+    "epoch": 13,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.7424,
+    "valid_chrF++": 65.27,
+    "valid_ctrl": 0.9543,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    },
+    "score": 93.9
+   },
+   {
+    "epoch": 14,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.7381,
+    "valid_chrF++": 65.44,
+    "valid_ctrl": 0.9486,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.6667
+    },
+    "score": 93.9
+   },
+   {
+    "epoch": 15,
+    "peak_gib": 12.29,
+    "micro": 8,
+    "train_loss": 1.7342,
+    "valid_chrF++": 65.38,
+    "valid_ctrl": 0.9486,
+    "valid_ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.6667
+    },
+    "score": 93.83
+   }
+  ],
+  "best_epoch": 10,
+  "valid_decode": {
+   "beam4": {
+    "score": 94.52,
+    "chrF++": 65.89,
+    "ctrl": 0.9543,
+    "ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    }
+   },
+   "rerank0.5": {
+    "score": 94.76,
+    "chrF++": 66.14,
+    "ctrl": 0.9543,
+    "ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    }
+   },
+   "rerank1.0": {
+    "score": 94.73,
+    "chrF++": 66.1,
+    "ctrl": 0.9543,
+    "ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    }
+   },
+   "rerank2.0": {
+    "score": 94.66,
+    "chrF++": 66.03,
+    "ctrl": 0.9543,
+    "ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    }
+   },
+   "rerank4.0": {
+    "score": 94.71,
+    "chrF++": 66.08,
+    "ctrl": 0.9543,
+    "ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    }
+   },
+   "rerank8.0": {
+    "score": 94.55,
+    "chrF++": 65.92,
+    "ctrl": 0.9543,
+    "ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7037
+    }
+   },
+   "rerank16.0": {
+    "score": 94.52,
+    "chrF++": 65.72,
+    "ctrl": 0.96,
+    "ctrl_lv": {
+     "ngoko": 1.0,
+     "krama": 1.0,
+     "krama_alus": 0.7407
+    }
+   }
+  },
+  "best_decode": "rerank0.5",
+  "test": {
+   "beam4": {
+    "test": {
+     "ngoko": {
+      "n": 75,
+      "BLEU": 33.73,
+      "chrF++": 59.54,
+      "chrF++_CI95": [
+       56.1,
+       63.08
+      ]
+     },
+     "krama": {
+      "n": 74,
+      "BLEU": 37.63,
+      "chrF++": 64.09,
+      "chrF++_CI95": [
+       60.04,
+       67.78
+      ]
+     },
+     "krama_alus": {
+      "n": 27,
+      "BLEU": 37.82,
+      "chrF++": 64.06,
+      "chrF++_CI95": [
+       57.8,
+       70.62
+      ]
+     },
+     "all": {
+      "n": 176,
+      "BLEU": 36.06,
+      "chrF++": 62.37,
+      "chrF++_CI95": [
+       59.91,
+       64.84
+      ]
+     }
+    },
+    "control": {
+     "level_accuracy": 0.8222,
+     "per_level_accuracy": {
+      "ngoko": 1.0,
+      "krama": 0.9733,
+      "krama_alus": 0.4933
+     },
+     "confusion_rows_requested_cols_predicted": [
+      [
+       75,
+       0,
+       0
+      ],
+      [
+       2,
+       73,
+       0
+      ],
+      [
+       2,
+       36,
+       37
+      ]
+     ],
+     "identical_rate": {
+      "krama=krama_alus": 0.0267,
+      "ngoko=krama": 0.0133
+     },
+     "markers_by_requested_level": {
+      "ngoko": {
+       "ngoko": 11,
+       "krama": 1,
+       "alus": 0
+      },
+      "krama": {
+       "ngoko": 0,
+       "krama": 45,
+       "alus": 1
+      },
+      "krama_alus": {
+       "ngoko": 0,
+       "krama": 26,
+       "alus": 38
+      }
+     }
+    }
+   },
+   "rerank0.5": {
+    "test": {
+     "ngoko": {
+      "n": 75,
+      "BLEU": 34.7,
+      "chrF++": 60.18,
+      "chrF++_CI95": [
+       56.78,
+       63.94
+      ]
+     },
+     "krama": {
+      "n": 74,
+      "BLEU": 37.76,
+      "chrF++": 64.62,
+      "chrF++_CI95": [
+       60.79,
+       68.22
+      ]
+     },
+     "krama_alus": {
+      "n": 27,
+      "BLEU": 35.94,
+      "chrF++": 62.53,
+      "chrF++_CI95": [
+       56.17,
+       69.25
+      ]
+     },
+     "all": {
+      "n": 176,
+      "BLEU": 36.21,
+      "chrF++": 62.59,
+      "chrF++_CI95": [
+       60.27,
+       65.07
+      ]
+     }
+    },
+    "control": {
+     "level_accuracy": 0.8667,
+     "per_level_accuracy": {
+      "ngoko": 1.0,
+      "krama": 0.9867,
+      "krama_alus": 0.6133
+     },
+     "confusion_rows_requested_cols_predicted": [
+      [
+       75,
+       0,
+       0
+      ],
+      [
+       1,
+       74,
+       0
+      ],
+      [
+       1,
+       28,
+       46
+      ]
+     ],
+     "identical_rate": {
+      "krama=krama_alus": 0.0267,
+      "ngoko=krama": 0.0
+     },
+     "markers_by_requested_level": {
+      "ngoko": {
+       "ngoko": 11,
+       "krama": 1,
+       "alus": 0
+      },
+      "krama": {
+       "ngoko": 0,
+       "krama": 45,
+       "alus": 0
+      },
+      "krama_alus": {
+       "ngoko": 0,
+       "krama": 26,
+       "alus": 43
+      }
+     }
+    }
+   }
+  },
+  "memori": {
+   "micro": 8,
+   "oom_split": 0
+  }
+ },
+ "oov_cendol": {
+  "bins": [
+   {
+    "bin": "0",
+    "n": 18,
+    "mean": 76.59643216150624
+   },
+   {
+    "bin": "(0; 0,2]",
+    "n": 65,
+    "mean": 67.66469312535122
+   },
+   {
+    "bin": "(0,2; 0,4]",
+    "n": 68,
+    "mean": 57.64722344998262
+   },
+   {
+    "bin": "> 0,4",
+    "n": 25,
+    "mean": 55.143570215752476
+   }
+  ],
+  "spearman": -0.4365126175633474,
+  "regresi": {
+   "coef_per_10pp": -4.543385939348255,
+   "ci90": [
+    -5.949096754922567,
+    -3.082322498094558
+   ]
+  },
+  "contoh": [
+   {
+    "index": 686,
+    "level": "ngoko",
+    "indonesian": "Keluarnya air dicari di tengah hutan.",
+    "javanese": "Wijiling tirta den-upadi ing madyaning wana.",
+    "hyp": "Enggone metu banyu digoleki ing tengah alas.",
+    "chrf": 15.908886480226316,
+    "oov": 0.7142857142857143
+   },
+   {
+    "index": 687,
+    "level": "krama",
+    "indonesian": "Keluarnya air dicari di tengah hutan.",
+    "javanese": "Wedaling toya dipundadosi ing madyaning wana.",
+    "hyp": "Enggenipun medal toya dipunselut ing tengah alas.",
+    "chrf": 28.839452137769463,
+    "oov": 0.6666666666666666
+   },
+   {
+    "index": 1837,
+    "level": "krama_alus",
+    "indonesian": "Sang Putri memanggil para abdi perempuan supaya mereka menghadap.",
+    "javanese": "Sang Putri nimbali para biyada supados sami marak.",
+    "hyp": "Sang Putri ngaturi para putri supados panjenengan sowan.",
+    "chrf": 36.534600683658525,
+    "oov": 0.375
+   },
+   {
+    "index": 100,
+    "level": "ngoko",
+    "indonesian": "Jamunya telah diramu dengan lada, madu dan telur.",
+    "javanese": "Jamune wis diadon-adoni mrica, madu lan endhog.",
+    "hyp": "Jamune wis diramu karo lada, madu karo elur.",
+    "chrf": 37.566609089068464,
+    "oov": 0.75
+   }
+  ],
+  "titik": [
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 65.28507705508484
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 60.08030732858114
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.2857142857142857,
+    "chrf": 53.77393000111545
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 63.044580579063336
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 86.84329035295036
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 100.0
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 85.8992522517442
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 76.13581028916158
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 90.09847386353977
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5555555555555556,
+    "chrf": 69.4410254615852
+   },
+   {
+    "level": "krama",
+    "oov": 0.4444444444444444,
+    "chrf": 72.01129466777503
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.75,
+    "chrf": 37.566609089068464
+   },
+   {
+    "level": "krama",
+    "oov": 0.75,
+    "chrf": 38.18453364791625
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 74.99983664760346
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 80.62442724785672
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 83.6242602157927
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 79.7426091585554
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 87.86612814714874
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 66.90242509838758
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 62.232011359021
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.3333333333333333,
+    "chrf": 56.20100921493568
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.6666666666666666,
+    "chrf": 49.23329303589345
+   },
+   {
+    "level": "krama",
+    "oov": 0.6666666666666666,
+    "chrf": 53.29575957604838
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3,
+    "chrf": 51.31576708833041
+   },
+   {
+    "level": "krama",
+    "oov": 0.3,
+    "chrf": 75.47853267863421
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 60.6176064115805
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 63.56742505657924
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 66.43775750846119
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 70.38322920899927
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 58.60836064729887
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2222222222222222,
+    "chrf": 54.15371778492259
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 50.3803739356088
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.1,
+    "chrf": 54.317685749365495
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2222222222222222,
+    "chrf": 55.57718208091271
+   },
+   {
+    "level": "krama",
+    "oov": 0.2222222222222222,
+    "chrf": 70.78995305494519
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2222222222222222,
+    "chrf": 62.8492160595281
+   },
+   {
+    "level": "krama",
+    "oov": 0.2222222222222222,
+    "chrf": 66.30323955602458
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 75.71233317829062
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 98.84505469061732
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.16666666666666666,
+    "chrf": 62.434710735355466
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 71.10605041088994
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 67.94658287785873
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 49.87515705001268
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 84.1532794622344
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 45.70970798926805
+   },
+   {
+    "level": "krama",
+    "oov": 0.1,
+    "chrf": 51.13668456185776
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 69.4762235020917
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 85.38321196116436
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 100.0
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 70.09584540228091
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 88.60260012614017
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 59.07253916922025
+   },
+   {
+    "level": "krama",
+    "oov": 0.4,
+    "chrf": 74.78045998975317
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 60.130285984627896
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 59.3248208554232
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 68.90083478870007
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 63.11506104892558
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 70.83344951886752
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 73.48396109538656
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.7142857142857143,
+    "chrf": 15.908886480226316
+   },
+   {
+    "level": "krama",
+    "oov": 0.6666666666666666,
+    "chrf": 28.839452137769463
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 47.60205060983768
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 54.63216942352567
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 46.087386946490135
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 54.45176209300631
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 51.84714138069468
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 50.25813154272678
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.6,
+    "chrf": 43.3870208471661
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 51.093344921413156
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 57.850722165702386
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 87.14612017292728
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.125,
+    "chrf": 49.68365412747424
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 54.70197277063221
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 38.755304032395195
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 78.96221171788133
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 56.04914215579201
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 60.563336571155816
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 68.17503996794628
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 59.60026812702143
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 53.29387270327892
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 63.01865753050991
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.2222222222222222,
+    "chrf": 49.073409337556704
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 66.45120804596476
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 69.51744358342087
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 46.549693849986234
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 49.70749145533165
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.625,
+    "chrf": 54.78863666866847
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 66.38640248991742
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 46.306468198967046
+   },
+   {
+    "level": "krama",
+    "oov": 0.375,
+    "chrf": 70.23993029386378
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 61.51075820799372
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 71.02430306210707
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.625,
+    "chrf": 47.73415316249843
+   },
+   {
+    "level": "krama",
+    "oov": 0.18181818181818182,
+    "chrf": 61.48355847471766
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.18181818181818182,
+    "chrf": 49.4775669786596
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 55.679054508723304
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 80.81876924703808
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 66.08328976590616
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 84.02928984312268
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 69.71150693114312
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 84.52035239259503
+   },
+   {
+    "level": "krama",
+    "oov": 0.4,
+    "chrf": 51.02362715718651
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 79.55105153383023
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 90.65051132328296
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 57.886403438868584
+   },
+   {
+    "level": "krama",
+    "oov": 0.42857142857142855,
+    "chrf": 48.042909333541736
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 53.342781272422755
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 59.32427085586105
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 81.55403090317601
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 80.54382735879545
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 81.82884782864124
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.42857142857142855,
+    "chrf": 66.20869512018113
+   },
+   {
+    "level": "krama",
+    "oov": 0.42857142857142855,
+    "chrf": 43.675225954404446
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 38.85057547221903
+   },
+   {
+    "level": "krama",
+    "oov": 0.375,
+    "chrf": 52.09800722354472
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.09090909090909091,
+    "chrf": 67.73738333794864
+   },
+   {
+    "level": "krama",
+    "oov": 0.09090909090909091,
+    "chrf": 77.21657693366167
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 53.375660582138984
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 68.92913319884953
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.18181818181818182,
+    "chrf": 55.94166744814905
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 34.33030630132073
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 61.635081189178685
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 53.98909935987314
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2,
+    "chrf": 77.07875134018548
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 65.50292110271586
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.625,
+    "chrf": 62.90413850186405
+   },
+   {
+    "level": "krama",
+    "oov": 0.625,
+    "chrf": 63.14807279068687
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 41.312273340247515
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 33.23525037250492
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 59.19478022535809
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 82.15296315741813
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 53.144758678988765
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 84.96924796892282
+   },
+   {
+    "level": "krama",
+    "oov": 0.1111111111111111,
+    "chrf": 84.14072058985244
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2,
+    "chrf": 48.63510467189066
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 51.23153557057485
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 82.07954378716461
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 85.3197791991896
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 87.4999844107159
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 42.49930583671846
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 39.006679669643844
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.16666666666666666,
+    "chrf": 43.595349387431376
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 100.0
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 81.95856033218728
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.2,
+    "chrf": 100.0
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 83.05045229359254
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 81.00595419807244
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 77.63329364995279
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 45.95127881125947
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 43.697051226313135
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 39.14157696237239
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 40.15336481791309
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 42.35330607794347
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.3333333333333333,
+    "chrf": 42.578025236613385
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 43.93191944498489
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 40.44013868632818
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 65.72991087534817
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 61.15981376470643
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2727272727272727,
+    "chrf": 33.737776064871774
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 38.47309382736879
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 80.75663428979588
+   },
+   {
+    "level": "krama",
+    "oov": 0.2222222222222222,
+    "chrf": 61.44819704930667
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 60.24769652107261
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.375,
+    "chrf": 36.534600683658525
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 37.00215728909653
+   },
+   {
+    "level": "krama",
+    "oov": 0.375,
+    "chrf": 40.54679519272464
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 83.36511880679082
+   },
+   {
+    "level": "krama",
+    "oov": 0.1111111111111111,
+    "chrf": 84.33169579021227
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.1111111111111111,
+    "chrf": 85.53846936694369
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 66.8546865221882
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 70.45366359305125
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 66.68572917071629
+   },
+   {
+    "level": "krama",
+    "oov": 0.1111111111111111,
+    "chrf": 61.05587037826739
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 64.73018780083837
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 70.70074796542568
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.16666666666666666,
+    "chrf": 72.92090119576304
+   }
+  ]
+ },
+ "oov_m2m": {
+  "bins": [
+   {
+    "bin": "0",
+    "n": 18,
+    "mean": 72.9218794566464
+   },
+   {
+    "bin": "(0; 0,2]",
+    "n": 65,
+    "mean": 64.21828093602993
+   },
+   {
+    "bin": "(0,2; 0,4]",
+    "n": 68,
+    "mean": 53.99372493795301
+   },
+   {
+    "bin": "> 0,4",
+    "n": 25,
+    "mean": 47.12810385177184
+   }
+  ],
+  "spearman": -0.4871699564457824,
+  "regresi": {
+   "coef_per_10pp": -5.088142317554367,
+   "ci90": [
+    -6.506051713756928,
+    -3.6939105666331447
+   ]
+  },
+  "contoh": [
+   {
+    "index": 686,
+    "level": "ngoko",
+    "indonesian": "Keluarnya air dicari di tengah hutan.",
+    "javanese": "Wijiling tirta den-upadi ing madyaning wana.",
+    "hyp": "Dhuwite banyu dicari ing tengah lesan.",
+    "chrf": 16.3427869750074,
+    "oov": 0.7142857142857143
+   },
+   {
+    "index": 687,
+    "level": "krama",
+    "indonesian": "Keluarnya air dicari di tengah hutan.",
+    "javanese": "Wedaling toya dipundadosi ing madyaning wana.",
+    "hyp": "Jangkep-jangkepipun toya dipuncaosi ing tengah-tengah jawah.",
+    "chrf": 30.785950390517584,
+    "oov": 0.6666666666666666
+   },
+   {
+    "index": 1837,
+    "level": "krama_alus",
+    "indonesian": "Sang Putri memanggil para abdi perempuan supaya mereka menghadap.",
+    "javanese": "Sang Putri nimbali para biyada supados sami marak.",
+    "hyp": "Sang Putri ngaturi para abrit-abrit supados panjenenganipun sowan.",
+    "chrf": 37.55814069142162,
+    "oov": 0.375
+   },
+   {
+    "index": 618,
+    "level": "ngoko",
+    "indonesian": "Jenangnya kauberi gula secukupnya!",
+    "javanese": "Jenange wenehana gula sacukupe!",
+    "hyp": "Jenenge keringe gula secukupne!",
+    "chrf": 29.13446275946276,
+    "oov": 0.5
+   }
+  ],
+  "titik": [
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 68.06983363443128
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 77.11517150527469
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.2857142857142857,
+    "chrf": 62.93664145530512
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 56.74279854883303
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 100.0
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 83.04721344633018
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 85.19518350278065
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 57.38864886307158
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 90.09847386353977
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5555555555555556,
+    "chrf": 70.13053866214409
+   },
+   {
+    "level": "krama",
+    "oov": 0.4444444444444444,
+    "chrf": 60.6463697437036
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.75,
+    "chrf": 37.410502282058886
+   },
+   {
+    "level": "krama",
+    "oov": 0.75,
+    "chrf": 40.61993845143593
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 74.99983664760346
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 80.62442724785672
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 63.820258258756176
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 88.86320481514863
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 88.72740075178159
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 77.0681914535623
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 69.33946314372396
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.3333333333333333,
+    "chrf": 68.77591259681552
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.6666666666666666,
+    "chrf": 39.75344604863466
+   },
+   {
+    "level": "krama",
+    "oov": 0.6666666666666666,
+    "chrf": 44.50535003467192
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3,
+    "chrf": 50.022232822550414
+   },
+   {
+    "level": "krama",
+    "oov": 0.3,
+    "chrf": 61.47876417177605
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 65.80430657007302
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 65.66148349897325
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 53.62297503218071
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 58.81912971985813
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 56.84523837488386
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2222222222222222,
+    "chrf": 48.79421273800643
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 57.49339259645184
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.1,
+    "chrf": 56.172776805374646
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2222222222222222,
+    "chrf": 51.86043837323487
+   },
+   {
+    "level": "krama",
+    "oov": 0.2222222222222222,
+    "chrf": 65.26814315167012
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2222222222222222,
+    "chrf": 39.51708667887208
+   },
+   {
+    "level": "krama",
+    "oov": 0.2222222222222222,
+    "chrf": 49.19482281888901
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 66.29396827429474
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 55.627806144184596
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.16666666666666666,
+    "chrf": 45.65170977138368
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 61.0434632227995
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 53.51075091819667
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 68.21104402470502
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 84.1532794622344
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 58.526177965058615
+   },
+   {
+    "level": "krama",
+    "oov": 0.1,
+    "chrf": 46.84877911446553
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 69.4762235020917
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 83.33153789588941
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 100.0
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 41.6679676095765
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 38.70629891614529
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 29.13446275946276
+   },
+   {
+    "level": "krama",
+    "oov": 0.4,
+    "chrf": 36.25810546315203
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 71.78808353987998
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 70.78062906650318
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 79.15979153872257
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 52.111959070588256
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 48.41023718745951
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 56.11284424399153
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.7142857142857143,
+    "chrf": 16.3427869750074
+   },
+   {
+    "level": "krama",
+    "oov": 0.6666666666666666,
+    "chrf": 30.785950390517584
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 48.733642442569504
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 57.27819277840024
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 38.38230119300864
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 50.20448649458438
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 52.403035138537014
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 51.29269450381587
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.6,
+    "chrf": 30.63199986917126
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 31.065246275884757
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 65.77108851007836
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 73.8475089926862
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.125,
+    "chrf": 65.95824932990622
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 35.18306843132482
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 33.34997559771249
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 49.70672292861996
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 52.515563524680395
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 47.82705368152215
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 74.07193557859125
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 68.25871046216496
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 54.26125177147883
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 62.461981884807116
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.2222222222222222,
+    "chrf": 60.113826813635576
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 66.45120804596476
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 83.67887320470352
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 49.39271586727369
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 52.02407016507339
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.625,
+    "chrf": 45.26045705610408
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 56.74356138478874
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 52.101353720438624
+   },
+   {
+    "level": "krama",
+    "oov": 0.375,
+    "chrf": 74.40069232941894
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 59.336258317614444
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 73.99021293902983
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.625,
+    "chrf": 48.96194076900648
+   },
+   {
+    "level": "krama",
+    "oov": 0.18181818181818182,
+    "chrf": 67.61623572163258
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.18181818181818182,
+    "chrf": 42.601162802572176
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 69.14859821576661
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 79.72342764286489
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 65.68739684178252
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.0,
+    "chrf": 84.02928984312268
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 85.59487605263216
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 59.777916285269214
+   },
+   {
+    "level": "krama",
+    "oov": 0.4,
+    "chrf": 53.20846093617112
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.14285714285714285,
+    "chrf": 79.55105153383023
+   },
+   {
+    "level": "krama",
+    "oov": 0.0,
+    "chrf": 81.35831678354144
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 36.923672419847705
+   },
+   {
+    "level": "krama",
+    "oov": 0.42857142857142855,
+    "chrf": 45.65192139058052
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 52.53048619177471
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 53.292852290331396
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 81.55403090317601
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 68.97994388666497
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 81.82884782864124
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.42857142857142855,
+    "chrf": 40.993409492886045
+   },
+   {
+    "level": "krama",
+    "oov": 0.42857142857142855,
+    "chrf": 56.11959026761778
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 30.624242789094225
+   },
+   {
+    "level": "krama",
+    "oov": 0.375,
+    "chrf": 41.638888590543665
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.09090909090909091,
+    "chrf": 53.79989021027408
+   },
+   {
+    "level": "krama",
+    "oov": 0.09090909090909091,
+    "chrf": 62.98609462590642
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 33.68911575105306
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 64.16422467039379
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.18181818181818182,
+    "chrf": 51.456260111974174
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2857142857142857,
+    "chrf": 34.33030630132073
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 66.06642561631531
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 53.57434461307153
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2,
+    "chrf": 76.02890773177849
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 62.858793522972434
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.625,
+    "chrf": 48.49172276657707
+   },
+   {
+    "level": "krama",
+    "oov": 0.625,
+    "chrf": 53.541924673255615
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 41.315113812681076
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 48.18488836411128
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 60.831217650281936
+   },
+   {
+    "level": "krama",
+    "oov": 0.14285714285714285,
+    "chrf": 64.45220578148957
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.14285714285714285,
+    "chrf": 48.17498988941927
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 76.9459837931002
+   },
+   {
+    "level": "krama",
+    "oov": 0.1111111111111111,
+    "chrf": 84.15444886412526
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2,
+    "chrf": 26.52562065357582
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 35.6501470156498
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 89.35596546813869
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 71.44865754349368
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.0,
+    "chrf": 73.84671313881384
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 43.27691682514579
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 43.643265251357214
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.16666666666666666,
+    "chrf": 42.24963510997262
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 64.95427953138353
+   },
+   {
+    "level": "krama",
+    "oov": 0.2,
+    "chrf": 78.54908357833219
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.2,
+    "chrf": 86.7008062032848
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 79.95537141181663
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 81.46932985208686
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 38.84946596165646
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.25,
+    "chrf": 62.157022487982815
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 49.775912210273056
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.25,
+    "chrf": 66.96042398877907
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 43.692267741301634
+   },
+   {
+    "level": "krama",
+    "oov": 0.3333333333333333,
+    "chrf": 34.927139253834454
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.3333333333333333,
+    "chrf": 39.862692522298374
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.3333333333333333,
+    "chrf": 35.079628300348
+   },
+   {
+    "level": "krama",
+    "oov": 0.2857142857142857,
+    "chrf": 43.03357748053806
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.5,
+    "chrf": 58.699566013901006
+   },
+   {
+    "level": "krama",
+    "oov": 0.5,
+    "chrf": 66.56292913788569
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.2727272727272727,
+    "chrf": 26.13290810517278
+   },
+   {
+    "level": "krama",
+    "oov": 0.25,
+    "chrf": 35.74577612369871
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 47.04595717335862
+   },
+   {
+    "level": "krama",
+    "oov": 0.2222222222222222,
+    "chrf": 54.14778468375053
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 36.75727358954169
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.375,
+    "chrf": 37.55814069142162
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.375,
+    "chrf": 36.74580671104417
+   },
+   {
+    "level": "krama",
+    "oov": 0.375,
+    "chrf": 36.941033312802766
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 82.51170553461304
+   },
+   {
+    "level": "krama",
+    "oov": 0.1111111111111111,
+    "chrf": 84.33169579021227
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.1111111111111111,
+    "chrf": 83.91746436791628
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.125,
+    "chrf": 67.67730655762871
+   },
+   {
+    "level": "krama",
+    "oov": 0.125,
+    "chrf": 70.45366359305125
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.1111111111111111,
+    "chrf": 66.68572917071629
+   },
+   {
+    "level": "krama",
+    "oov": 0.1111111111111111,
+    "chrf": 65.77179854417
+   },
+   {
+    "level": "ngoko",
+    "oov": 0.16666666666666666,
+    "chrf": 63.502721962375674
+   },
+   {
+    "level": "krama",
+    "oov": 0.16666666666666666,
+    "chrf": 70.97487651798423
+   },
+   {
+    "level": "krama_alus",
+    "oov": 0.16666666666666666,
+    "chrf": 72.92090119576304
+   }
+  ]
+ },
+ "ki_cendol": {
+  "n_output": 595,
+  "n_ref": 1718,
+  "kata": {
+   "dipunpundhut": {
+    "output": 10.084033613445378,
+    "ref": 2.910360884749709,
+    "n_out": 6,
+    "n_ref": 5
+   },
+   "ngampil": {
+    "output": 5.042016806722689,
+    "ref": 4.074505238649593,
+    "n_out": 3,
+    "n_ref": 7
+   },
+   "priksa": {
+    "output": 0.0,
+    "ref": 4.656577415599535,
+    "n_out": 0,
+    "n_ref": 8
+   },
+   "panjenenganipun": {
+    "output": 1.680672268907563,
+    "ref": 5.820721769499418,
+    "n_out": 1,
+    "n_ref": 10
+   },
+   "dhahar": {
+    "output": 10.084033613445378,
+    "ref": 5.820721769499418,
+    "n_out": 6,
+    "n_ref": 10
+   },
+   "tindak": {
+    "output": 16.80672268907563,
+    "ref": 9.31315483119907,
+    "n_out": 10,
+    "n_ref": 16
+   },
+   "sare": {
+    "output": 0.0,
+    "ref": 2.910360884749709,
+    "n_out": 0,
+    "n_ref": 5
+   },
+   "ngandikanipun": {
+    "output": 6.722689075630252,
+    "ref": 4.074505238649593,
+    "n_out": 4,
+    "n_ref": 7
+   },
+   "kagungan": {
+    "output": 1.680672268907563,
+    "ref": 8.731082654249127,
+    "n_out": 1,
+    "n_ref": 15
+   },
+   "maringi": {
+    "output": 1.680672268907563,
+    "ref": 1.7462165308498254,
+    "n_out": 1,
+    "n_ref": 3
+   },
+   "dalem": {
+    "output": 5.042016806722689,
+    "ref": 4.656577415599535,
+    "n_out": 3,
+    "n_ref": 8
+   },
+   "rawuh": {
+    "output": 0.0,
+    "ref": 2.3282887077997674,
+    "n_out": 0,
+    "n_ref": 4
+   }
+  }
+ },
+ "ki_m2m": {
+  "n_output": 582,
+  "n_ref": 1718,
+  "kata": {
+   "dipunpundhut": {
+    "output": 8.59106529209622,
+    "ref": 2.910360884749709,
+    "n_out": 5,
+    "n_ref": 5
+   },
+   "ngampil": {
+    "output": 6.8728522336769755,
+    "ref": 4.074505238649593,
+    "n_out": 4,
+    "n_ref": 7
+   },
+   "priksa": {
+    "output": 3.4364261168384878,
+    "ref": 4.656577415599535,
+    "n_out": 2,
+    "n_ref": 8
+   },
+   "panjenenganipun": {
+    "output": 3.4364261168384878,
+    "ref": 5.820721769499418,
+    "n_out": 2,
+    "n_ref": 10
+   },
+   "dhahar": {
+    "output": 15.463917525773196,
+    "ref": 5.820721769499418,
+    "n_out": 9,
+    "n_ref": 10
+   },
+   "tindak": {
+    "output": 22.33676975945017,
+    "ref": 9.31315483119907,
+    "n_out": 13,
+    "n_ref": 16
+   },
+   "sare": {
+    "output": 1.7182130584192439,
+    "ref": 2.910360884749709,
+    "n_out": 1,
+    "n_ref": 5
+   },
+   "ngandikanipun": {
+    "output": 8.59106529209622,
+    "ref": 4.074505238649593,
+    "n_out": 5,
+    "n_ref": 7
+   },
+   "kagungan": {
+    "output": 1.7182130584192439,
+    "ref": 8.731082654249127,
+    "n_out": 1,
+    "n_ref": 15
+   },
+   "maringi": {
+    "output": 0.0,
+    "ref": 1.7462165308498254,
+    "n_out": 0,
+    "n_ref": 3
+   },
+   "dalem": {
+    "output": 5.154639175257732,
+    "ref": 4.656577415599535,
+    "n_out": 3,
+    "n_ref": 8
+   },
+   "rawuh": {
+    "output": 0.0,
+    "ref": 2.3282887077997674,
+    "n_out": 0,
+    "n_ref": 4
+   }
+  }
+ },
+ "ki_m2m_lama": {
+  "n_output": 577,
+  "n_ref": 1718,
+  "kata": {
+   "dipunpundhut": {
+    "output": 8.665511265164644,
+    "ref": 2.910360884749709,
+    "n_out": 5,
+    "n_ref": 5
+   },
+   "ngampil": {
+    "output": 10.398613518197573,
+    "ref": 4.074505238649593,
+    "n_out": 6,
+    "n_ref": 7
+   },
+   "priksa": {
+    "output": 8.665511265164644,
+    "ref": 4.656577415599535,
+    "n_out": 5,
+    "n_ref": 8
+   },
+   "panjenenganipun": {
+    "output": 6.932409012131716,
+    "ref": 5.820721769499418,
+    "n_out": 4,
+    "n_ref": 10
+   },
+   "dhahar": {
+    "output": 10.398613518197573,
+    "ref": 5.820721769499418,
+    "n_out": 6,
+    "n_ref": 10
+   },
+   "tindak": {
+    "output": 19.064124783362217,
+    "ref": 9.31315483119907,
+    "n_out": 11,
+    "n_ref": 16
+   },
+   "sare": {
+    "output": 1.733102253032929,
+    "ref": 2.910360884749709,
+    "n_out": 1,
+    "n_ref": 5
+   },
+   "ngandikanipun": {
+    "output": 8.665511265164644,
+    "ref": 4.074505238649593,
+    "n_out": 5,
+    "n_ref": 7
+   },
+   "kagungan": {
+    "output": 5.1993067590987865,
+    "ref": 8.731082654249127,
+    "n_out": 3,
+    "n_ref": 15
+   },
+   "maringi": {
+    "output": 1.733102253032929,
+    "ref": 1.7462165308498254,
+    "n_out": 1,
+    "n_ref": 3
+   },
+   "dalem": {
+    "output": 5.1993067590987865,
+    "ref": 4.656577415599535,
+    "n_out": 3,
+    "n_ref": 8
+   },
+   "rawuh": {
+    "output": 0.0,
+    "ref": 2.3282887077997674,
+    "n_out": 0,
+    "n_ref": 4
+   }
+  }
+ }
+}

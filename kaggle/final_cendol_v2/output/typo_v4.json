@@ -1,0 +1,19 @@
+{
+ "lama": [
+  58.81,
+  54.16,
+  61.49,
+  62.03
+ ],
+ "baru": [
+  58.62,
+  54.81,
+  60.98,
+  60.76
+ ],
+ "n_output": [
+  8,
+  0
+ ],
+ "catatan": "n_output: 97 bentuk typo, angka laporan Gambar 10b"
+}
