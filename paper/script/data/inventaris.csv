@@ -39,3 +39,5 @@ demo_gradio_live,Kernel demo dua arah dengan UI web (antarmuka),-,dikecualikan,"
 notebook_laporan,Notebook laporan untuk dosen (penyajian ulang hasil),-,dikecualikan,"penyajian, bukan eksperimen"
 reverse_jv_id_test,"Evaluasi test set model Jawa ke Indonesia (base, semua, zero-shot, salin input)",test,para:reverse,
 beam8_kontrol,"Kontrol decoding model final: beam 4, beam 8 tanpa reranking, dan reranking pada valid dan test",valid+test,dikecualikan,"dimuat langsung di laporan Google Docs (tabel perbandingan metode dan paragraf pemilihan lambda), belum di generator"
+final_3lv_cendol_merge,"Cendol mT5-base + Krama Alus sintetis + NusaX (C_merge) diulang dengan micro-batch dan gradient checkpointing",valid+test,dikecualikan,"dimuat langsung di laporan Google Docs (tabel perbandingan metode dan tabel upaya negatif), belum di generator"
+final_cendol_v2,"Model final: Cendol mT5-base resep B_os5_ls pada data sesudah perbaikan, weights disimpan",valid+test,dikecualikan,"dimuat langsung di laporan Google Docs (tabel perbandingan metode, tabel hyperparameter, tabel validasi), belum di generator"

@@ -34,36 +34,43 @@ def koma(x, d=2):
 
 
 # ---------------------------------------------------------------- Gambar 7: trade-off chrF++ vs akurasi Krama Alus
-# (nomor baris, chrF++ test, akurasi Krama Alus, kelompok). Baris 1-3 dan 20 tidak punya akurasi tingkat,
-# baris 16 (lexicon post-editing) identik dengan baris 11 sehingga tidak digambar terpisah.
+# (nomor baris, chrF++ test, akurasi Krama Alus, kelompok). Baris 1-3 tidak punya akurasi tingkat,
+# baris 16 (lexicon post-editing) identik dengan baris 11 dan baris 21 (beam 8) hampir identik dengan baris 20,
+# sehingga keduanya tidak digambar terpisah. Baris 23-27 (Cendol) dari kaggle/final_cendol_v2/output/tabel5_vs_cendol.json.
+import json as _json
+_CJ = {r["no"]: r for r in _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "kaggle",
+       "final_cendol_v2", "output", "tabel5_vs_cendol.json"), encoding="utf-8"))}
 T5 = [(4, 42.05, 0.267, "ft"), (5, 54.89, 0.267, "ft"), (6, 54.92, 0.253, "ft"), (7, 55.60, 0.271, "ft"),
       (8, 58.04, 0.698, "ft"), (9, 57.09, 0.556, "ft"),
       (10, 58.30, 0.747, "mu"), (11, 58.81, 0.867, "mu"), (12, 58.86, 0.920, "mu"), (13, 60.25, 0.787, "mu"),
       (14, 59.65, 0.880, "dt"), (15, 58.16, 0.920, "dt"),
-      (17, 58.40, 0.827, "mu"), (18, 57.91, 0.893, "mu"), (19, 57.88, 0.787, "mu"), (21, 58.62, 0.867, "final")]
-T8 = [(22, 59.74, 0.880, "dt"), (23, 58.82, 0.827, "dt"), (24, 60.44, 0.853, "dt"),
-      (25, 62.78, 0.653, "ml"), (26, 61.96, 0.760, "ml")]
-KEL = {"ft": ("Fine-tuning (tahap awal)", "#4C78A8"), "mu": ("Metode usulan dan variannya", "#C0392B"),
-       "final": ("Metode usulan dan variannya", "#C0392B"), "dt": ("Data tambahan", "#2E8B57"),
+      (17, 58.40, 0.827, "mu"), (18, 57.91, 0.893, "mu"), (19, 57.88, 0.787, "mu"), (20, 58.67, 0.773, "mu"),
+      (22, 58.62, 0.867, "mu")] + [(n, _CJ[n]["chrF++"], _CJ[n]["ka"], "final" if n == 27 else "ml") for n in (23, 24, 25, 26, 27)]
+T8 = [(28, 59.74, 0.880, "dt"), (29, 58.82, 0.827, "dt"), (30, 60.44, 0.853, "dt")]
+KEL = {"ft": ("Fine-tuning (tahap awal)", "#4C78A8"), "mu": ("Metode usulan dengan M2M100 dan variannya", "#C0392B"),
+       "final": ("Cendol mT5-base", "#F58518"), "dt": ("Data tambahan", "#2E8B57"),
        "ml": ("Cendol mT5-base", "#F58518")}
 
 
 def gambar7():
     fig, (ax, az) = plt.subplots(1, 2, figsize=(7.4, 3.6), constrained_layout=True, gridspec_kw={"width_ratios": [1, 1.25]})
-    ZX, ZY = (57.5, 61.0), (0.67, 0.95)
+    ZX, ZY = (57.5, 63.5), (0.62, 0.95)
     zoff = {8: (7, -3), 10: (7, -3), 11: (7, 4), 12: (7, 2), 13: (7, -3), 14: (-14, 6), 15: (7, 2), 17: (7, 2),
-            18: (7, 2), 19: (7, 2), 21: (-26, -15), 22: (6, 6), 23: (7, -5), 24: (7, -3)}
+            18: (7, 2), 19: (7, 2), 20: (-22, -10), 22: (-15, 3), 28: (6, 6), 29: (7, -5), 30: (7, -3),
+            23: (6, 2), 24: (6, 3), 25: (-15, -3), 26: (6, -6), 27: (-30, 8)}
     for rows, mk in ((T5, "o"), (T8, "D")):
         for no, x, y, k in rows:
             col = KEL[k][1]
             for axx, big in ((ax, 46 if k == "final" else 22), (az, 95 if k == "final" else 40)):
-                axx.scatter(x, y, s=big, marker=mk, color=col, edgecolor="white", lw=0.6, zorder=3)
+                axx.scatter(x, y, s=big, marker=mk, color=col, edgecolor="black" if k == "final" else "white",
+                            lw=0.8 if k == "final" else 0.6, zorder=3)
+            lab = {27: "27 (model final)", 20: "20, 21"}.get(no, str(no))
             if ZX[0] <= x <= ZX[1] and ZY[0] <= y <= ZY[1]:
-                az.annotate("21 (model final)" if k == "final" else str(no), (x, y), xytext=zoff.get(no, (6, 2)),
+                az.annotate(lab, (x, y), xytext=zoff.get(no, (6, 2)),
                             textcoords="offset points", fontsize=7.5, fontweight="bold" if k == "final" else "normal")
             else:
                 off = {6: (5, -9), 5: (-10, 3)}.get(no, (5, 2))
-                ax.annotate(str(no), (x, y), xytext=off, textcoords="offset points", fontsize=7)
+                ax.annotate(lab, (x, y), xytext=off, textcoords="offset points", fontsize=7)
     ax.add_patch(Rectangle((ZX[0], ZY[0]), ZX[1] - ZX[0], ZY[1] - ZY[0], fill=False, ec="#555555", lw=0.8, ls="--"))
     ax.set_xlim(40, 65); ax.set_ylim(0.15, 1.0); az.set_xlim(*ZX); az.set_ylim(*ZY)
     for a in (ax, az):
@@ -72,7 +79,7 @@ def gambar7():
         a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: koma(v, 1) if v % 1 else f"{v:.0f}"))
     ax.set_ylabel("akurasi Krama Alus (75 request)")
     ax.set_title("(a) Semua varian"); az.set_title("(b) Perbesaran kotak putus-putus")
-    for lab, col in [("Fine-tuning (tahap awal)", "#4C78A8"), ("Metode usulan dan variannya", "#C0392B"),
+    for lab, col in [("Fine-tuning (tahap awal)", "#4C78A8"), ("Metode usulan dengan M2M100", "#C0392B"),
                      ("Data tambahan", "#2E8B57"), ("Cendol mT5-base", "#F58518")]:
         ax.scatter([], [], color=col, label=lab, s=22)
     ax.scatter([], [], marker="o", color="#777777", label="fixed judge (Tabel 5)", s=18)

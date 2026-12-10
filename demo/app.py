@@ -1,7 +1,8 @@
 """Demo: Machine Translation Indonesia -> Jawa dengan kontrol tingkat tutur.
 
-Model: M2M100-418M, fine-tuning pada Unggah-Ungguh (group split), atomic tag tingkat tutur,
-embedding tag diinisialisasi dari kata penanda + oversampling contoh Krama Alus + multi-task JV->JV.
+Model final: Cendol mT5-base (versi lama: M2M100-418M), fine-tuning pada Unggah-Ungguh (group split), atomic tag
+tingkat tutur (Cendol: ditambah prompt berisi nama tingkat), embedding tag diinisialisasi dari kata penanda +
+oversampling contoh Krama Alus + multi-task JV->JV. Jenis model dibaca dari demo_config.json.
 Jika demo_config.json berisi "decode": "rerank", model membuat N kandidat beam lalu memilih kandidat
 dengan skor log-prob model + lambda * log P(tingkat diminta) dari classifier reranker.
 """
@@ -26,12 +27,17 @@ NOTE = {
     "krama": "sopan ke orang yang belum akrab atau lebih tua",
     "krama_alus": "paling halus, ke orang yang sangat dihormati",
 }
-MAXLEN = 64
+MAXLEN = int(CFG.get("maxlen", 64))
+PROMPT, LVNAME = CFG.get("prompt", ""), CFG.get("level_names", {})
+MODEL_NAME = "Cendol mT5-base" if "cendol" in CFG.get("base_model", "") else "M2M100-418M"
 
 torch.set_num_threads(max(1, torch.get_num_threads()))
-tok = AutoTokenizer.from_pretrained(MODEL_DIR, src_lang=CFG["src_lang"], tgt_lang=CFG["tgt_lang"])
+_lang = {"src_lang": CFG["src_lang"], "tgt_lang": CFG["tgt_lang"]} if CFG.get("src_lang") else {}
+tok = AutoTokenizer.from_pretrained(MODEL_DIR, **_lang)
 model = AutoModelForSeq2SeqLM.from_pretrained(MODEL_DIR).float().eval()
-BOS = tok.get_lang_id(CFG["tgt_lang"]) if hasattr(tok, "get_lang_id") else tok.convert_tokens_to_ids(CFG["tgt_lang"])
+BOS = None  # Cendol (mT5) tidak memakai token bahasa
+if CFG.get("tgt_lang"):
+    BOS = tok.get_lang_id(CFG["tgt_lang"]) if hasattr(tok, "get_lang_id") else tok.convert_tokens_to_ids(CFG["tgt_lang"])
 RERANK = CFG.get("decode") == "rerank"
 if RERANK:
     NBEST, LAM = int(CFG["nbest"]), float(CFG["rerank_lambda"])
@@ -68,7 +74,7 @@ def _level_logprobs(sents):
 
 
 def _generate(text, levels):
-    sources = [f"{TAGS[l]} {text}" for l in levels]
+    sources = [f"{TAGS[l]} {PROMPT.format(lv=LVNAME.get(l, l))}{text}" for l in levels]
     if not RERANK:
         return _beam(sources, 1)
     cands = _beam(sources, NBEST)
@@ -136,7 +142,7 @@ with gr.Blocks(title="MT Indonesia → Jawa Tingkat Tutur") as demo:
     gr.Markdown(
         "# Indonesia → Jawa dengan Pilihan Tingkat Tutur\n"
         f"Ketik kalimat bahasa Indonesia, lalu pilih tingkat tutur bahasa Jawa ({LEVEL_NAMES}). "
-        "Model: **M2M100-418M** hasil fine-tuning pada dataset **Unggah-Ungguh** dengan tag tingkat tutur"
+        f"Model: **{MODEL_NAME}** hasil fine-tuning pada dataset **Unggah-Ungguh** dengan tag tingkat tutur"
         + (", ditambah *rerank* kandidat dengan classifier tingkat tutur." if RERANK else ".")
     )
     with gr.Row():

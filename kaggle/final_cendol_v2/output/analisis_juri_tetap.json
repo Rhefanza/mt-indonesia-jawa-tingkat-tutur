@@ -1,0 +1,59 @@
+{
+ "valid": {
+  "Cendol (rerank 0,5)": {
+   "chrF++": 66.14,
+   "BLEU": 42.64,
+   "ngoko": 62.78,
+   "krama": 67.68,
+   "krama_alus": 69.02,
+   "juri_tetap": 0.9886,
+   "juri_tetap_krama_alus": 0.9259
+  },
+  "M2M100 final (rerank 1,0)": {
+   "chrF++": 62.03,
+   "BLEU": 39.71,
+   "ngoko": 56.62,
+   "krama": 64.55,
+   "krama_alus": 66.7,
+   "juri_tetap": 0.9771,
+   "juri_tetap_krama_alus": 0.963
+  },
+  "selisih_chrF++_ci90": [
+   2.37,
+   5.86
+  ]
+ },
+ "test": {
+  "Cendol (rerank 0,5)": {
+   "chrF++": 62.59,
+   "BLEU": 36.21,
+   "ngoko": 60.18,
+   "krama": 64.62,
+   "krama_alus": 62.53,
+   "juri_tetap": 0.9378,
+   "juri_tetap_krama_alus": 0.8533
+  },
+  "Cendol (beam 4)": {
+   "chrF++": 62.37,
+   "BLEU": 36.06,
+   "ngoko": 59.54,
+   "krama": 64.09,
+   "krama_alus": 64.06,
+   "juri_tetap": 0.9111,
+   "juri_tetap_krama_alus": 0.7867
+  },
+  "M2M100 final (rerank 1,0)": {
+   "chrF++": 58.62,
+   "BLEU": 31.93,
+   "ngoko": 54.81,
+   "krama": 60.98,
+   "krama_alus": 60.76,
+   "juri_tetap": 0.9378,
+   "juri_tetap_krama_alus": 0.8667
+  },
+  "selisih_chrF++_ci90 Cendol - M2M100": [
+   2.27,
+   5.58
+  ]
+ }
+}

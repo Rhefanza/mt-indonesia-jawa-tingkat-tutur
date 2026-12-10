@@ -1,0 +1,278 @@
+[
+ {
+  "no": 1,
+  "nama": "Salin input",
+  "chrF++": 23.0,
+  "BLEU": 1.76,
+  "ci90": [
+   -42.57,
+   -36.72
+  ]
+ },
+ {
+  "no": 2,
+  "nama": "M2M100 zero-shot",
+  "chrF++": 19.26,
+  "BLEU": 2.56,
+  "ci90": [
+   -46.59,
+   -40.15
+  ]
+ },
+ {
+  "no": 3,
+  "nama": "NLLB zero-shot",
+  "chrF++": 27.67,
+  "BLEU": 7.43,
+  "ci90": [
+   -37.58,
+   -32.24
+  ]
+ },
+ {
+  "no": 4,
+  "nama": "M2M100 tanpa tag",
+  "chrF++": 42.05,
+  "BLEU": 18.24,
+  "ci90": [
+   -22.89,
+   -18.15
+  ]
+ },
+ {
+  "no": 5,
+  "nama": "M2M100 + tag",
+  "chrF++": 54.89,
+  "BLEU": 28.37,
+  "ci90": [
+   -9.44,
+   -5.81
+  ]
+ },
+ {
+  "no": 6,
+  "nama": "NLLB + tag",
+  "chrF++": 54.92,
+  "BLEU": 27.58,
+  "ci90": [
+   -9.87,
+   -5.61
+  ]
+ },
+ {
+  "no": 7,
+  "nama": "M2M100 tag 3 level",
+  "chrF++": 55.6,
+  "BLEU": 29.85,
+  "ci90": [
+   -8.53,
+   -5.29
+  ]
+ },
+ {
+  "no": 8,
+  "nama": "+ init + OS",
+  "chrF++": 58.04,
+  "BLEU": 31.51,
+  "ci90": [
+   -6.08,
+   -2.95
+  ]
+ },
+ {
+  "no": 9,
+  "nama": "NLLB init OS MT",
+  "chrF++": 57.09,
+  "BLEU": 30.67,
+  "ci90": [
+   -7.19,
+   -3.64
+  ]
+ },
+ {
+  "no": 10,
+  "nama": "v2 lama beam4",
+  "chrF++": 58.3,
+  "BLEU": 33.33,
+  "ci90": [
+   -6.12,
+   -2.6
+  ]
+ },
+ {
+  "no": 11,
+  "nama": "v2 lama rerank",
+  "chrF++": 58.81,
+  "BLEU": 33.46,
+  "ci90": [
+   -5.5,
+   -2.16
+  ]
+ },
+ {
+  "no": 12,
+  "nama": "v2 na ls rerank",
+  "chrF++": 58.86,
+  "BLEU": 32.78,
+  "ci90": [
+   -5.3,
+   -2.14
+  ]
+ },
+ {
+  "no": 13,
+  "nama": "NLLB v2",
+  "chrF++": 60.25,
+  "BLEU": 34.15,
+  "ci90": [
+   -4.06,
+   -0.43
+  ]
+ },
+ {
+  "no": 14,
+  "nama": "self-training",
+  "chrF++": 59.65,
+  "BLEU": 33.33,
+  "ci90": [
+   -4.43,
+   -1.42
+  ]
+ },
+ {
+  "no": 15,
+  "nama": "self-training nusax",
+  "chrF++": 58.16,
+  "BLEU": 32.37,
+  "ci90": [
+   -5.98,
+   -2.7
+  ]
+ },
+ {
+  "no": 16,
+  "nama": "post-editing",
+  "chrF++": 58.81,
+  "BLEU": 33.46,
+  "ci90": [
+   -5.5,
+   -2.16
+  ]
+ },
+ {
+  "no": 17,
+  "nama": "sebagian beam4",
+  "chrF++": 58.4,
+  "BLEU": 32.62,
+  "ci90": [
+   -5.79,
+   -2.59
+  ]
+ },
+ {
+  "no": 18,
+  "nama": "sebagian rerank",
+  "chrF++": 57.91,
+  "BLEU": 31.98,
+  "ci90": [
+   -6.22,
+   -3.14
+  ]
+ },
+ {
+  "no": 19,
+  "nama": "win typo",
+  "chrF++": 57.88,
+  "BLEU": 31.81,
+  "ci90": [
+   -6.39,
+   -3.13
+  ]
+ },
+ {
+  "no": 20,
+  "nama": "M2M final beam4",
+  "chrF++": 58.66,
+  "BLEU": 32.27,
+  "ci90": [
+   -5.57,
+   -2.12
+  ]
+ },
+ {
+  "no": 21,
+  "nama": "M2M final beam8",
+  "chrF++": 58.64,
+  "BLEU": 32.11,
+  "ci90": [
+   -5.53,
+   -2.17
+  ]
+ },
+ {
+  "no": 22,
+  "nama": "M2M100 metode usulan data final",
+  "chrF++": 58.62,
+  "BLEU": 31.93,
+  "ci90": [
+   -5.58,
+   -2.27
+  ]
+ },
+ {
+  "no": 23,
+  "nama": "Cendol nama tingkat di prompt (data sebelum perbaikan)",
+  "chrF++": 62.97,
+  "BLEU": 37.82,
+  "ci90": [
+   -0.71,
+   1.48
+  ],
+  "level_acc": 0.9022,
+  "ka": 0.76
+ },
+ {
+  "no": 24,
+  "nama": "Cendol os5 ls rerank (data sebelum perbaikan)",
+  "chrF++": 62.16,
+  "BLEU": 36.2,
+  "ci90": [
+   -1.31,
+   0.43
+  ],
+  "level_acc": 0.9156,
+  "ka": 0.8133
+ },
+ {
+  "no": 25,
+  "nama": "Cendol + data tambahan (data sebelum perbaikan)",
+  "chrF++": 62.15,
+  "BLEU": 36.36,
+  "ci90": [
+   -1.56,
+   0.65
+  ],
+  "level_acc": 0.9022,
+  "ka": 0.8
+ },
+ {
+  "no": 26,
+  "nama": "Cendol final tanpa reranking beam4",
+  "chrF++": 62.37,
+  "BLEU": 36.06,
+  "ci90": [
+   -0.71,
+   0.31
+  ],
+  "level_acc": 0.9111,
+  "ka": 0.7867
+ },
+ {
+  "no": 27,
+  "nama": "Cendol final",
+  "chrF++": 62.59,
+  "BLEU": 36.21,
+  "level_acc": 0.9378,
+  "ka": 0.8533
+ }
+]

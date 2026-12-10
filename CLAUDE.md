@@ -18,6 +18,13 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
 - `Proposal_MT_Jawa_Tingkat_Tutur.pptx` adalah proposal topik Jawa.
 
 ## Model final (demo)
+- **Sejak 2026-12-09 model final = Cendol mT5-base** (keputusan user "pakai cendol saja"), `kaggle/final_cendol_v2/`
+  (kernel private `mdevian/unggah-ungguh-final-cendol-v2`): resep B_os5_ls (prompt tingkat, oversampling KA 5, label smoothing 0,1, lr 3e-4,
+  15 epoch, micro-batch 8, gradient checkpointing, puncak 12,29 GiB tanpa OOM) pada data split-v2; epoch 10, rerank λ 0,5 (16 kandidat) dipilih di valid.
+  Weights fp32 + reranker di output kernel; demo `demo_gradio_live` version 8 memakainya. Juri tetap (`analisis.py`), vs M2M100 final:
+  valid chrF++ 66,14 vs 62,03 (CI90 2,37–5,86), juri 0,989 vs 0,977 (KA 0,926 vs 0,963); test 62,59 / 36,21 vs 58,62 / 31,93 (CI90 2,27–5,58),
+  juri 0,938 vs 0,938 (KA 0,853 vs 0,867). 1 seed; Cendol dibandingkan sesudah angka test Cendol lama terlihat (catat jujur di laporan).
+  Human evaluation 225 output tetap milik M2M100. Uraian M2M100 di bawah adalah model final sebelumnya.
 - **Sejak 2026-12-04 demo memakai `final_3lv_v2_typo_base`** (resep sama, data sesudah perbaikan typo, λ 1,0; lihat bagian Dataset).
   Uraian di bawah ini tentang model demo lama, yang angkanya dipakai di laporan.
 - **M2M100-418M** full fine-tuning, 3 tingkat (v2), dilatih di Kaggle kernel
@@ -35,7 +42,11 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
 - `kaggle/final_3lv_merge/`: M2M100 + data tambahan. Terbaik `aug_nusax` (chrF++ 60,44, ketepatan 0,92);
   NusaX membantu Ngoko, Krama Alus sintetis dari leksikon justru menurunkan ketepatan Krama Alus.
 - `kaggle/final_3lv_cendol*/`: Cendol mT5-base. chrF++ ~62 (lebih tinggi dari M2M100) tetapi Krama Alus lebih lemah;
-  pemenang valid `B_os5_ls` (61,96, ketepatan 0,90). Varian `C_merge` gagal karena CUDA OOM. Weights tidak tersimpan.
+  pemenang valid `B_os5_ls` (61,96, ketepatan 0,90). Weights tidak tersimpan, tetapi **prediksi per kalimat ada** di output kernel
+  (baru diunduh 2026-12-09 ke `output/` kedua folder). **C_merge diulang 2026-12-09** (`kaggle/final_3lv_cendol_merge/`, kernel
+  `mdevian/unggah-ungguh-final-3lv-cendol-merge`, permintaan user): proses baru, micro-batch 8 × akumulasi (gradien sama, diuji CPU), gradient
+  checkpointing; puncak 12,81 GiB, tanpa OOM. Valid skor 94,66 (rerank 2,0) < B_os5_ls 94,84 (juri kernel beda run). Test referensi lama, juri tetap:
+  C_merge 62,00 / 0,902 (KA 0,800) vs B_os5_ls 61,96 / 0,916 (KA 0,813); selisih chrF++ +0,04 (CI90 −1,28 s.d. 1,35). Data tambahan tidak membantu Cendol.
 - `kaggle/final_3lv_postedit/` (lokal, CPU): post-editing leksikon Krama → Krama Alus pada prediksi tersimpan v2.
   **Hasil negatif**: hampir tidak aktif di test (0–3 output diubah), karena output Krama Alus yang meleset tidak memuat
   kata sumber leksikon dan sebagian besar sudah berkosakata alus. Jangan dicoba ulang dalam bentuk yang sama.

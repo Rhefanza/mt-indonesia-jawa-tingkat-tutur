@@ -18,7 +18,22 @@ Demo project UAS NLP. Pengguna mengetik kalimat bahasa Indonesia, memilih tingka
 Tombol **Bandingkan 3 tingkat** menampilkan ketiga terjemahan berdampingan.
 Daftar tingkat dibaca dari `model/demo_config.json`, jadi `app.py` juga tetap bisa memuat model 4 tingkat lama.
 
-## Model di demo (3 tingkat, v2)
+## Model di demo (3 tingkat, model final sejak 2026-12-09)
+- **Cendol mT5-base** (`indonlp/cendol-mt5-base-inst`, sekitar 580 juta parameter, Apache-2.0), full fine-tuning pada
+  [Unggah-Ungguh](https://huggingface.co/datasets/JavaneseHonorifics/Unggah-Ungguh) (CC BY-NC 4.0) sesudah perbaikan typo
+  oleh penutur Jawa (train 1.395 / valid 175 / test 176).
+- Input: `<tag> Terjemahkan dari bahasa Indonesia ke bahasa Jawa {tingkat}: {kalimat}`. Embedding tag diinisialisasi dari
+  kata penanda, oversampling Krama Alus ×5, multi-task Krama → Krama Alus, label smoothing 0,1, learning rate 3e-4, fp32,
+  15 epoch (micro-batch 8 × 2 + gradient checkpointing supaya muat di T4). Checkpoint terpilih: epoch 10.
+- **Rerank saat decoding**: 16 kandidat beam, skor = log-prob model + 0,5 × log P(tingkat diminta) dari
+  `w11wo/javanese-roberta-small` (λ dipilih di valid). Penilai tingkat sengaja classifier lain (`w11wo/javanese-distilbert-small`).
+- Weights di output kernel Kaggle `mdevian/unggah-ungguh-final-cendol-v2` (`kaggle/final_cendol_v2/`).
+  `app.py` membaca jenis model dari `model/demo_config.json`, jadi weights M2M100 lama juga tetap bisa dimuat.
+- Hasil (1 seed, juri tetap, referensi sesudah perbaikan): valid chrF++ 66,14 (M2M100 62,03); test chrF++ 62,59 · BLEU 36,21 ·
+  ketepatan tingkat 0,938 · Krama Alus 0,853 (M2M100 dengan resep sama: 58,62 · 31,93 · 0,938 · 0,867). Selisih chrF++ test
+  +3,97 (bootstrap group CI90 2,27–5,58). Output Cendol belum dievaluasi penutur.
+
+### Model demo sebelumnya: M2M100-418M (3 tingkat, v2)
 - **M2M100-418M**, full fine-tuning pada dataset
   [Unggah-Ungguh](https://huggingface.co/datasets/JavaneseHonorifics/Unggah-Ungguh) (CC BY-NC 4.0),
   hanya baris Ngoko, Krama, Krama Alus (train 1.395 / valid 175 / test 176).
@@ -81,6 +96,7 @@ hanya data latih yang berbeda. Angka test dengan decoding pemenang valid tiap va
 
 **Cendol mT5-base** (`indonlp/cendol-mt5-base-inst`, 580M, Apache-2.0) sebagai pengganti M2M100.
 Tag tingkat ditambah instruksi teks: `<tag> Terjemahkan dari bahasa Indonesia ke bahasa Jawa: ...`; fp32.
+Angka tabel ini dari juri kernel masing-masing run, referensi sebelum perbaikan typo.
 
 | Kernel | Varian | chrF++ | BLEU | Ketepatan tingkat | Krama Alus |
 |---|---|---|---|---|---|
@@ -89,11 +105,14 @@ Tag tingkat ditambah instruksi teks: `<tag> Terjemahkan dari bahasa Indonesia ke
 | `final_3lv_cendol_tune` | `ref` (lr 3e-4, rerank 16 kandidat) | 61,38 | 35,63 | 0,90 | 0,77 |
 | | `A_lvprompt` (nama tingkat disebut di instruksi) | **62,78** | **37,67** | 0,86 | 0,65 |
 | | `B_os5_ls` (A + oversampling ×5 + label smoothing 0,1; pemenang valid) | 61,96 | 35,94 | 0,90 | 0,76 |
-| | `C_merge` (B + data tambahan) | gagal: CUDA out of memory | | | |
+| `final_3lv_cendol_merge` | `C_merge` (B + data tambahan; diulang dengan micro-batch) | 62,00 | – | 0,90* | 0,80* |
+| `final_cendol_v2` | `B_os5_ls` pada data sesudah perbaikan (**model final**) | 62,59 | 36,21 | 0,94* | 0,85* |
+
+\* juri tetap. Baris `final_cendol_v2` memakai referensi sesudah perbaikan.
 
 - Cendol menerjemahkan lebih baik (chrF++ sekitar +3 dibanding M2M100), tetapi lebih jarang menuruti tag Krama Alus.
 - `output_run1_bug/` adalah run pertama yang rusak (train loss > 200, chrF++ sekitar 15); hasilnya diganti oleh `output/`.
-- Weights Cendol tidak tersimpan; angka diambil dari summary di log kernel.
+- Weights Cendol run `final_3lv_cendol*` tidak tersimpan (prediksi per kalimat ada di `output/`); weights model final ada di output kernel `final_cendol_v2`.
 
 **Post-editing leksikon Krama → Krama Alus** (`kaggle/final_3lv_postedit/`, dijalankan lokal di CPU, tanpa training MT).
 Output model demo yang diminta Krama Alus diedit dengan leksikon dari train; pemicu memakai reranker, bukan juri.

@@ -1,0 +1,294 @@
+{
+ "levels": [
+  "ngoko",
+  "krama",
+  "krama_alus"
+ ],
+ "hparams": {
+  "epochs": 15,
+  "os": 3,
+  "bs": 16,
+  "lr": 5e-05,
+  "warmup": 0.1,
+  "seed": 42,
+  "maxlen": 96,
+  "ctrl_weight": 30.0,
+  "nbest": 8,
+  "lams": [
+   0.5,
+   1.0,
+   2.0,
+   4.0
+  ]
+ },
+ "judge": {
+  "base": "w11wo/javanese-distilbert-small",
+  "acc_valid": 0.9486,
+  "per_class_acc_valid": {
+   "ngoko": 0.9865,
+   "krama": 1.0,
+   "krama_alus": 0.7037
+  },
+  "acc_test": 0.9318,
+  "per_class_acc_test": {
+   "ngoko": 0.9867,
+   "krama": 0.973,
+   "krama_alus": 0.6667
+  }
+ },
+ "reranker": {
+  "base": "w11wo/javanese-roberta-small",
+  "acc_valid": 0.9657,
+  "per_class_acc_valid": {
+   "ngoko": 0.9865,
+   "krama": 0.973,
+   "krama_alus": 0.8889
+  },
+  "acc_test": 0.9261,
+  "per_class_acc_test": {
+   "ngoko": 0.9733,
+   "krama": 0.9865,
+   "krama_alus": 0.6296
+  }
+ },
+ "runs": {
+  "cendol_lr5e-5": {
+   "best_epoch": 14,
+   "best_decode": "rerank0.5",
+   "valid_score": 90.98,
+   "valid": {
+    "beam4": {
+     "score": 89.1,
+     "chrF++": 61.16,
+     "ctrl": 0.9314,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9865,
+      "krama_alus": 0.5926
+     }
+    },
+    "rerank0.5": {
+     "score": 90.98,
+     "chrF++": 62.18,
+     "ctrl": 0.96,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.7407
+     }
+    },
+    "rerank1.0": {
+     "score": 90.97,
+     "chrF++": 62.0,
+     "ctrl": 0.9657,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.7778
+     }
+    },
+    "rerank2.0": {
+     "score": 90.87,
+     "chrF++": 61.73,
+     "ctrl": 0.9714,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.8148
+     }
+    },
+    "rerank4.0": {
+     "score": 90.9,
+     "chrF++": 61.76,
+     "ctrl": 0.9714,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.8148
+     }
+    }
+   },
+   "test_beam4": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      58.74,
+      33.78
+     ],
+     "krama": [
+      53.69,
+      25.17
+     ],
+     "krama_alus": [
+      59.32,
+      32.47
+     ],
+     "all": [
+      56.62,
+      29.98
+     ]
+    },
+    "control_acc": 0.7556,
+    "control_per_level": {
+     "ngoko": 0.9867,
+     "krama": 0.8667,
+     "krama_alus": 0.4133
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.12,
+     "ngoko=krama": 0.0
+    }
+   },
+   "test_rerank0.5": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      58.45,
+      33.96
+     ],
+     "krama": [
+      54.21,
+      25.67
+     ],
+     "krama_alus": [
+      59.35,
+      31.96
+     ],
+     "all": [
+      56.75,
+      30.19
+     ]
+    },
+    "control_acc": 0.8044,
+    "control_per_level": {
+     "ngoko": 0.9867,
+     "krama": 0.9333,
+     "krama_alus": 0.4933
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.04,
+     "ngoko=krama": 0.0
+    }
+   }
+  },
+  "cendol_lr3e-4": {
+   "best_epoch": 12,
+   "best_decode": "rerank4.0",
+   "valid_score": 93.86,
+   "valid": {
+    "beam4": {
+     "score": 93.6,
+     "chrF++": 65.15,
+     "ctrl": 0.9486,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9865,
+      "krama_alus": 0.7037
+     }
+    },
+    "rerank0.5": {
+     "score": 93.67,
+     "chrF++": 64.87,
+     "ctrl": 0.96,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.7407
+     }
+    },
+    "rerank1.0": {
+     "score": 93.67,
+     "chrF++": 64.87,
+     "ctrl": 0.96,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.7407
+     }
+    },
+    "rerank2.0": {
+     "score": 93.68,
+     "chrF++": 64.71,
+     "ctrl": 0.9657,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.7778
+     }
+    },
+    "rerank4.0": {
+     "score": 93.86,
+     "chrF++": 64.72,
+     "ctrl": 0.9714,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.8148
+     }
+    }
+   },
+   "test_beam4": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      59.67,
+      35.23
+     ],
+     "krama": [
+      63.51,
+      37.28
+     ],
+     "krama_alus": [
+      61.3,
+      33.65
+     ],
+     "all": [
+      61.69,
+      35.86
+     ]
+    },
+    "control_acc": 0.8089,
+    "control_per_level": {
+     "ngoko": 1.0,
+     "krama": 0.96,
+     "krama_alus": 0.4667
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.0267,
+     "ngoko=krama": 0.0133
+    }
+   },
+   "test_rerank4.0": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      59.77,
+      35.55
+     ],
+     "krama": [
+      63.43,
+      37.1
+     ],
+     "krama_alus": [
+      60.93,
+      33.63
+     ],
+     "all": [
+      61.64,
+      35.91
+     ]
+    },
+    "control_acc": 0.8533,
+    "control_per_level": {
+     "ngoko": 1.0,
+     "krama": 0.96,
+     "krama_alus": 0.6
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.0,
+     "ngoko=krama": 0.0
+    }
+   }
+  }
+ },
+ "winner": {
+  "variant": "cendol_lr3e-4",
+  "decode": "rerank4.0"
+ }
+}

@@ -1,0 +1,454 @@
+{
+ "levels": [
+  "ngoko",
+  "krama",
+  "krama_alus"
+ ],
+ "extra_data": {
+  "lexicon_reliable": 57,
+  "aug_rows": 213,
+  "valid_pairs": 26,
+  "valid_chrF++_copy_krama": 55.24,
+  "valid_chrF++_substituted": 70.66,
+  "nusax_rows": 420
+ },
+ "hparams": {
+  "epochs": 15,
+  "os": 3,
+  "bs": 16,
+  "lr": 5e-05,
+  "warmup": 0.1,
+  "seed": 42,
+  "maxlen": 128,
+  "ctrl_weight": 30.0,
+  "nbest": 16,
+  "lams": [
+   0.5,
+   1.0,
+   2.0,
+   4.0,
+   8.0,
+   16.0
+  ]
+ },
+ "judge": {
+  "base": "w11wo/javanese-distilbert-small",
+  "acc_valid": 0.96,
+  "per_class_acc_valid": {
+   "ngoko": 0.9865,
+   "krama": 0.9865,
+   "krama_alus": 0.8148
+  },
+  "acc_test": 0.9602,
+  "per_class_acc_test": {
+   "ngoko": 1.0,
+   "krama": 0.973,
+   "krama_alus": 0.8148
+  }
+ },
+ "reranker": {
+  "base": "w11wo/javanese-roberta-small",
+  "acc_valid": 0.9657,
+  "per_class_acc_valid": {
+   "ngoko": 0.9865,
+   "krama": 0.973,
+   "krama_alus": 0.8889
+  },
+  "acc_test": 0.9261,
+  "per_class_acc_test": {
+   "ngoko": 0.9733,
+   "krama": 0.9865,
+   "krama_alus": 0.6296
+  }
+ },
+ "runs": {
+  "ref": {
+   "best_epoch": 15,
+   "best_decode": "rerank16.0",
+   "valid_score": 94.26,
+   "valid": {
+    "beam4": {
+     "score": 93.97,
+     "chrF++": 65.17,
+     "ctrl": 0.96,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.8148
+     }
+    },
+    "rerank0.5": {
+     "score": 94.02,
+     "chrF++": 65.05,
+     "ctrl": 0.9657,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.8519
+     }
+    },
+    "rerank1.0": {
+     "score": 94.04,
+     "chrF++": 65.07,
+     "ctrl": 0.9657,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.8519
+     }
+    },
+    "rerank2.0": {
+     "score": 93.9,
+     "chrF++": 64.93,
+     "ctrl": 0.9657,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.8519
+     }
+    },
+    "rerank4.0": {
+     "score": 93.96,
+     "chrF++": 64.82,
+     "ctrl": 0.9714,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.8889
+     }
+    },
+    "rerank8.0": {
+     "score": 94.19,
+     "chrF++": 64.71,
+     "ctrl": 0.9829,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.8889
+     }
+    },
+    "rerank16.0": {
+     "score": 94.26,
+     "chrF++": 64.77,
+     "ctrl": 0.9829,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 1.0,
+      "krama_alus": 0.8889
+     }
+    }
+   },
+   "test_beam4": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      60.56,
+      35.77
+     ],
+     "krama": [
+      64.53,
+      38.51
+     ],
+     "krama_alus": [
+      60.26,
+      32.12
+     ],
+     "all": [
+      62.31,
+      36.37
+     ]
+    },
+    "control_acc": 0.8711,
+    "control_per_level": {
+     "ngoko": 1.0,
+     "krama": 0.9333,
+     "krama_alus": 0.68
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.04,
+     "ngoko=krama": 0.0133
+    }
+   },
+   "test_rerank16.0": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      60.25,
+      35.84
+     ],
+     "krama": [
+      63.35,
+      36.87
+     ],
+     "krama_alus": [
+      58.58,
+      31.73
+     ],
+     "all": [
+      61.38,
+      35.63
+     ]
+    },
+    "control_acc": 0.9022,
+    "control_per_level": {
+     "ngoko": 1.0,
+     "krama": 0.9333,
+     "krama_alus": 0.7733
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.0,
+     "ngoko=krama": 0.0
+    }
+   }
+  },
+  "A_lvprompt": {
+   "best_epoch": 15,
+   "best_decode": "beam4",
+   "valid_score": 94.57,
+   "valid": {
+    "beam4": {
+     "score": 94.57,
+     "chrF++": 65.26,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.9259
+     }
+    },
+    "rerank0.5": {
+     "score": 93.79,
+     "chrF++": 64.65,
+     "ctrl": 0.9714,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.8889
+     }
+    },
+    "rerank1.0": {
+     "score": 93.83,
+     "chrF++": 64.68,
+     "ctrl": 0.9714,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.8889
+     }
+    },
+    "rerank2.0": {
+     "score": 94.02,
+     "chrF++": 64.71,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9865,
+      "krama_alus": 0.8889
+     }
+    },
+    "rerank4.0": {
+     "score": 94.02,
+     "chrF++": 64.53,
+     "ctrl": 0.9829,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9865,
+      "krama_alus": 0.9259
+     }
+    },
+    "rerank8.0": {
+     "score": 93.59,
+     "chrF++": 64.28,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.9259
+     }
+    },
+    "rerank16.0": {
+     "score": 93.73,
+     "chrF++": 64.24,
+     "ctrl": 0.9829,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9865,
+      "krama_alus": 0.9259
+     }
+    }
+   },
+   "test_beam4": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      61.83,
+      38.02
+     ],
+     "krama": [
+      63.97,
+      38.47
+     ],
+     "krama_alus": [
+      61.66,
+      34.48
+     ],
+     "all": [
+      62.78,
+      37.67
+     ]
+    },
+    "control_acc": 0.8622,
+    "control_per_level": {
+     "ngoko": 1.0,
+     "krama": 0.9333,
+     "krama_alus": 0.6533
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.0133,
+     "ngoko=krama": 0.0
+    }
+   }
+  },
+  "B_os5_ls": {
+   "best_epoch": 8,
+   "best_decode": "rerank8.0",
+   "valid_score": 94.84,
+   "valid": {
+    "beam4": {
+     "score": 94.56,
+     "chrF++": 65.76,
+     "ctrl": 0.96,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9459,
+      "krama_alus": 0.8889
+     }
+    },
+    "rerank0.5": {
+     "score": 94.81,
+     "chrF++": 65.5,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9595,
+      "krama_alus": 0.963
+     }
+    },
+    "rerank1.0": {
+     "score": 94.78,
+     "chrF++": 65.47,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9595,
+      "krama_alus": 0.963
+     }
+    },
+    "rerank2.0": {
+     "score": 94.68,
+     "chrF++": 65.36,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9595,
+      "krama_alus": 0.963
+     }
+    },
+    "rerank4.0": {
+     "score": 94.73,
+     "chrF++": 65.41,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.9595,
+      "krama_alus": 0.963
+     }
+    },
+    "rerank8.0": {
+     "score": 94.84,
+     "chrF++": 65.36,
+     "ctrl": 0.9829,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.963
+     }
+    },
+    "rerank16.0": {
+     "score": 94.39,
+     "chrF++": 65.07,
+     "ctrl": 0.9771,
+     "ctrl_lv": {
+      "ngoko": 1.0,
+      "krama": 0.973,
+      "krama_alus": 0.9259
+     }
+    }
+   },
+   "test_beam4": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      59.03,
+      34.81
+     ],
+     "krama": [
+      64.62,
+      38.9
+     ],
+     "krama_alus": [
+      62.81,
+      34.6
+     ],
+     "all": [
+      62.2,
+      36.54
+     ]
+    },
+    "control_acc": 0.8889,
+    "control_per_level": {
+     "ngoko": 1.0,
+     "krama": 0.92,
+     "krama_alus": 0.7467
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.04,
+     "ngoko=krama": 0.0133
+    }
+   },
+   "test_rerank8.0": {
+    "chrF++/BLEU": {
+     "ngoko": [
+      59.27,
+      34.84
+     ],
+     "krama": [
+      64.65,
+      37.6
+     ],
+     "krama_alus": [
+      60.82,
+      34.25
+     ],
+     "all": [
+      61.96,
+      35.94
+     ]
+    },
+    "control_acc": 0.8978,
+    "control_per_level": {
+     "ngoko": 1.0,
+     "krama": 0.9333,
+     "krama_alus": 0.76
+    },
+    "identical_rate": {
+     "krama=krama_alus": 0.0,
+     "ngoko=krama": 0.0
+    }
+   }
+  },
+  "C_merge": {
+   "error": "OutOfMemoryError('CUDA out of memory. Tried to allocate 994.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 966.81 MiB is free. Including non-PyTorch memory, this process has 13.62 GiB memory in use. Of the allocated memory 13.26 GiB is allocated by PyTorch, and 221.99 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')"
+  }
+ },
+ "winner": {
+  "variant": "B_os5_ls",
+  "decode": "rerank8.0"
+ }
+}

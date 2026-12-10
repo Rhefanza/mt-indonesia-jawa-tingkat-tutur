@@ -28,7 +28,7 @@ satu kode bahasa Jawa dan tidak bisa diatur tingkatnya.
 <krama_alus> Mbak Srini makan pecel ...
         │
         ▼
-M2M100-418M (fine-tuning) ──► 8 candidate terjemahan (beam search)
+Cendol mT5-base (fine-tuning) ──► 16 candidate terjemahan (beam search)
         │
         ▼
 Reranker RoBERTa bahasa Jawa: skor = log-prob model + λ × log P(tingkat yang diminta)
@@ -38,8 +38,10 @@ Terjemahan terpilih
 ```
 
 - **Level tag** (`<ngoko>`, `<krama>`, `<krama_alus>`) di depan kalimat sumber menentukan tingkat output.
-  Embedding tag diinisialisasi dari kata penanda tiap tingkat.
-- Training: oversampling Krama Alus, multi-task Krama → Krama Alus, checkpoint dipilih di validation set.
+  Embedding tag diinisialisasi dari kata penanda tiap tingkat. Pada Cendol, nama tingkat juga ditulis di prompt
+  ("Terjemahkan dari bahasa Indonesia ke bahasa Jawa Krama Alus: ...").
+- Metode dikembangkan dulu pada M2M100-418M, lalu diterapkan pada Cendol mT5-base yang menjadi model final.
+- Training: oversampling Krama Alus (×5 pada Cendol), label smoothing, multi-task Krama → Krama Alus, checkpoint dipilih di validation set.
 - **Reranking** saat decoding memakai classifier `w11wo/javanese-roberta-small`. Ketepatan tingkat dinilai oleh
   classifier lain (`w11wo/javanese-distilbert-small`, ensemble 3 seed) supaya angka evaluasi tidak naik palsu.
 
@@ -50,32 +52,35 @@ Test set 176 kalimat (Unggah-Ungguh, dibagi per group supaya bebas data leakage)
 | Model | chrF++ | BLEU | Level accuracy | Krama Alus |
 |---|---|---|---|---|
 | Zero-shot terbaik | 27,67 | – | – | – |
-| **Model final** | **58,62** | **31,93** | **0,938** | **0,867** |
+| M2M100-418M + metode yang sama | 58,62 | 31,93 | 0,938 | 0,867 |
+| **Model final (Cendol mT5-base)** | **62,59** | **36,21** | **0,938** | **0,853** |
 
-- Model final dibandingkan juga dengan NLLB-600M, Cendol mT5-base, Qwen3-4B, Gemma-3-4B, self-training, dan
-  post-editing. Tidak ada varian yang chrF++-nya lebih tinggi secara signifikan.
-- Human evaluation pada 225 output: tingkat tutur sesuai pada **92,9 %** output, tetapi makna benar hanya pada
-  **24,4 %** output. Masalah utama yang tersisa adalah **makna dan kosakata**, bukan kontrol tingkat.
+- Cendol unggul chrF++ 3,97 poin atas M2M100 (bootstrap confidence interval 90 %: 2,27 sampai 5,58), dengan level
+  accuracy yang sama. Model final dipilih di validation set (chrF++ 66,14 vs 62,03). Pembanding lain: NLLB-600M,
+  Qwen3-4B, Gemma-3-4B, self-training, dan post-editing.
+- Human evaluation pada 225 output **M2M100**: tingkat tutur sesuai pada **92,9 %** output, tetapi makna benar hanya
+  pada **24,4 %** output. Masalah utama yang tersisa adalah **makna dan kosakata**, bukan kontrol tingkat. Output
+  Cendol belum dievaluasi manusia.
 
 ### Contoh output (test set, apa adanya)
 
 | Input | Tingkat | Output model | Referensi |
 |---|---|---|---|
-| Apa betul namamu Sudarsana? | Ngoko | Apa bener namanmu Sudarsana? | Apa bener jenengmu Sudarsana? |
-| | Krama | Menapa leres asman sampeyan Sudarsana? | Menapa leres nama sampeyan Sudarsana? |
-| | Krama Alus | Menapa leres asman panjenengan Sudarsana? | Menapa leres asma panjenengan Sudarsana? |
-| Mbak Srini makan pecel dengan ajang pincuk. | Ngoko | Mbak Srini mangan pecel karo ajang pincuk. | Mbak Srini mangan pecel ajange pincuk. |
-| | Krama | Mbak Srini nedha pecel kaliyan ajeng pincuk. | Mbak Srini nedha pecel ajangipun pincuk. |
-| | Krama Alus | Mbak Srini dhahar pecel kaliyan unjukan pincuk. | Mbak Srini dhahar pecel ambengipun pincuk. |
+| Apa betul namamu Sudarsana? | Ngoko | Apa bener jenengmu Sudarsana? | Apa bener jenengmu Sudarsana? |
+| | Krama | Menapa leres asma sampeyan Sudarsana? | Menapa leres nama sampeyan Sudarsana? |
+| | Krama Alus | Menapa leres asma panjenengan Sudarsana? | Menapa leres asma panjenengan Sudarsana? |
+| Mbak Srini makan pecel dengan ajang pincuk. | Ngoko | Mbak Srini mangan pecel karo ajang pincang. | Mbak Srini mangan pecel ajange pincuk. |
+| | Krama | Mbak Srini nedha pecel kaliyan ajang pincang. | Mbak Srini nedha pecel ajangipun pincuk. |
+| | Krama Alus | Mbak Srini dhahar pecel kaliyan ajang beksa. | Mbak Srini dhahar pecel ambengipun pincuk. |
 
 Kata kerja berganti sesuai tingkat (*mangan* → *nedha* → *dhahar*), tetapi masih ada kata yang salah, misalnya
-*unjukan* ("minuman") di baris terakhir.
+*pincang* dan *beksa* ("tari") menggantikan *pincuk*.
 
 ## Keterbatasan
 
 - Data kecil (1.746 kalimat pendek untuk 3 tingkat); kalimat panjang, teknis, atau dialek masih lemah.
 - Krama Alus paling sering meleset, dan kesalahan makna tidak tertangkap oleh metrik tingkat.
-- Hasil model final berasal dari 1 seed.
+- Hasil model final berasal dari 1 seed, dan output Cendol belum diperiksa penutur Jawa.
 - Dataset berlisensi CC BY-NC 4.0, jadi model dan demo hanya untuk riset dan perkuliahan.
 
 ## Struktur repo
