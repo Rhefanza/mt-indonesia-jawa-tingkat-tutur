@@ -131,7 +131,7 @@ File ini memuat hasil lengkap eksperimen M2M100 dan NLLB yang tidak dimuat rinci
 | Salin input apa adanya | 23,00 | 1,78 | 23,72 | 22,46 | 22,59 |
 | M2M100 zero-shot | 20,71 | 3,03 | 22,54 | 19,57 | 18,93 |
 | Fine-tuning, Unggah-Ungguh saja | 49,55 | 27,11 | 49,43 | 48,96 | 51,50 |
-| Fine-tuning + data tambahan (demo) | 52,92 | 31,11 | 52,44 | 53,74 | 51,98 |
+| Fine-tuning + data tambahan (demo lama, diganti Cendol tanpa data tambahan) | 52,92 | 31,11 | 52,44 | 53,74 | 51,98 |
 
 ## Tabel L10. Konfigurasi M2M100 (metode usulan, data sesudah perbaikan)
 
@@ -160,3 +160,4 @@ File ini memuat hasil lengkap eksperimen M2M100 dan NLLB yang tidak dimuat rinci
 - Konfigurasi M2M100 dipertahankan sesudah angka test tersedia, walaupun pada data sebagian diperbaiki varian dengan Ngoko Alus dan label smoothing sedikit unggul di validation set.
 - Learning curve M2M100 (valid): 48,09; 55,57; 59,64; 62,66 untuk 25, 50, 75, dan 100% data. Rincian: `kaggle/learning_curve_v2` dan `kaggle/lc_kontrol_langkah_v1`.
 - Human evaluation M2M100: Spearman sentence chrF++ dan nilai makna 0,43; OOV sumber dan makna -0,26.
+- Tabel 9 laporan (data tambahan dan LLM pada validation set) dihitung ulang dengan reference sesudah perbaikan data dan fixed judge yang sama, sehingga angkanya sedikit berbeda dari tabel validation di lampiran ini. Kode: `kaggle/final_cendol_v2/analisis_alternatif.py`.

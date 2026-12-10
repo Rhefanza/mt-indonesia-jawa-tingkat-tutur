@@ -1,0 +1,50 @@
+{
+ "all": {
+  "n": 176,
+  "tanpa": 62.16,
+  "dengan": 62.15,
+  "selisih": -0.01,
+  "ci90": [
+   -1.32,
+   1.29
+  ],
+  "level_accuracy_tanpa": 0.916,
+  "level_accuracy_dengan": 0.902
+ },
+ "ngoko": {
+  "n": 75,
+  "tanpa": 59.4,
+  "dengan": 60.54,
+  "selisih": 1.14,
+  "ci90": [
+   -0.87,
+   2.98
+  ],
+  "level_accuracy_tanpa": 0.973,
+  "level_accuracy_dengan": 0.987
+ },
+ "krama": {
+  "n": 74,
+  "tanpa": 64.78,
+  "dengan": 63.66,
+  "selisih": -1.12,
+  "ci90": [
+   -2.73,
+   0.4
+  ],
+  "level_accuracy_tanpa": 0.96,
+  "level_accuracy_dengan": 0.92
+ },
+ "krama_alus": {
+  "n": 27,
+  "tanpa": 61.37,
+  "dengan": 61.7,
+  "selisih": 0.33,
+  "ci90": [
+   -2.87,
+   3.66
+  ],
+  "level_accuracy_tanpa": 0.813,
+  "level_accuracy_dengan": 0.8
+ }
+}

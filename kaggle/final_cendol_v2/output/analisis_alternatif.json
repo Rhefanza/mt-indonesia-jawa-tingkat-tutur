@@ -1,0 +1,183 @@
+{
+ "Cendol final": {
+  "chrF++": {
+   "all": 66.14,
+   "ngoko": 62.78,
+   "krama": 67.68,
+   "krama_alus": 69.02
+  },
+  "level_accuracy": {
+   "all": 0.989,
+   "ngoko": 1.0,
+   "krama": 1.0,
+   "krama_alus": 0.926
+  },
+  "selisih_vs_final": 0.0,
+  "ci90": [
+   0.0,
+   0.0
+  ]
+ },
+ "Cendol + NusaX + Krama Alus sintetis": {
+  "chrF++": {
+   "all": 66.1,
+   "ngoko": 63.55,
+   "krama": 67.11,
+   "krama_alus": 68.68
+  },
+  "level_accuracy": {
+   "all": 0.971,
+   "ngoko": 1.0,
+   "krama": 0.959,
+   "krama_alus": 0.926
+  },
+  "selisih_vs_final": -0.04,
+  "ci90": [
+   -1.03,
+   0.97
+  ]
+ },
+ "M2M100": {
+  "chrF++": {
+   "all": 62.37,
+   "ngoko": 56.73,
+   "krama": 64.53,
+   "krama_alus": 68.39
+  },
+  "level_accuracy": {
+   "all": 0.994,
+   "ngoko": 1.0,
+   "krama": 0.986,
+   "krama_alus": 1.0
+  },
+  "selisih_vs_final": -3.77,
+  "ci90": [
+   -5.6,
+   -2.05
+  ]
+ },
+ "M2M100 + NusaX + NusaTranslation": {
+  "chrF++": {
+   "all": 63.57,
+   "ngoko": 60.24,
+   "krama": 64.65,
+   "krama_alus": 67.66
+  },
+  "level_accuracy": {
+   "all": 0.989,
+   "ngoko": 1.0,
+   "krama": 1.0,
+   "krama_alus": 0.926
+  },
+  "selisih_vs_final": -2.56,
+  "ci90": [
+   -3.98,
+   -1.13
+  ],
+  "selisih_vs_tanpa_data_tambahan": [
+   1.21,
+   -0.06,
+   2.51
+  ]
+ },
+ "M2M100 + NusaX + NusaTranslation + NgokoKrama": {
+  "chrF++": {
+   "all": 65.17,
+   "ngoko": 61.86,
+   "krama": 65.97,
+   "krama_alus": 69.77
+  },
+  "level_accuracy": {
+   "all": 0.977,
+   "ngoko": 1.0,
+   "krama": 0.959,
+   "krama_alus": 0.963
+  },
+  "selisih_vs_final": -0.97,
+  "ci90": [
+   -2.54,
+   0.59
+  ],
+  "selisih_vs_tanpa_data_tambahan": [
+   2.8,
+   1.12,
+   4.64
+  ]
+ },
+ "Qwen3-4B zero-shot": {
+  "chrF++": {
+   "all": 21.64,
+   "ngoko": 24.67,
+   "krama": 19.61,
+   "krama_alus": 20.35
+  },
+  "level_accuracy": {
+   "all": 0.4,
+   "ngoko": 0.838,
+   "krama": 0.095,
+   "krama_alus": 0.037
+  },
+  "selisih_vs_final": -44.5,
+  "ci90": [
+   -48.19,
+   -40.66
+  ]
+ },
+ "Qwen3-4B tiga contoh": {
+  "chrF++": {
+   "all": 35.78,
+   "ngoko": 37.68,
+   "krama": 33.41,
+   "krama_alus": 37.66
+  },
+  "level_accuracy": {
+   "all": 0.754,
+   "ngoko": 1.0,
+   "krama": 0.595,
+   "krama_alus": 0.519
+  },
+  "selisih_vs_final": -30.35,
+  "ci90": [
+   -33.65,
+   -27.08
+  ]
+ },
+ "Gemma-3-4B zero-shot": {
+  "chrF++": {
+   "all": 24.59,
+   "ngoko": 28.23,
+   "krama": 21.84,
+   "krama_alus": 23.78
+  },
+  "level_accuracy": {
+   "all": 0.543,
+   "ngoko": 0.959,
+   "krama": 0.243,
+   "krama_alus": 0.222
+  },
+  "selisih_vs_final": -41.54,
+  "ci90": [
+   -44.93,
+   -38.18
+  ]
+ },
+ "Gemma-3-4B tiga contoh": {
+  "chrF++": {
+   "all": 37.53,
+   "ngoko": 39.51,
+   "krama": 36.44,
+   "krama_alus": 36.02
+  },
+  "level_accuracy": {
+   "all": 0.851,
+   "ngoko": 0.959,
+   "krama": 0.797,
+   "krama_alus": 0.704
+  },
+  "selisih_vs_final": -28.61,
+  "ci90": [
+   -31.52,
+   -25.62
+  ]
+ }
+}
