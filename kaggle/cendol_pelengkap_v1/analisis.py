@@ -1,6 +1,6 @@
 """Analisis cendol_pelengkap_v1: (A) Jawa -> Indonesia di test, bootstrap per group CI90; (B) learning curve Cendol di valid, fixed judge.
 Jalankan dari root repo: py -3.12 kaggle/cendol_pelengkap_v1/analisis.py"""
-import json, sys
+import json, random, re, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")
 import juri_tetap as J
@@ -46,5 +46,15 @@ for k, p in V.items():
 f = P["f100"]
 assert all((P[k].javanese.values == f.javanese.values).all() for k in P)
 res["lc_selisih_ci90"] = {f"f100 - {k}": boot(*[x["rerank0.5"].astype(str).to_numpy(object) for x in (f, P[k])], f.javanese.to_numpy(object), f.group.to_numpy()) for k in P if k != "f100"}
+# OOV: proporsi token reference valid yang tidak pernah muncul di sisi Jawa subset train (subset sama dengan buat_notebook.py bagian B)
+TR, VA = J.load3("train"), J.load3("valid"); tok = lambda t: re.findall(r"\w+", str(t).lower()); REF = [w for t in VA.javanese for w in tok(t)]
+g_ka = sorted(TR.loc[TR.level == "krama_alus", "group"].unique()); g_no = [g for g in sorted(TR.group.unique()) if g not in set(g_ka)]
+for k in res["lc"]:
+    if k == "f100": t = TR
+    else:
+        frac, rng = int(k[1:4]) / 100, random.Random(int(k[-1])); pk, pn = g_ka[:], g_no[:]; rng.shuffle(pk); rng.shuffle(pn)
+        t = TR[TR.group.isin(set(pk[:round(frac * len(pk))]) | set(pn[:round(frac * len(pn))]))]
+    voc = {w for x in t.javanese for w in tok(x)}
+    res["lc"][k] |= {"n_kalimat_train": len(t), "oov_token_reference": round(float(np.mean([w not in voc for w in REF])), 4)}
 json.dump(res, open(f"{O}/analisis.json", "w"), indent=1, ensure_ascii=False)
 for k in res: print("==", k); [print(" ", a, b) for a, b in res[k].items()]
