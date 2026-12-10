@@ -1,0 +1,228 @@
+{
+ "bentuk_typo": 97,
+ "Cendol": {
+  "sebelum": {
+   "varian": "B_os5_ls_rerank8.0",
+   "chrF++": [
+    62.16,
+    59.4,
+    64.78,
+    61.37
+   ],
+   "bleu": 36.2,
+   "level_accuracy_225": 0.916,
+   "output_memuat_typo": 2,
+   "typo": [
+    "dado",
+    "unjukkan"
+   ]
+  },
+  "sesudah": {
+   "varian": "B_os5_ls_rerank0.5",
+   "chrF++": [
+    62.59,
+    60.18,
+    64.62,
+    62.53
+   ],
+   "bleu": 36.21,
+   "level_accuracy_225": 0.938,
+   "output_memuat_typo": 0,
+   "typo": []
+  },
+  "output_test_sama": 59,
+  "selisih": {
+   "all": [
+    0.43,
+    -0.43,
+    1.31
+   ],
+   "ngoko": [
+    0.78,
+    -0.79,
+    2.27
+   ],
+   "krama": [
+    -0.16,
+    -1.48,
+    1.15
+   ],
+   "krama_alus": [
+    1.16,
+    -1.46,
+    3.6
+   ]
+  }
+ },
+ "Cendol tanpa reranking": {
+  "sebelum": {
+   "varian": "B_os5_ls_beam4",
+   "chrF++": [
+    62.4,
+    59.16,
+    64.75,
+    63.38
+   ],
+   "bleu": 36.77,
+   "level_accuracy_225": 0.911,
+   "output_memuat_typo": 3,
+   "typo": [
+    "dado",
+    "unjukkan"
+   ]
+  },
+  "sesudah": {
+   "varian": "B_os5_ls_beam4",
+   "chrF++": [
+    62.37,
+    59.54,
+    64.09,
+    64.06
+   ],
+   "bleu": 36.06,
+   "level_accuracy_225": 0.911,
+   "output_memuat_typo": 0,
+   "typo": []
+  },
+  "output_test_sama": 56,
+  "selisih": {
+   "all": [
+    -0.03,
+    -0.79,
+    0.75
+   ],
+   "ngoko": [
+    0.39,
+    -0.93,
+    1.67
+   ],
+   "krama": [
+    -0.67,
+    -1.88,
+    0.65
+   ],
+   "krama_alus": [
+    0.68,
+    -1.63,
+    3.09
+   ]
+  }
+ },
+ "M2M100": {
+  "sebelum": {
+   "varian": "m2m_base_rerank2.0",
+   "chrF++": [
+    58.81,
+    54.16,
+    61.49,
+    62.03
+   ],
+   "bleu": 33.46,
+   "level_accuracy_225": 0.947,
+   "output_memuat_typo": 8,
+   "typo": [
+    "alan-alan",
+    "baku",
+    "dipun-ken",
+    "kresa",
+    "kulo",
+    "sanajna",
+    "unjukkan"
+   ]
+  },
+  "sesudah": {
+   "varian": "m2m_base_rerank1.0",
+   "chrF++": [
+    58.62,
+    54.81,
+    60.98,
+    60.76
+   ],
+   "bleu": 31.93,
+   "level_accuracy_225": 0.938,
+   "output_memuat_typo": 0,
+   "typo": []
+  },
+  "output_test_sama": 36,
+  "selisih": {
+   "all": [
+    -0.18,
+    -1.47,
+    1.1
+   ],
+   "ngoko": [
+    0.65,
+    -0.81,
+    2.19
+   ],
+   "krama": [
+    -0.51,
+    -1.92,
+    1.05
+   ],
+   "krama_alus": [
+    -1.27,
+    -4.66,
+    2.12
+   ]
+  }
+ },
+ "M2M100 tanpa reranking": {
+  "sebelum": {
+   "varian": "m2m_base_beam4",
+   "chrF++": [
+    58.3,
+    54.18,
+    61.33,
+    59.39
+   ],
+   "bleu": 33.33,
+   "level_accuracy_225": 0.898,
+   "output_memuat_typo": 6,
+   "typo": [
+    "alan-alan",
+    "baku",
+    "dipun-ken",
+    "kresa",
+    "kulo",
+    "unjukkan"
+   ]
+  },
+  "sesudah": {
+   "varian": "m2m_base_beam4",
+   "chrF++": [
+    58.67,
+    54.62,
+    61.24,
+    60.85
+   ],
+   "bleu": 32.27,
+   "level_accuracy_225": 0.907,
+   "output_memuat_typo": 0,
+   "typo": []
+  },
+  "output_test_sama": 36,
+  "selisih": {
+   "all": [
+    0.38,
+    -0.87,
+    1.7
+   ],
+   "ngoko": [
+    0.44,
+    -1.2,
+    2.11
+   ],
+   "krama": [
+    -0.09,
+    -1.55,
+    1.53
+   ],
+   "krama_alus": [
+    1.46,
+    -1.76,
+    5.16
+   ]
+  }
+ }
+}

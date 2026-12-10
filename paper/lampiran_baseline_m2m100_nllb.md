@@ -160,4 +160,4 @@ File ini memuat hasil lengkap eksperimen M2M100 dan NLLB yang tidak dimuat rinci
 - Konfigurasi M2M100 dipertahankan sesudah angka test tersedia, walaupun pada data sebagian diperbaiki varian dengan Ngoko Alus dan label smoothing sedikit unggul di validation set.
 - Learning curve M2M100 (valid): 48,09; 55,57; 59,64; 62,66 untuk 25, 50, 75, dan 100% data. Rincian: `kaggle/learning_curve_v2` dan `kaggle/lc_kontrol_langkah_v1`.
 - Human evaluation M2M100: Spearman sentence chrF++ dan nilai makna 0,43; OOV sumber dan makna -0,26.
-- Tabel 9 laporan (data tambahan dan LLM pada validation set) dihitung ulang dengan reference sesudah perbaikan data dan fixed judge yang sama, sehingga angkanya sedikit berbeda dari tabel validation di lampiran ini. Kode: `kaggle/final_cendol_v2/analisis_alternatif.py`.
+- Tabel 10 laporan (data tambahan dan LLM pada validation set) dihitung ulang dengan reference sesudah perbaikan data dan fixed judge yang sama, sehingga angkanya sedikit berbeda dari tabel validation di lampiran ini. Kode: `kaggle/final_cendol_v2/analisis_alternatif.py`.
