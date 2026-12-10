@@ -1,7 +1,7 @@
-"""Tabel 5 laporan dengan acuan baru: Cendol mT5-base model final (final_cendol_v2, rerank 0,5).
-chrF++/BLEU pada reference test terbaru; level accuracy fixed judge pada 225 output kontrol;
-selisih chrF++ vs final: paired bootstrap per group 1.000x seed 0, persentil 5/95 (multi-seed: rata-rata selisih antar seed).
-Jalankan dari root repo: py -3.12 kaggle/final_cendol_v2/tabel5_vs_cendol.py"""
+"""Tabel 5 laporan dengan acuan baru
+
+Jalankan dari root repo: py -3.12 kaggle/final_cendol_v2/tabel5_vs_cendol.py
+"""
 import json, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")

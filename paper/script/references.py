@@ -1,9 +1,4 @@
-"""Daftar pustaka APA 7. Sumber: refs_raw/acl.bib (BibTeX resmi ACL Anthology) + entri manual yang metadatanya
-diambil dari Crossref/JMLR/arXiv (lihat README bagian Sumber). Tidak ada entri yang ditulis dari ingatan.
-
-cite(key) -> teks sitasi dalam kalimat, mis. "Sennrich et al., 2016". Kunci yang dipakai di content.py dicek di checks.py:
-setiap referensi harus disitasi minimal sekali dan setiap sitasi harus ada di daftar.
-"""
+"""Daftar pustaka APA 7."""
 import os, re
 
 HERE = os.path.dirname(__file__)

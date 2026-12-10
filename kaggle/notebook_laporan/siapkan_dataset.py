@@ -1,12 +1,6 @@
-"""Salin bahan mentah yang dibutuhkan notebook laporan ke kaggle/notebook_laporan/dataset/ (di-gitignore).
+"""Salin bahan mentah yang dibutuhkan notebook laporan ke kaggle/notebook_laporan/dataset/.
 
-Isi folder dataset meniru struktur repo, jadi notebook bisa jalan di Kaggle maupun lokal:
-  data/unggah_ungguh/...                     dataset Unggah-Ungguh (CC BY-NC 4.0)
-  kaggle/<eksperimen>/output/...             prediksi, kontrol, metrics, log kernel
-  models/juri_tetap/seed*/                   weights juri tetap (classifier penilai tingkat)
 Jalankan dari root repo:  python kaggle/notebook_laporan/siapkan_dataset.py
-Lalu (sekali):  kaggle datasets create -p kaggle/notebook_laporan/dataset --dir-mode zip
-Versi baru:     kaggle datasets version -p kaggle/notebook_laporan/dataset --dir-mode zip -m "pesan"
 """
 import glob, json, os, shutil
 

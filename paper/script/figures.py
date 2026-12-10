@@ -1,6 +1,4 @@
-"""Semua gambar paper, digenerate dari data/results.json. Satu fungsi per gambar; output ke figures/*.png (dpi 220).
-Teks tumpang-tindih dicek oleh checks.py lewat registry TEXT_BOXES yang diisi saat menggambar.
-"""
+"""Semua gambar paper, digenerate dari data/results.json."""
 import json, os
 import matplotlib
 matplotlib.use("Agg")

@@ -1,5 +1,7 @@
 """Juri tetap + bootstrap grup untuk Cendol C_merge vs B_os5_ls (referensi lama, split v1).
-Jalankan dari root repo: py -3.12 kaggle/final_3lv_cendol_merge/analisis.py"""
+
+Jalankan dari root repo: py -3.12 kaggle/final_3lv_cendol_merge/analisis.py
+"""
 import json, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")

@@ -1,11 +1,5 @@
 """Kumpulkan SEMUA angka paper dari output eksperimen di kaggle/ -> data/results.json.
 
-Aturan:
-- chrF++/BLEU TEST dihitung ulang dari CSV prediksi (176 kalimat 3 tingkat) dengan sacrebleu bila CSV ada;
-  bila tidak ada, diambil dari metrics JSON / log kernel dan ditandai sumber="kernel".
-- Ketepatan tingkat = juri tetap (ensemble DistilBERT, scripts/juri_tetap.py) pada set kontrol
-  (75 kalimat x 3 tingkat = 225 permintaan). Bila CSV kontrol tidak ada -> juri kernel, ditandai.
-- Angka VALID dari manifest kernel (valid saja, test tidak dibaca).
 Jalankan dari mana saja: python collect.py  (butuh models/juri_tetap atau dilatih ulang oleh skrip juri).
 """
 import json, os, re, sys, glob
@@ -87,7 +81,7 @@ def from_log(path, variant, decode):
 
 # ---------------------------------------------------------------- paired bootstrap vs demo (per grup)
 def boot(h_a, h_b, B=1000, seed=0):
-    """h_a boleh list hipotesis (beberapa seed): indeks grup yang sama untuk semua seed, selisih dirata-ratakan."""
+    """h_a boleh list hipotesis: indeks grup yang sama untuk semua seed, selisih dirata-ratakan."""
     hs = h_a if isinstance(h_a, list) else [h_a]
     rng = np.random.default_rng(seed); g = TEST.group.values; ug = np.unique(g)
     idx = {x: np.where(g == x)[0] for x in ug}; R = TEST.javanese.values; diff = []
@@ -175,7 +169,7 @@ def main():
     for rid, h in hyps.items():
         if rid != "demo":
             res["test"][rid]["boot_vs_demo"] = boot(h, hyps["demo"][0])
-    # cek: model final = angka kernel final_3lv_v2_typo_base; model lama dinilai ulang pada referensi terkoreksi
+    # cek: model final = angka kernel final_3lv_v2_typo_base
     d = res["test"]["demo"]["scores"]["all"]
     assert abs(d["chrF++"] - 57.74) < 0.01 and abs(d["BLEU"] - 31.78) < 0.01, d
     d = res["test"]["v2_lama"]["scores"]["all"]

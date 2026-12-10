@@ -1,17 +1,9 @@
 """Seleksi arm training-makna-tingkat-v1 di valid (CPU), audit buta, kunci pilihan, buat kernel test.
 
-Aturan dipatok di diskusi `2026-11-22-perbaikan-sisi-training-data.md` sebelum run valid:
-- reproduksi demo di kernel yang sama harus lolos (62,66 / 68,83), kalau tidak seleksi berhenti
-- gerbang angka (vs demo yang dijalankan di kernel yang sama): batas bawah CI 90% selisih corpus chrF++ Krama Alus > 0
-  (2.000 paired bootstrap per grup), kehilangan ≤1 keputusan benar Krama Alus (juri valid), Ngoko/Krama turun ≤1 poin
-- gerbang audit (27 Krama Alus valid, buta, berpasangan): pulih − regresi ≥ 2 (baris yang semua fakta intinya terjaga),
-  dan jumlah lolos kedua sumbu (makna dan tingkat) tidak berkurang
-- pilih chrF++ Krama Alus tertinggi → jumlah lolos dua sumbu → nllb600_base; tidak ada yang lolos → demo
-
 Pemakaian:
-  python scripts/pilih_training_makna.py fakta            # sebelum prediksi ada: lembar fakta inti 27 Krama Alus valid
-  python scripts/pilih_training_makna.py seleksi          # setelah run valid (diulang sampai audit terisi, lalu mengunci)
-  python scripts/pilih_training_makna.py audit-buta-test  # setelah run test
+python scripts/pilih_training_makna.py fakta
+python scripts/pilih_training_makna.py seleksi
+python scripts/pilih_training_makna.py audit-buta-test
 """
 import argparse, hashlib, json, random, sys, time
 from pathlib import Path

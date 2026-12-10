@@ -88,7 +88,7 @@ def check_body_refs(content):
 
 
 def check_inventaris(content):
-    """Diskusi 2026-12-04 kriteria 3: setiap folder kaggle/* punya tepat satu baris, tempat muat valid, alasan bila perlu."""
+    """Diskusi 2026-12-04 kriteria 3"""
     root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
     folders = {d for d in os.listdir(os.path.join(root, "kaggle")) if os.path.isdir(os.path.join(root, "kaggle", d))}
     rows = content.INV; names = [r["folder"] for r in rows]
@@ -103,7 +103,7 @@ def check_inventaris(content):
 
 
 def check_angka(content):
-    """Diagonal confusion matrix kontrol = ketepatan tingkat di tabel; regresi OOV harus tetap negatif (syarat gambar G5)."""
+    """Diagonal confusion matrix kontrol = ketepatan tingkat di tabel; regresi OOV harus tetap negatif."""
     cm = content.CM["rerank"]; la = content.T["demo"]["level_acc"]
     for i, lv in enumerate(["ngoko", "krama", "krama_alus"]):
         assert abs(cm[i][i] / sum(cm[i]) - la[lv]) < 1e-9, f"diagonal {lv} tidak sama dengan tabel"

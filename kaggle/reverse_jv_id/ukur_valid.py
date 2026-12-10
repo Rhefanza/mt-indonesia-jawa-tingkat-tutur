@@ -1,4 +1,4 @@
-"""Ukur model reverse jv->id (pool_makna_v1) di VALID: fine-tuned, zero-shot, dan salin input. CPU, root repo."""
+"""Ukur model reverse jv->id (pool_makna_v1) di VALID: fine-tuned, zero-shot, dan salin input."""
 import json, sys
 import numpy as np, torch
 from sacrebleu.metrics import BLEU, CHRF

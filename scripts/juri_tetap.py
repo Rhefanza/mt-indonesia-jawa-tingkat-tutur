@@ -1,17 +1,6 @@
 """Juri tetap: nilai ulang semua output kontrol 3 tingkat dengan juri yang SAMA.
 
-Masalah yang diperbaiki: setiap kernel melatih ulang juri (w11wo/javanese-distilbert-small), dan output yang identik
-bisa dinilai 0,92 di satu run dan 0,85 di run lain. Angka ketepatan tingkat antar eksperimen jadi tidak bisa dibandingkan.
-
-Yang dilakukan skrip ini:
-1. Melatih juri dengan resep v2 (4 epoch, lr 5e-5, batch 32, max 64 token, train split 3 tingkat) untuk beberapa seed,
-   lalu menyimpan weights ke models/juri_tetap/seed<N>/ (di-gitignore). Jika sudah ada, weights dimuat ulang.
-2. Juri tetap = ensemble: rata-rata probabilitas semua seed.
-3. Menilai ulang setiap kaggle/*/output*/control_*.csv yang hanya berisi tingkat ngoko/krama/krama_alus.
-
-Jalankan dari root repo:
-    python scripts/juri_tetap.py
-Hasil: analisis/juri_tetap/hasil.csv, analisis/juri_tetap/juri.json, analisis/juri_tetap/README.md
+Jalankan dari root repo: python scripts/juri_tetap.py
 """
 import glob
 import json

@@ -1,13 +1,5 @@
 """Gabungkan semua notebook eksperimen kaggle/*/ menjadi satu notebook.
 
-Hasil: notebook/semua_eksperimen.ipynb (dibuat ulang setiap kali skrip dijalankan).
-Urutan bagian mengikuti paper/script/data/inventaris.csv (kronologis), ditambah
-scripts/build_lexicon_augment.ipynb sebelum final_3lv_merge karena merge memakai datanya.
-
-Setiap sel kode diberi baris pertama `%%bagian <folder>`. Cell magic itu (didefinisikan
-di sel pengatur) hanya menjalankan sel bila <folder> ada di JALANKAN, jadi "Run all"
-tidak melatih semua model sekaligus.
-
 Jalankan: py -3.12 scripts/gabung_notebook.py
 """
 import csv

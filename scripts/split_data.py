@@ -1,13 +1,6 @@
 """Bagi Unggah-Ungguh (config translation) menjadi train/valid/test per group makna.
 
 Jalankan dari folder project:  python scripts/split_data.py
-Output: data/unggah_ungguh/split/{train,valid,test}.csv
-
-- Group-based: semua tingkat dari satu kalimat Indonesia berada di split yang sama,
-  supaya tidak ada kebocoran (random split membocorkan ~95% kalimat Indonesia test).
-- Stratified: proporsi label dijaga mirip di tiap split (StratifiedGroupKFold, 10 fold):
-  fold 0 = test, fold 1 = valid, sisanya = train (~80/10/10).
-- Normalisasi ringan saja: spasi di tepi/ganda dan tanda kutip miring. Typo tidak diubah.
 """
 import re
 from pathlib import Path

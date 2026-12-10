@@ -1,7 +1,4 @@
 # beam8_kontrol: kontrol decoding untuk model final (kernel final_3lv_v2_typo_base, version 4).
-# Pertanyaan: apakah kenaikan rerank berasal dari reranking atau dari lebar beam (4 -> 8)?
-# Weights dimuat dari output kernel (disimpan fp16). Gerbang: beam 4 dan rerank 1.0 di test harus
-# mereproduksi prediksi tersimpan (>= 95 % kalimat identik dan chrF++ dalam 0,3) sebelum angka beam 8 dipakai.
 import subprocess, sys
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "sacrebleu", "sentencepiece"], check=False)
 

@@ -1,5 +1,4 @@
-"""Selisih chrF++ test per tingkat + precision/recall/F1 level control Cendol final dengan fixed judge.
-Bootstrap per group 1.000x (seed 0), protokol sama dengan analisis.py. Jalankan dari root: py -3.12 kaggle/final_cendol_v2/analisis_per_tingkat.py"""
+"""Selisih chrF++ test per tingkat + precision/recall/F1 level control Cendol final dengan fixed judge."""
 import json, sys
 import numpy as np, pandas as pd, sacrebleu
 sys.path.insert(0, "scripts")

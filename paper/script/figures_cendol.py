@@ -1,5 +1,4 @@
-"""Gambar laporan untuk model final Cendol mT5-base. Angka dari kaggle/final_cendol_v2/output/analisis_laporan.json,
-analisis_per_tingkat.json, dan data/results.json (M2M100). Jalankan dari folder ini: py -3.12 figures_cendol.py"""
+"""Gambar laporan untuk model final Cendol mT5-base."""
 import html, json, os, re
 import xml.etree.ElementTree as ET
 import matplotlib
@@ -97,7 +96,7 @@ def konfusi():
 
 
 def human():
-    """Hasil human evaluation M2M100 (Tabel 13 laporan). Jumlah = persen x 75; output di luar tingkat yang diminta dari teks laporan."""
+    """Hasil human evaluation M2M100 (Tabel 13 laporan)."""
     fig = plt.figure(figsize=(7.6, 4.7), constrained_layout=True); gs = fig.add_gridspec(2, 2, height_ratios=[1.15, 1])
     a = fig.add_subplot(gs[0, 0]); b = fig.add_subplot(gs[0, 1]); c = fig.add_subplot(gs[1, :])
     _cm(a, [[69, 0, 0, 6], [0, 74, 0, 1], [0, 6, 66, 3]], LN, LN + ["Campur"]); a.set_title("(a) Tingkat menurut annotator"); a.set_ylabel("tingkat yang diminta", fontsize=7.5)

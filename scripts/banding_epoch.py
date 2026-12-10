@@ -1,4 +1,4 @@
-"""Bandingkan lengan semua 15 vs 20 epoch di VALID (bootstrap grup) + juri tetap untuk arah Indonesia -> Jawa. Jalankan dari root repo."""
+"""Bandingkan lengan semua 15 vs 20 epoch di VALID + juri tetap untuk arah Indonesia -> Jawa."""
 import sys, json
 import numpy as np, pandas as pd
 from sacrebleu.metrics import CHRF

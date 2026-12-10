@@ -1,14 +1,6 @@
 """Gabungkan Unggah-Ungguh (train saja) + NgokoKrama + NusaTranslation + NusaX untuk 3 tingkat.
 
 Jalankan dari root repo:  python scripts/gabung_data_eksternal.py
-Input : data/external/{ngokokrama/NgokoKrama.xlsx, nusatranslation/jav-*.csv, nusax/train.csv} (di-gitignore)
-Output: data/merged/train_eksternal_3lv.csv, data/merged/train_eksternal_3lv_laporan.json (di-gitignore)
-
-- Valid/test Unggah-Ungguh tidak disentuh. Baris eksternal yang mirip valid/test dibuang.
-- Label tingkat baris eksternal ditentukan classifier TF-IDF 4 tingkat yang dilatih di train Unggah-Ungguh.
-  Sengaja bukan juri DistilBERT / reranker RoBERTa, supaya evaluasi tidak sirkular.
-- "Krama" NgokoKrama hanya boleh menjadi krama atau krama_alus; "ngoko" hanya ngoko. Selain itu dibuang.
-- NgokoKrama tidak berlisensi: pakai lokal saja, jangan disebarkan. Nonaktifkan dengan --tanpa-ngokokrama.
 """
 import json
 import re

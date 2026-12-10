@@ -1,11 +1,4 @@
-"""Demo: Machine Translation Indonesia -> Jawa dengan kontrol tingkat tutur.
-
-Model final: Cendol mT5-base (versi lama: M2M100-418M), fine-tuning pada Unggah-Ungguh (group split), atomic tag
-tingkat tutur (Cendol: ditambah prompt berisi nama tingkat), embedding tag diinisialisasi dari kata penanda +
-oversampling contoh Krama Alus + multi-task JV->JV. Jenis model dibaca dari demo_config.json.
-Jika demo_config.json berisi "decode": "rerank", model membuat N kandidat beam lalu memilih kandidat
-dengan skor log-prob model + lambda * log P(tingkat diminta) dari classifier reranker.
-"""
+"""Demo: Machine Translation Indonesia -> Jawa dengan kontrol tingkat tutur."""
 import json
 import os
 import time

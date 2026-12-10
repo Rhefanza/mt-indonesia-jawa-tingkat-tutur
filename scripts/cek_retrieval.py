@@ -1,6 +1,4 @@
-"""Uji CPU: seberapa relevan contoh few-shot hasil retrieval (TF-IDF char 3-5, sisi Indonesia, tingkat sama, train asli)
-untuk baris valid Krama dan Krama Alus. Ukuran objektif: cakupan token referensi Jawa oleh target contoh (top-3 vs acak),
-dan token referensi yang tidak pernah muncul di target train sama sekali. Jalankan dari root repo."""
+"""Uji CPU: seberapa relevan contoh few-shot hasil retrieval untuk baris valid Krama dan Krama Alus."""
 import re, json, random, sys
 import numpy as np, pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
