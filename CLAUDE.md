@@ -24,6 +24,8 @@ Repo publik: https://github.com/Rhefanza/mt-indonesia-jawa-tingkat-tutur
   Weights fp32 + reranker di output kernel; demo `demo_gradio_live` version 8 memakainya. Juri tetap (`analisis.py`), vs M2M100 final:
   valid chrF++ 66,14 vs 62,03 (CI90 2,37–5,86), juri 0,989 vs 0,977 (KA 0,926 vs 0,963); test 62,59 / 36,21 vs 58,62 / 31,93 (CI90 2,27–5,58),
   juri 0,938 vs 0,938 (KA 0,853 vs 0,867). 1 seed; Cendol dibandingkan sesudah angka test Cendol lama terlihat (catat jujur di laporan).
+  **Per tingkat (2026-12-10, `analisis_per_tingkat.py`, test, CI90):** Cendol − M2M100 Ngoko +5,37 (3,33–7,53), Krama +3,64 (1,65–5,76),
+  Krama Alus +1,77 (−2,56–5,98, tidak signifikan); rerank menurunkan chrF++ Krama Alus Cendol −1,53 (−3,25 s.d. −0,15). Sudah masuk laporan.
   Human evaluation 225 output tetap milik M2M100. Uraian M2M100 di bawah adalah model final sebelumnya.
 - **Sejak 2026-12-04 demo memakai `final_3lv_v2_typo_base`** (resep sama, data sesudah perbaikan typo, λ 1,0; lihat bagian Dataset).
   Uraian di bawah ini tentang model demo lama, yang angkanya dipakai di laporan.
