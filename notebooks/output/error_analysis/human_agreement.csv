@@ -1,0 +1,4 @@
+,agreement,kappa,level accuracy menurut judge
+judge kernel,0.898,0.849,0.916
+fixed judge,0.916,0.876,0.933
+penilai,,,0.929
