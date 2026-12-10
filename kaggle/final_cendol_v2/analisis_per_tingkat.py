@@ -29,8 +29,9 @@ for k, p in F.items():
     P = np.mean([J.probs(j, d.output.tolist()) for j in judges], 0).argmax(-1); prf = {}
     for i, l in enumerate(LV):
         tp = ((P == i) & (y == i)).sum(); pr, rc = tp / (P == i).sum(), tp / (y == i).sum()
-        prf[l] = [round(float(v), 3) for v in (pr, rc, 2 * pr * rc / (pr + rc))]
-    prf["macro"] = [round(float(np.mean([prf[l][j] for l in LV])), 3) for j in range(3)]
+        prf[l] = [float(v) for v in (pr, rc, 2 * pr * rc / (pr + rc))]
+    prf["macro"] = [float(np.mean([prf[l][j] for l in LV])) for j in range(3)]
+    prf = {l: [round(v, 3) for v in x] for l, x in prf.items()}  # bulatkan hanya di akhir
     out["prf " + k] = prf; out["cm " + k] = pd.crosstab(y, P).values.tolist()
 json.dump(out, open(f"{K}/final_cendol_v2/output/analisis_per_tingkat.json", "w"), indent=1)
 for k, v in out.items(): print(k, v)

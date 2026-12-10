@@ -101,14 +101,14 @@ def human():
     fig = plt.figure(figsize=(7.6, 4.7), constrained_layout=True); gs = fig.add_gridspec(2, 2, height_ratios=[1.15, 1])
     a = fig.add_subplot(gs[0, 0]); b = fig.add_subplot(gs[0, 1]); c = fig.add_subplot(gs[1, :])
     _cm(a, [[69, 0, 0, 6], [0, 74, 0, 1], [0, 6, 66, 3]], LN, LN + ["Campur"]); a.set_title("(a) Tingkat menurut annotator"); a.set_ylabel("tingkat yang diminta", fontsize=7.5)
-    _cm(b, [[52, 66, 91], [3, 3, 10]], ["Tingkat\nsesuai", "Tingkat\ntidak sesuai"], ["Benar", "Sebagian benar", "Salah"], pct=False, vmax=95, fs=9); b.set_title("(b) Tingkat dan makna (jumlah output)")
+    _cm(b, [[52, 66, 91], [3, 3, 10]], ["Tingkat\nsesuai", "Tingkat\ntidak sesuai"], ["Benar", "Sebagian benar", "Melenceng"], pct=False, vmax=95, fs=9); b.set_title("(b) Tingkat dan makna (jumlah output)")
     d = {"Krama Alus": [13.3, 26.7, 60.0], "Krama": [21.3, 40.0, 38.7], "Ngoko": [38.7, 25.3, 36.0], "Semua": [24.4, 30.7, 44.9]}
     for i, (k, v) in enumerate(d.items()):
         o = 0
         for z, col, t in zip(v, ["#08519C", "#6BAED6", "#D6E4F0"], ["white", "white", INK]):
             c.barh(i, z, left=o, color=col, height=0.62); c.text(o + z / 2, i, ko(z) + "%", ha="center", va="center", fontsize=7.5, color=t); o += z
     c.set_yticks(range(4), list(d)); c.set_xlim(0, 100); c.set_xticks([]); c.spines[["bottom", "left"]].set_visible(False); c.tick_params(length=0); c.set_title("(c) Nilai makna per tingkat")
-    c.legend([Rectangle((0, 0), 1, 1, color=q) for q in ["#08519C", "#6BAED6", "#D6E4F0"]], ["Benar", "Sebagian benar", "Salah"], ncol=3, frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.02))
+    c.legend([Rectangle((0, 0), 1, 1, color=q) for q in ["#08519C", "#6BAED6", "#D6E4F0"]], ["Benar", "Sebagian benar", "Melenceng"], ncol=3, frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.02))
     return save(fig, "gambar14_human_evaluation.png")
 
 
