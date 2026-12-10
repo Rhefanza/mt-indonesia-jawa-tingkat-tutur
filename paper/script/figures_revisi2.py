@@ -77,13 +77,11 @@ def gambar7():
         a.set_xlabel("chrF++ test (176 kalimat)")
         a.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: koma(v)))
         a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: koma(v, 1) if v % 1 else f"{v:.0f}"))
-    ax.set_ylabel("akurasi Krama Alus (75 request)")
+    ax.set_ylabel("akurasi Krama Alus")
     ax.set_title("(a) Semua varian"); az.set_title("(b) Perbesaran kotak putus-putus")
-    for lab, col in [("Fine-tuning (tahap awal)", "#4C78A8"), ("Metode usulan dengan M2M100", "#C0392B"),
+    for lab, col in [("Fine-tuning", "#4C78A8"), ("Metode usulan (M2M100, NLLB)", "#C0392B"),
                      ("Data tambahan", "#2E8B57"), ("Cendol mT5-base", "#F58518")]:
         ax.scatter([], [], color=col, label=lab, s=22)
-    ax.scatter([], [], marker="o", color="#777777", label="fixed judge (Tabel 5)", s=18)
-    ax.scatter([], [], marker="D", color="#777777", label="judge per run (Tabel 8)", s=18)
     ax.legend(frameon=False, fontsize=6.1, loc="upper left")
     return save(fig, "gambar07_tradeoff.png")
 
