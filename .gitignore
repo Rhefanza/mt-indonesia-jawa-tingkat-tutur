@@ -24,3 +24,12 @@ paper/script/tmp_render/
 # File di luar repo publik (salinan lokal tetap ada)
 *.pptx
 data/emea_*.csv
+
+# folder pengumpulan: data dengan lisensi lain atau tanpa lisensi tetap lokal
+NLP kelompok L.zip
+NLP kelompok L/kelompok L.csv
+NLP kelompok L/data/nusax/
+NLP kelompok L/data/nusatranslation/
+NLP kelompok L/data/data_tambahan/gabungan.csv
+NLP kelompok L/data/data_tambahan/nusax_ngoko.csv
+NLP kelompok L/data/human_evaluation/

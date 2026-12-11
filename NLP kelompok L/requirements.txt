@@ -1,0 +1,13 @@
+torch
+transformers==5.20.2
+sentencepiece
+sacrebleu==2.6.0
+pandas
+numpy
+scikit-learn==1.8.0
+matplotlib
+openpyxl
+bitsandbytes
+accelerate
+gradio
+jupyter

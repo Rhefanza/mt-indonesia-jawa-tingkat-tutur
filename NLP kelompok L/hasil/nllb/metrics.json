@@ -1,0 +1,137 @@
+{
+ "riwayat": [
+  {
+   "epoch": 1,
+   "train_loss": 2.7249,
+   "chrF++": 41.78,
+   "level_accuracy": 0.4686,
+   "score": 55.84
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.5849,
+   "chrF++": 49.77,
+   "level_accuracy": 0.5886,
+   "score": 67.43
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.0449,
+   "chrF++": 56.9,
+   "level_accuracy": 0.76,
+   "score": 79.7
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.7515,
+   "chrF++": 56.28,
+   "level_accuracy": 0.8,
+   "score": 80.28
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.5694,
+   "chrF++": 58.82,
+   "level_accuracy": 0.8629,
+   "score": 84.71
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.4439,
+   "chrF++": 59.68,
+   "level_accuracy": 0.8857,
+   "score": 86.25
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.35,
+   "chrF++": 60.31,
+   "level_accuracy": 0.9029,
+   "score": 87.39
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.2844,
+   "chrF++": 60.74,
+   "level_accuracy": 0.9257,
+   "score": 88.51
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.2316,
+   "chrF++": 60.53,
+   "level_accuracy": 0.9257,
+   "score": 88.3
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.1945,
+   "chrF++": 60.29,
+   "level_accuracy": 0.9371,
+   "score": 88.41
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.1686,
+   "chrF++": 61.1,
+   "level_accuracy": 0.9486,
+   "score": 89.56
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.1503,
+   "chrF++": 61.71,
+   "level_accuracy": 0.9486,
+   "score": 90.17
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.1348,
+   "chrF++": 61.17,
+   "level_accuracy": 0.9429,
+   "score": 89.46
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.1207,
+   "chrF++": 61.46,
+   "level_accuracy": 0.9543,
+   "score": 90.09
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.1145,
+   "chrF++": 61.79,
+   "level_accuracy": 0.96,
+   "score": 90.59
+  }
+ ],
+ "valid": {
+  "beam4": {
+   "chrF++": 62.45,
+   "level_accuracy": 0.9543,
+   "score": 91.08
+  },
+  "rerank0.5": {
+   "chrF++": 62.76,
+   "level_accuracy": 0.9657,
+   "score": 91.73
+  },
+  "rerank1.0": {
+   "chrF++": 62.63,
+   "level_accuracy": 0.9714,
+   "score": 91.78
+  },
+  "rerank2.0": {
+   "chrF++": 62.73,
+   "level_accuracy": 0.9714,
+   "score": 91.88
+  },
+  "rerank4.0": {
+   "chrF++": 62.5,
+   "level_accuracy": 0.9714,
+   "score": 91.64
+  }
+ },
+ "lambda": 2.0
+}
